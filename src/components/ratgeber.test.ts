@@ -10,15 +10,19 @@ const outsourcingSlug = "buchhaltung-selber-machen-oder-auslagern";
 const outsourcingArticle = articleBySlug(outsourcingSlug);
 if (!outsourcingArticle) throw new Error("Ratgeber zur Buchhaltungs-Auslagerung fehlt");
 
+const yearEndSlug = "jahresende-2026-checkliste-kmu";
+const yearEndArticle = articleBySlug(yearEndSlug);
+if (!yearEndArticle) throw new Error("Jahresende-Ratgeber fehlt");
+
 const contents: { slug: string; lang: "de" | "en"; content: ArticleContent }[] = articles.flatMap((article) => [
   { slug: article.slug, lang: "de" as const, content: article },
   ...(article.en ? [{ slug: article.slug, lang: "en" as const, content: article.en }] : []),
 ]);
 
 describe("Einheitlicher Aufbau aller Ratgeber", () => {
-  it("enthält fünf deutsche und vier englische Fassungen", () => {
-    assert.equal(articlesForLang("de").length, 5);
-    assert.equal(articlesForLang("en").length, 4);
+  it("enthält sechs deutsche und fünf englische Fassungen", () => {
+    assert.equal(articlesForLang("de").length, 6);
+    assert.equal(articlesForLang("en").length, 5);
   });
 
   it("beginnt jede Fassung mit genau einer Kurzfassung", () => {
@@ -45,6 +49,40 @@ describe("Einheitlicher Aufbau aller Ratgeber", () => {
         assert.ok(block.rows.length > 0, `${slug}/${lang}: leere Tabelle`);
         assert.ok(block.rows.every((row) => row.length === block.headers.length), `${slug}/${lang}: unvollständige Tabellenzeile`);
       }
+    }
+  });
+});
+
+describe("Jahresende-Ratgeber 2026", () => {
+  it("ist auf Deutsch und Englisch verfügbar", () => {
+    assert.ok(articleBySlug(yearEndSlug, "de"));
+    assert.ok(articleBySlug(yearEndSlug, "en"));
+    assert.equal(localize(yearEndArticle, "de").title, "Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten");
+    assert.equal(localize(yearEndArticle, "en").title, "Year-end 2026: 7 things Swiss SMEs should review now");
+  });
+
+  it("enthält in beiden Sprachen genau sieben nummerierte Prüfpunkte", () => {
+    for (const lang of ["de", "en"] as const) {
+      const content = localize(yearEndArticle, lang);
+      const checkpoints = content.sections.filter((section) => /^[1-7]\. /.test(section.h));
+      assert.equal(checkpoints.length, 7, `${lang}: Anzahl Prüfpunkte`);
+      assert.deepEqual(checkpoints.map((section) => Number(section.h[0])), [1, 2, 3, 4, 5, 6, 7], `${lang}: Reihenfolge`);
+    }
+  });
+
+  it("nennt die AHV-Einreichefrist vom 30. Januar 2027 in beiden Sprachen", () => {
+    assert.ok(JSON.stringify(yearEndArticle.sections).includes("30. Januar 2027"));
+    assert.ok(JSON.stringify(yearEndArticle.en?.sections).includes("30 January 2027"));
+  });
+
+  it("enthält in beiden Sprachen einen dreizeiligen Zeitplan", () => {
+    for (const lang of ["de", "en"] as const) {
+      const content = localize(yearEndArticle, lang);
+      const table = content.sections.flatMap((section) => section.blocks ?? []).find((block) => block.type === "table");
+      assert.equal(table?.type, "table");
+      if (table?.type !== "table") return;
+      assert.equal(table.headers.length, 2);
+      assert.equal(table.rows.length, 3);
     }
   });
 });

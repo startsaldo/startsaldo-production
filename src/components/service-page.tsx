@@ -12,11 +12,11 @@ import audeliaPhoto from "@/assets/audelia-photo.webp";
 
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
 const relatedGuides: Record<ServiceSlug, string[]> = {
-  finanzbuchhaltung: ["buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz", "aufbewahrungspflicht-geschaeftsunterlagen", "mwst-pflicht-schweiz"],
-  lohnbuchhaltung: ["buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
-  mwst: ["buchhaltung-selber-machen-oder-auslagern", "mwst-pflicht-schweiz"],
-  steuern: ["gmbh-oder-einzelfirma", "aufbewahrungspflicht-geschaeftsunterlagen"],
-  jahresabschluss: ["buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
+  finanzbuchhaltung: ["jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz", "aufbewahrungspflicht-geschaeftsunterlagen", "mwst-pflicht-schweiz"],
+  lohnbuchhaltung: ["jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
+  mwst: ["jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "mwst-pflicht-schweiz"],
+  steuern: ["jahresende-2026-checkliste-kmu", "gmbh-oder-einzelfirma", "aufbewahrungspflicht-geschaeftsunterlagen"],
+  jahresabschluss: ["jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   krypto: ["aufbewahrungspflicht-geschaeftsunterlagen"],
   startups: ["buchhaltung-selber-machen-oder-auslagern", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
   schwyz: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],

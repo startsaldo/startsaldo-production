@@ -32,6 +32,368 @@ export type Article = ArticleContent & {
 
 export const articles: Article[] = [
   {
+    slug: "jahresende-2026-checkliste-kmu",
+    title: "Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten",
+    desc: "Die praktische Jahresend-Checkliste für Schweizer KMU und Start-ups: Belege, Buchungen, Abgrenzungen, Lohn, MWST und Steuern rechtzeitig vorbereiten.",
+    seoTitle: "Jahresende 2026: Checkliste für Schweizer KMU | StartSaldo",
+    metaDescription: "Jahresende 2026: 7 Prüfpunkte für Schweizer KMU zu Belegen, Buchungen, Lager, AHV, MWST und Steuern – mit klarer Checkliste für den Jahresabschluss.",
+    category: "Jahresabschluss",
+    date: "2026-12-09",
+    cta: "Kostenloses Erstgespräch vereinbaren",
+    defaultNote: false,
+    lead: [
+      "Das Geschäftsjahr 2026 geht zu Ende. Wer jetzt fehlende Belege sammelt, offene Buchungen klärt und die Lohn- und MWST-Unterlagen vorbereitet, erleichtert sich den späteren Jahresabschluss. Gleichzeitig lohnt es sich, mögliche steuerliche Gestaltungsmöglichkeiten rechtzeitig und im gesetzlichen Rahmen zu prüfen. Diese Checkliste richtet sich vor allem an Schweizer KMU und GmbHs mit Geschäftsjahresende am 31. Dezember 2026.",
+    ],
+    sections: [
+      {
+        h: "1. Fehlende Belege und Rechnungen sammeln",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Haben Sie sämtliche Geschäftsbelege des laufenden Jahres erfasst? Gerade bei kleinen Unternehmen bleiben einzelne Spesenbelege, Kreditkartenabrechnungen oder Lieferantenrechnungen manchmal liegen." },
+          { type: "paragraph", text: "Prüfen Sie insbesondere:" },
+          {
+            type: "list",
+            items: [
+              "Eingangs- und Ausgangsrechnungen",
+              "Geschäftliche Spesen und Kreditkartenbelege",
+              "Bank- und Zahlungsdienstleisterabrechnungen",
+              "Belege für grössere Anschaffungen",
+              "Noch fehlende Rechnungen von Lieferanten",
+            ],
+          },
+          { type: "paragraph", text: "Je vollständiger die Unterlagen sind, desto weniger Rückfragen entstehen bei der Abschlussvorbereitung." },
+        ],
+      },
+      {
+        h: "2. Buchungen und Konten abstimmen",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Gesammelte Belege allein reichen nicht aus. Die dazugehörigen Geschäftsfälle müssen auch vollständig und korrekt verbucht sein." },
+          { type: "paragraph", text: "Vergleichen Sie Ihre Buchhaltung deshalb mit den vorhandenen Bank-, Kreditkarten- und Kassenunterlagen. Achten Sie auf:" },
+          {
+            type: "list",
+            items: [
+              "Noch nicht verbuchte Geschäftsfälle",
+              "Doppelte oder unklare Buchungen",
+              "Nicht zugeordnete Zahlungseingänge",
+              "Offene Kontenabstimmungen",
+            ],
+          },
+          { type: "paragraph", text: "Die Geschäftsfälle aus den letzten Dezemberwochen werden nach dem Jahreswechsel ergänzt. Entscheidend ist, dass der spätere [Jahresabschluss](/jahresabschluss) das gesamte Geschäftsjahr korrekt abbildet." },
+        ],
+      },
+      {
+        h: "3. Offene Rechnungen und Abgrenzungen prüfen",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Welche Kundenrechnungen sind noch offen? Welche Lieferantenrechnungen wurden noch nicht bezahlt?" },
+          { type: "paragraph", text: "Eine aktuelle Übersicht hilft nicht nur bei der Buchhaltung, sondern auch bei der Liquiditätsplanung für Anfang 2027." },
+          { type: "paragraph", text: "Ausserdem sollten bereits erbrachte, aber noch nicht verrechnete Leistungen sowie geschäftsjahresübergreifende Aufwendungen und Erträge geprüft werden." },
+          { type: "paragraph", text: "**Wichtig:** Nicht allein das Zahlungsdatum entscheidet darüber, welchem Geschäftsjahr ein Aufwand oder Ertrag zuzuordnen ist. Bei einer GmbH müssen die anwendbaren Rechnungslegungsvorschriften berücksichtigt werden." },
+        ],
+      },
+      {
+        h: "4. Warenlager und Anlagevermögen kontrollieren",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Falls Ihr Unternehmen Waren oder Materialien lagert, sollten Sie die Inventur zum Bilanzstichtag vorbereiten. Auch grössere Anschaffungen und Verkäufe von Geschäftsanlagen gehören auf die Liste." },
+          { type: "paragraph", text: "Prüfen Sie beispielsweise, ob:" },
+          {
+            type: "list",
+            items: [
+              "Das Warenlager vollständig erfasst werden kann",
+              "Neue Anlagen korrekt dokumentiert sind",
+              "Verkäufe oder Ausbuchungen von Anlagen erfasst wurden",
+              "Notwendige Wertberichtigungen und Abschreibungen geprüft werden müssen",
+            ],
+          },
+          { type: "paragraph", text: "Diese Informationen bilden eine wichtige Grundlage für eine korrekte Bilanz." },
+        ],
+      },
+      {
+        h: "5. SVA, AHV und Versicherungen vorbereiten",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Für Unternehmen mit Mitarbeitenden bringt das Jahresende zusätzliche administrative Arbeiten." },
+          { type: "paragraph", text: "Kontrollieren Sie insbesondere die Lohnabrechnungen, einen allfälligen 13. Monatslohn, vereinbarte Bonuszahlungen sowie offene Ferien- und Überstundenansprüche." },
+          { type: "paragraph", text: "Ausserdem sollten Sie die Jahresmeldungen an die zuständigen Stellen vorbereiten:" },
+          {
+            type: "list",
+            items: [
+              "**AHV-Ausgleichskasse bzw. SVA:** Definitive Lohndeklaration für das Beitragsjahr 2026",
+              "**Unfallversicherung (UVG):** Effektive Lohnsummen und notwendige Jahresmeldungen",
+              "**Pensionskasse (BVG):** Relevante Lohn- und Personaländerungen",
+              "**Weitere Versicherungen:** Beispielsweise Krankentaggeldversicherung, falls vorhanden",
+            ],
+          },
+          { type: "paragraph", text: "Die AHV-Lohndeklaration für 2026 muss grundsätzlich **bis zum 30. Januar 2027** bei der Ausgleichskasse eingehen. Für andere Versicherungen gelten die jeweiligen Meldebedingungen und Fristen." },
+          { type: "paragraph", text: "Nicht alles muss also bis zum 31. Dezember erledigt sein. Wichtig ist, dass die Daten rechtzeitig vollständig vorliegen." },
+        ],
+      },
+      {
+        h: "6. MWST-Abrechnungen überprüfen",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "MWST-pflichtige Unternehmen sollten prüfen, ob die bisher abgerechneten Umsätze und Vorsteuern mit der Finanzbuchhaltung übereinstimmen." },
+          { type: "paragraph", text: "Besonders relevant sind:" },
+          {
+            type: "list",
+            items: [
+              "Vollständige Erfassung der steuerbaren Umsätze",
+              "Korrekte Behandlung von Auslandgeschäften",
+              "Nachvollziehbare Vorsteuerabzüge",
+              "Unstimmigkeiten zwischen Buchhaltung und MWST-Abrechnungen",
+            ],
+          },
+          { type: "paragraph", text: "Die ESTV verlangt eine Abstimmung der MWST-Abrechnungen mit dem Jahresabschluss. Festgestellte Fehler sind nach den geltenden Regeln zu berichtigen." },
+          { type: "paragraph", text: "Der endgültige Abgleich erfolgt anhand der vollständigen Jahreszahlen – nicht zwingend schon im Dezember." },
+          { type: "paragraph", text: "Weitere Informationen finden Sie auch in unserem [Ratgeber zur MWST-Pflicht in der Schweiz](/ratgeber/mwst-pflicht-schweiz)." },
+        ],
+      },
+      {
+        h: "7. Legale Steueroptimierung rechtzeitig prüfen",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Zum Jahresende lohnt sich ein Blick auf die steuerliche Situation Ihres Unternehmens." },
+          { type: "paragraph", text: "Dabei geht es nicht darum, künstlich Kosten zu erzeugen oder beliebige Buchungen vorzunehmen. Ziel ist es, gesetzlich zulässige Möglichkeiten korrekt zu nutzen." },
+          { type: "paragraph", text: "Mögliche Prüfpunkte sind:" },
+          {
+            type: "list",
+            items: [
+              "Wurden sämtliche geschäftsmässig begründeten Aufwendungen berücksichtigt?",
+              "Sind zulässige Abschreibungen auf Geschäftsanlagen korrekt erfasst?",
+              "Sind notwendige Wertberichtigungen oder sachlich begründete Rückstellungen zu prüfen?",
+              "Wurden Aufwendungen und Erträge periodengerecht zugeordnet?",
+              "Gibt es geplante Investitionen, deren wirtschaftlicher und steuerlicher Zeitpunkt vorab besprochen werden sollte?",
+            ],
+          },
+          { type: "paragraph", text: "Nicht jede Abschreibung oder Rückstellung ist automatisch steuerlich abzugsfähig. Die Zulässigkeit hängt vom konkreten Sachverhalt und den geltenden Vorschriften ab." },
+          { type: "paragraph", text: "**Unser Tipp:** Steuerliche Fragen möglichst noch vor dem Bilanzstichtag mit Ihrem Treuhänder besprechen. Manche Entscheidungen lassen sich nach dem Jahreswechsel nicht mehr rückwirkend gestalten." },
+        ],
+      },
+      {
+        h: "Was bis Ende Dezember vorbereitet sein sollte",
+        p: [],
+        blocks: [
+          {
+            type: "table",
+            label: "Zeitplan für die Jahresendvorbereitung 2026",
+            headers: ["Zeitpunkt", "Schwerpunkt"],
+            rows: [
+              ["Jetzt im Dezember 2026", "Fehlende Belege, offene Buchungen und Konten prüfen; Lohn- und Steuerfragen klären"],
+              ["Zum Bilanzstichtag", "Inventar, Bestände und relevante Geschäftsfälle vollständig dokumentieren"],
+              ["Anfang 2027", "Letzte Dezemberbelege ergänzen, Jahresabschluss erstellen und erforderliche Deklarationen einreichen"],
+            ],
+          },
+          { type: "paragraph", text: "Ein guter Jahresabschluss beginnt mit einer gut organisierten laufenden Buchhaltung. Nicht jeder Punkt muss im Dezember fertig abgeschlossen sein – aber offene Aufgaben sollten bekannt und Verantwortlichkeiten geklärt sein." },
+        ],
+      },
+      {
+        h: "Unterstützung durch StartSaldo",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "**Ist Ihre Buchhaltung für 2026 noch nicht auf dem aktuellen Stand?**" },
+          { type: "paragraph", text: "StartSaldo unterstützt Schweizer KMU, GmbHs und Start-ups bei der [Finanzbuchhaltung](/finanzbuchhaltung), Lohnadministration, MWST und beim [Jahresabschluss](/jahresabschluss)." },
+          { type: "paragraph", text: "Wir helfen Ihnen, offene Arbeiten zu ordnen, fehlende Unterlagen zu identifizieren und den Jahresabschluss fachlich vorzubereiten. Auch mögliche steuerliche Gestaltungsspielräume können wir gemeinsam prüfen." },
+          { type: "paragraph", text: "**Sie möchten das Geschäftsjahr 2026 sauber abschliessen und gut vorbereitet ins neue Jahr starten?**" },
+          { type: "cta", label: "Jetzt kostenloses Erstgespräch vereinbaren", to: "/termin" },
+        ],
+      },
+      {
+        h: "Quellen und Stand",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "[SECO KMU-Portal – Buchhaltungspflicht für Handelsgesellschaften](https://www.kmu.admin.ch/de/buchhaltungspflicht-fuer-handelsgesellschaften)" },
+          { type: "paragraph", text: "[SVA Schwyz – Lohnbeiträge und Lohndeklaration](https://www.sva-sz.ch/dienstleistungen/ahv-beitraege/lohnbeitraege)" },
+          { type: "paragraph", text: "[Suva – Lohndeklaration](https://www.suva.ch/de-ch/versicherung/loehne-und-praemien/lohndeklaration)" },
+          { type: "paragraph", text: "[ESTV – MWST-Jahresabstimmung](https://www.estv.admin.ch/de/mwst-jahresabstimmung)" },
+          { type: "paragraph", text: "[Kanton Schwyz – Steuerwissen für Unternehmen](https://www.sz.ch/verwaltung/finanzdepartement/steuerverwaltung/unternehmen/steuerwissen.html/8756-8758-8802-10332-10354-13198-13201)" },
+          { type: "paragraph", text: "*Stand: Dezember 2026. Dieser Beitrag bietet allgemeine Informationen und ersetzt keine individuelle steuerliche oder rechtliche Beratung.*" },
+        ],
+      },
+    ],
+    en: {
+      title: "Year-end 2026: 7 things Swiss SMEs should review now",
+      desc: "A practical year-end checklist for Swiss SMEs and start-ups: prepare receipts, bookkeeping, accruals, payroll, VAT and taxes in good time.",
+      seoTitle: "Year-end 2026 checklist for Swiss SMEs | StartSaldo",
+      metaDescription: "Year-end 2026: 7 checks for Swiss SMEs covering receipts, bookkeeping, inventory, AHV, VAT and taxes, with a clear year-end checklist.",
+      category: "Year-end accounts",
+      cta: "Book a free initial consultation",
+      defaultNote: false,
+      lead: [
+        "The 2026 financial year is drawing to a close. Collecting missing receipts, clarifying outstanding entries and preparing payroll and VAT documents now will make the subsequent year-end accounts easier. It is also worth reviewing potential tax planning options in good time and within the legal framework. This checklist is intended primarily for Swiss SMEs and GmbHs whose financial year ends on 31 December 2026.",
+      ],
+      sections: [
+        {
+          h: "1. Collect missing receipts and invoices",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Have you recorded all business receipts for the current year? Particularly in small companies, individual expense receipts, credit card statements or supplier invoices are sometimes left outstanding." },
+            { type: "paragraph", text: "Check in particular:" },
+            {
+              type: "list",
+              items: [
+                "Incoming and outgoing invoices",
+                "Business expenses and credit card receipts",
+                "Bank and payment service provider statements",
+                "Receipts for major purchases",
+                "Supplier invoices still outstanding",
+              ],
+            },
+            { type: "paragraph", text: "The more complete your documents are, the fewer queries will arise when preparing the year-end accounts." },
+          ],
+        },
+        {
+          h: "2. Reconcile entries and accounts",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Collected receipts alone are not enough. The associated business transactions must also be recorded completely and correctly." },
+            { type: "paragraph", text: "Compare your bookkeeping with the available bank, credit card and cash records. Look out for:" },
+            {
+              type: "list",
+              items: [
+                "Business transactions not yet recorded",
+                "Duplicate or unclear entries",
+                "Unallocated incoming payments",
+                "Outstanding account reconciliations",
+              ],
+            },
+            { type: "paragraph", text: "Transactions from the last weeks of December will be added after the turn of the year. The key point is that the subsequent [annual accounts](/jahresabschluss) accurately reflect the entire financial year." },
+          ],
+        },
+        {
+          h: "3. Review outstanding invoices and accruals",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Which customer invoices are still outstanding? Which supplier invoices have not yet been paid?" },
+            { type: "paragraph", text: "An up-to-date overview helps not only with bookkeeping, but also with liquidity planning for early 2027." },
+            { type: "paragraph", text: "You should also review services already provided but not yet invoiced, as well as expenses and income spanning financial years." },
+            { type: "paragraph", text: "**Important:** The payment date alone does not determine the financial year to which an expense or income item belongs. For a GmbH, the applicable financial reporting rules must be observed." },
+          ],
+        },
+        {
+          h: "4. Check inventory and fixed assets",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "If your company stocks goods or materials, you should prepare the inventory count for the balance sheet date. Major purchases and sales of business assets also belong on the list." },
+            { type: "paragraph", text: "For example, check whether:" },
+            {
+              type: "list",
+              items: [
+                "Inventory can be recorded in full",
+                "New assets are correctly documented",
+                "Asset disposals or write-offs have been recorded",
+                "Necessary impairment adjustments and depreciation need to be reviewed",
+              ],
+            },
+            { type: "paragraph", text: "This information provides an important basis for an accurate balance sheet." },
+          ],
+        },
+        {
+          h: "5. Prepare SVA, AHV and insurance information",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "For companies with employees, year-end brings additional administrative work." },
+            { type: "paragraph", text: "Check payroll records in particular, any 13th-month salary, agreed bonus payments and outstanding holiday and overtime entitlements." },
+            { type: "paragraph", text: "You should also prepare annual reports for the relevant bodies:" },
+            {
+              type: "list",
+              items: [
+                "**AHV compensation office or SVA:** Final salary declaration for the 2026 contribution year",
+                "**Accident insurance (UVG):** Actual payroll totals and required annual reports",
+                "**Occupational pension fund (BVG):** Relevant salary and personnel changes",
+                "**Other insurance:** For example daily sickness benefits insurance, where applicable",
+              ],
+            },
+            { type: "paragraph", text: "The AHV salary declaration for 2026 must generally reach the compensation office **by 30 January 2027**. The respective reporting conditions and deadlines apply to other insurance providers." },
+            { type: "paragraph", text: "Not everything therefore has to be completed by 31 December. The important thing is that complete data is available in good time." },
+          ],
+        },
+        {
+          h: "6. Review VAT returns",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "VAT-registered companies should check whether the turnover and input tax reported to date match their financial accounting records." },
+            { type: "paragraph", text: "The following points are particularly relevant:" },
+            {
+              type: "list",
+              items: [
+                "Complete recording of taxable turnover",
+                "Correct treatment of international transactions",
+                "Traceable input tax deductions",
+                "Discrepancies between bookkeeping and VAT returns",
+              ],
+            },
+            { type: "paragraph", text: "The Federal Tax Administration requires VAT returns to be reconciled with the annual accounts. Any errors identified must be corrected in accordance with the applicable rules." },
+            { type: "paragraph", text: "The final reconciliation is based on complete annual figures – not necessarily already in December." },
+            { type: "paragraph", text: "You can find further information in our [guide to VAT liability in Switzerland](/ratgeber/mwst-pflicht-schweiz)." },
+          ],
+        },
+        {
+          h: "7. Review lawful tax planning in good time",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Year-end is a good time to review your company's tax situation." },
+            { type: "paragraph", text: "This is not about artificially generating costs or making arbitrary entries. The aim is to make correct use of legally permissible options." },
+            { type: "paragraph", text: "Possible points to review include:" },
+            {
+              type: "list",
+              items: [
+                "Have all commercially justified expenses been taken into account?",
+                "Has permissible depreciation on business assets been recorded correctly?",
+                "Do necessary impairment adjustments or factually justified provisions need to be reviewed?",
+                "Have expenses and income been allocated to the correct period?",
+                "Are planned investments due whose commercial and tax timing should be discussed in advance?",
+              ],
+            },
+            { type: "paragraph", text: "Not every depreciation charge or provision is automatically tax-deductible. Eligibility depends on the specific circumstances and applicable regulations." },
+            { type: "paragraph", text: "**Our tip:** Discuss tax matters with your accountant before the balance sheet date wherever possible. Some decisions can no longer be made retrospectively after the turn of the year." },
+          ],
+        },
+        {
+          h: "What should be prepared by the end of December",
+          p: [],
+          blocks: [
+            {
+              type: "table",
+              label: "Schedule for year-end preparation 2026",
+              headers: ["Timing", "Focus"],
+              rows: [
+                ["Now in December 2026", "Review missing receipts, outstanding entries and accounts; clarify payroll and tax matters"],
+                ["At the balance sheet date", "Fully document inventory, stock levels and relevant business transactions"],
+                ["Early 2027", "Add final December receipts, prepare annual accounts and submit required declarations"],
+              ],
+            },
+            { type: "paragraph", text: "Good annual accounts start with well-organised ongoing bookkeeping. Not every item has to be completed in December – but outstanding tasks should be known and responsibilities clarified." },
+          ],
+        },
+        {
+          h: "Support from StartSaldo",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "**Is your bookkeeping for 2026 not yet up to date?**" },
+            { type: "paragraph", text: "StartSaldo supports Swiss SMEs, GmbHs and start-ups with [financial accounting](/finanzbuchhaltung), payroll administration, VAT and [annual accounts](/jahresabschluss)." },
+            { type: "paragraph", text: "We help you organise outstanding work, identify missing documents and prepare the annual accounts professionally. We can also review potential tax planning options with you." },
+            { type: "paragraph", text: "**Would you like to close the 2026 financial year properly and start the new year well prepared?**" },
+            { type: "cta", label: "Book a free initial consultation now", to: "/termin" },
+          ],
+        },
+        {
+          h: "Sources and last updated",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "[SECO SME Portal – bookkeeping obligations for commercial companies (German)](https://www.kmu.admin.ch/de/buchhaltungspflicht-fuer-handelsgesellschaften)" },
+            { type: "paragraph", text: "[SVA Schwyz – salary contributions and salary declaration (German)](https://www.sva-sz.ch/dienstleistungen/ahv-beitraege/lohnbeitraege)" },
+            { type: "paragraph", text: "[Suva – salary declaration (German)](https://www.suva.ch/de-ch/versicherung/loehne-und-praemien/lohndeklaration)" },
+            { type: "paragraph", text: "[Federal Tax Administration – annual VAT reconciliation (German)](https://www.estv.admin.ch/de/mwst-jahresabstimmung)" },
+            { type: "paragraph", text: "[Canton of Schwyz – tax information for companies (German)](https://www.sz.ch/verwaltung/finanzdepartement/steuerverwaltung/unternehmen/steuerwissen.html/8756-8758-8802-10332-10354-13198-13201)" },
+            { type: "paragraph", text: "*Last updated: December 2026. This article provides general information and does not replace individual tax or legal advice.*" },
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "buchhaltung-selber-machen-oder-auslagern",
     title: "Buchhaltung selber machen oder auslagern? Entscheidungshilfe für Schweizer KMU",
     desc: "Selber führen, teilweise oder vollständig auslagern? Eine Entscheidungshilfe für Schweizer KMU und Start-ups mit Vergleich und fünf Leitfragen.",
