@@ -37,7 +37,7 @@
 - [x] Hero-Foto blendet beim Öffnen der Seite sanft ein (wie die übrigen Hero-Elemente); Endposition auf Computer, Tablet und Handy geprüft, reduzierte Bewegung respektiert.
 
 - [x] Frühere Software-Nennungen überall entfernt; Datenspeicherung ausschliesslich mit kurzer Proton-Beschreibung (DE/EN, Startseite, Leistungsseiten, Impressum/Datenschutz, llms.txt).
-- [x] Ratgeber-Bereich (/ratgeber) mit 5 Beiträgen: vier deutsch/englisch, Treuhandkosten nur deutsch.
+- [x] Ratgeber-Bereich (/ratgeber) mit 6 Beiträgen: fünf deutsch/englisch, Treuhandkosten nur deutsch.
 - [x] Freigegebenen deutschen Artikel «Treuhänder-Kosten für eine GmbH» mit Preistabelle, FAQ, Quellen, internen Links und SEO-Daten eingebunden; Desktop/Mobil, SSR und Links geprüft. Kein englischer Artikel ohne freigegebene Übersetzung.
 - [x] Neuen Ratgeber «Buchhaltung selber machen oder auslagern?» auf Deutsch und Englisch mit Vergleichstabelle, fünf Entscheidungsfragen, FAQ, Quellen und Querverlinkungen eingebunden; Handy- und Desktopdarstellung geprüft.
 - [x] Preisratgeber: Alle acht Fragen unter «Häufige Fragen» zusammengefasst und die vier vorherigen Frage-Zwischentitel sachlich formuliert.
@@ -57,4 +57,4 @@
 - [x] Aargau, St. Gallen, Bern und Basel aus gelieferten Texten (DE/EN) ergänzt: alle sieben offiziellen Quellen erreichbar, Tabelle und FAQ integriert, Regionslinks und Ratgeber-Verweise ergänzt; acht Seiten auf drei Bildschirmgrössen inkl. Sprachwechsel, Ratgeber und Termin geprüft. 30 Tests bestanden.
 - [ ] Vier zusätzliche Regionen auf Vercel veröffentlichen – wartet auf den externen Deployment-Workflow der Betreiberin.
 - [x] Alle fünf Ratgeber mit den gelieferten Fassungen auf einen gemeinsamen Aufbau vereinheitlicht; DE/EN, Tabellen, Checklisten, Quellen und Darstellung bei 390, 623 und 1280 px geprüft.
-- [ ] Neuen Ratgeber «Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten» auf Deutsch und Englisch im bestehenden Stil einbinden; Quellen, Querverlinkungen, SEO-Daten und responsive Darstellung prüfen.
+- [x] Neuen Ratgeber «Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten» auf Deutsch und Englisch im bestehenden Stil eingebunden; fünf offizielle Quellen, Querverlinkungen, SEO-Daten, Sitemap, Sprachwechsel, Terminlink und Darstellung bei 390, 623 und 1280 px geprüft. 44 Tests bestanden.
