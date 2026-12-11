@@ -153,6 +153,10 @@
   --success: oklch(0.48 0.06 157);
   --warm-accent: oklch(0.40 0.052 55);
   --warm-soft: oklch(0.92 0.022 65);
+  --guide-date-surface: transparent;
+  --guide-number-surface: var(--sage-soft);
+  --guide-number-foreground: #000000;
+  --guide-check: #A42C29;
   --band-surface: var(--deep);
   --band-foreground: var(--primary-foreground);
   --band-accent: var(--sage);
@@ -178,6 +182,10 @@
 :root[data-site-theme="light"] {
   --warm-accent: oklch(0.44 0.060 55);
   --warm-soft: oklch(0.95 0.016 65);
+  --guide-date-surface: var(--warm-soft);
+  --guide-number-surface: var(--warm-soft);
+  --guide-number-foreground: var(--warm-accent);
+  --guide-check: var(--warm-accent);
   --band-surface: var(--sage-soft);
   --band-foreground: var(--foreground);
   --band-accent: var(--primary);
@@ -261,6 +269,19 @@
 }
 
 /* Small, reversible coffee accents; never replace the section surfaces. */
+@utility guide-date {
+  background-color: var(--guide-date-surface);
+}
+
+@utility guide-number {
+  background-color: var(--guide-number-surface);
+  color: var(--guide-number-foreground);
+}
+
+@utility guide-check {
+  color: var(--guide-check);
+}
+
 @utility warm-link {
   transition: color 180ms ease, text-decoration-color 180ms ease;
   &:hover, &:focus-visible {
