@@ -11,7 +11,6 @@ export function businessJsonLd(lang: Lang) {
       name: "StartSaldo",
       url: lang === "de" ? SITE + "/" : SITE + "/en",
       email: "info@startsaldo.ch",
-      telephone: "+41 76 629 50 56",
       description:
         lang === "de"
           ? "Persönliche Finanz- und Lohnbuchhaltung für Schweizer KMU und Start-ups – inklusive Buchhaltung für Firmen mit Krypto-Transaktionen."
@@ -33,7 +32,7 @@ export function businessJsonLd(lang: Lang) {
   };
 }
 
-/** Shared link-preview tags (WhatsApp, LinkedIn, iMessage) for every page. */
+/** Shared link-preview tags (LinkedIn, iMessage) for every page. */
 export function shareMeta(lang: Lang) {
   const img = "https://www.startsaldo.ch/og/startsaldo-team.jpg";
   return [

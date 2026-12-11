@@ -1793,7 +1793,6 @@ export function serviceJsonLd(slug: ServiceSlug, lang: Lang) {
             name: "StartSaldo",
             url: home,
             email: "info@startsaldo.ch",
-            telephone: "+41 76 629 50 56",
             address: {
               "@type": "PostalAddress",
               streetAddress: "Schoosstrasse 3",

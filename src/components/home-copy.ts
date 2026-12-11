@@ -62,7 +62,6 @@ const de = {
     ["Entspannt zurücklehnen", "Buchhaltung, Löhne und Fristen erledigen wir zuverlässig und termingerecht."],
   ] as [string, string][],
   stepsBtn: "Erstgespräch buchen",
-  whatsapp: "Kurze Frage? Via WhatsApp schreiben",
   faq: [
     ["Wie läuft der Einstieg ab?", "In 3 Schritten zu Ihrer Buchhaltung:\n1 Kostenloses Erstgespräch – Wir lernen uns kennen und klären Ihre Bedürfnisse – und wie wir Sie am besten entlasten können.\n2 Einfache Übergabe – Sie übermitteln uns Ihre Unterlagen digital. Wir richten alles sauber ein.\n3 Entspannt zurücklehnen – Buchhaltung, Löhne und Fristen erledigen wir zuverlässig und termingerecht."],
     ["Wie sieht eine Zusammenarbeit aus?", "1 Kennenlernen – Wir besprechen Ihr Unternehmen, Ihre aktuelle Situation und Ihren Bedarf.\n2 Zusammenarbeit definieren – Wir klären Aufgaben, Zuständigkeiten, Termine und Abläufe.\n3 Laufend betreuen – Wir übernehmen die vereinbarten Aufgaben zuverlässig und bleiben Ihre direkten Ansprechpartnerinnen."],
@@ -160,7 +159,6 @@ const en: typeof de = {
     ["Sit back and relax", "We handle bookkeeping, payroll and deadlines reliably and on time."],
   ],
   stepsBtn: "Book a consultation",
-  whatsapp: "Quick question? Message us on WhatsApp",
   faq: [
     ["How do we get started?", "Your accounting in 3 steps:\n1 Free initial consultation – We get to know each other and clarify your needs – and how we can best support you.\n2 Simple handover – You send us your documents digitally. We set everything up properly.\n3 Sit back and relax – We handle accounting, payroll and deadlines reliably and on time."],
     ["What does working together look like?", "1 Getting to know you – We discuss your company, your current situation and your needs.\n2 Defining the collaboration – We clarify tasks, responsibilities, deadlines and processes.\n3 Ongoing support – We reliably take care of the agreed tasks and remain your direct contacts."],

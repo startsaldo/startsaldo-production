@@ -58,3 +58,5 @@
 - [ ] Vier zusätzliche Regionen auf Vercel veröffentlichen – wartet auf den externen Deployment-Workflow der Betreiberin.
 - [x] Alle fünf Ratgeber mit den gelieferten Fassungen auf einen gemeinsamen Aufbau vereinheitlicht; DE/EN, Tabellen, Checklisten, Quellen und Darstellung bei 390, 623 und 1280 px geprüft.
 - [x] Neuen Ratgeber «Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten» auf Deutsch und Englisch im bestehenden Stil eingebunden; fünf offizielle Quellen, Querverlinkungen, SEO-Daten, Sitemap, Sprachwechsel, Terminlink und Darstellung bei 390, 623 und 1280 px geprüft. 44 Tests bestanden.
+
+- [x] Handynummer und WhatsApp aus allen deutschen/englischen Seiten und Suchmaschinenangaben entfernt; 53 Seiten, Handy-/Computeransicht und 45 Tests geprüft. E-Mail und Terminbuchung bleiben erhalten; live nach Vercel-Veröffentlichung.

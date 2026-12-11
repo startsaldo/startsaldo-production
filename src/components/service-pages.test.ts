@@ -1,6 +1,23 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { regionOrder, navOrder, serviceHead, serviceJsonLd, servicePaths, services } from "@/components/service-pages";
+import { businessJsonLd } from "@/components/structured-data";
+
+describe("Public contact channels", () => {
+  it("omits the mobile number from both language versions of business and service data", () => {
+    for (const lang of ["de", "en"] as const) {
+      const business = JSON.parse(businessJsonLd(lang).children);
+      assert.equal(Object.hasOwn(business, "telephone"), false);
+      assert.equal(business.email, "info@startsaldo.ch");
+      for (const slug of Object.keys(services) as (keyof typeof services)[]) {
+        const schema = JSON.parse(serviceJsonLd(slug, lang).children);
+        const provider = schema["@graph"][0].provider;
+        assert.equal(Object.hasOwn(provider, "telephone"), false);
+        assert.equal(provider.email, "info@startsaldo.ch");
+      }
+    }
+  });
+});
 
 describe("Additional regions", () => {
   for (const [company, delegated] of [

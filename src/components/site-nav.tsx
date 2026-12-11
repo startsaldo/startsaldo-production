@@ -125,7 +125,6 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           <div className="md:mx-auto md:w-fit"><FooterServiceLinks lang={lang} /></div>
           <div className="text-sm leading-7 md:justify-self-end">
             <a href="mailto:info@startsaldo.ch">info@startsaldo.ch</a><br />
-            <a href="tel:+41766295056">+41 76 629 50 56</a><br />
             Schoosstrasse 3, 6418 Rothenthurm
           </div>
         </div>

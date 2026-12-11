@@ -37,7 +37,7 @@ const content: Record<LegalKind, Record<Lang, { title: string; blocks: Block[] }
       title: "Impressum",
       blocks: [
         { h: "Betreiberin der Website", p: ["StartSaldo ist die Marke für den Accounting-Bereich der Digital Trust Solutions GmbH.", company] },
-        { h: "Kontakt", p: [["Telefon: +41 76 629 50 56", "E-Mail: info@startsaldo.ch"]] },
+        { h: "Kontakt", p: [["E-Mail: info@startsaldo.ch"]] },
         { h: "Vertretungsberechtigte Personen", p: ["Daniel Babbev, Audelia Babbev"] },
         { h: "Unternehmens-Identifikationsnummer (UID)", p: ["CHE-147.018.858"] },
         { h: "Haftungsausschluss", p: ["Die Inhalte dieser Website wurden sorgfältig erstellt. Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir jedoch keine Gewähr. Die Informationen ersetzen keine individuelle Beratung. Für Inhalte verlinkter Websites Dritter sind ausschliesslich deren Betreiber verantwortlich."] },
@@ -48,7 +48,7 @@ const content: Record<LegalKind, Record<Lang, { title: string; blocks: Block[] }
       title: "Legal notice",
       blocks: [
         { h: "Website operator", p: ["StartSaldo is the accounting brand of Digital Trust Solutions GmbH.", companyEn] },
-        { h: "Contact", p: [["Phone: +41 76 629 50 56", "Email: info@startsaldo.ch"]] },
+        { h: "Contact", p: [["Email: info@startsaldo.ch"]] },
         { h: "Authorised representatives", p: ["Daniel Babbev, Audelia Babbev"] },
         { h: "Business identification number (UID)", p: ["CHE-147.018.858"] },
         { h: "Disclaimer", p: ["The content of this website has been prepared with care. However, we accept no liability for its accuracy, completeness or timeliness. The information does not replace individual advice. The operators of linked third-party websites are solely responsible for their content."] },
@@ -63,7 +63,6 @@ const content: Record<LegalKind, Record<Lang, { title: string; blocks: Block[] }
         { h: "Verantwortliche Stelle", p: ["Verantwortlich für die Bearbeitung von Personendaten auf dieser Website ist:", [...company, "info@startsaldo.ch"]] },
         { h: "Grundsatz", p: ["Wir bearbeiten Personendaten gemäss dem Schweizer Bundesgesetz über den Datenschutz (DSG). Wir bearbeiten nur die Daten, die für unsere Dienstleistungen und die Kommunikation mit Ihnen nötig sind, und geben sie nicht zu Werbezwecken weiter."] },
         { h: "Kontaktformular und E-Mail", p: ["Wenn Sie uns über das Kontaktformular oder per E-Mail schreiben, bearbeiten wir Ihre Angaben (Name, Firma, E-Mail, Telefon, Nachricht), um Ihre Anfrage zu beantworten. Die Nachrichten aus dem Kontaktformular werden über den E-Mail-Dienst Resend an uns zugestellt. Unsere E-Mails laufen über Proton (Proton AG, Genf)."] },
-        { h: "WhatsApp", p: ["Für kurze Rückfragen können Sie uns über WhatsApp (Meta Platforms, USA) erreichen. Bitte senden Sie uns keine sensiblen Finanz- oder Lohnunterlagen über WhatsApp – dafür nutzen wir den verschlüsselten Austausch über Proton."] },
         { h: "Terminbuchung", p: ["Für Terminbuchungen nutzen wir Proton Calendar der Proton AG, Genf. Wenn Sie einen Termin buchen, gelten zusätzlich die Datenschutzbestimmungen von Proton."] },
         { h: "Dokumentenaustausch", p: ["Für den sicheren Austausch und die Ablage von Unterlagen nutzen wir Proton. Die Daten werden verschlüsselt über Proton, einen Schweizer Anbieter, gespeichert."] },
         { h: "Datenspeicherung", p: ["Ihre Unterlagen werden bei Proton gespeichert, einem Schweizer Anbieter für verschlüsselte E-Mail- und Cloud-Speicherdienste. Ihre Daten werden dort nur im Rahmen des jeweiligen Auftrags bearbeitet."] },
@@ -83,7 +82,6 @@ const content: Record<LegalKind, Record<Lang, { title: string; blocks: Block[] }
         { h: "Controller", p: ["The controller for processing personal data on this website is:", [...companyEn, "info@startsaldo.ch"]] },
         { h: "Principle", p: ["We process personal data in accordance with the Swiss Federal Act on Data Protection (FADP). We only process data needed for our services and for communicating with you, and we do not share it for advertising purposes."] },
         { h: "Contact form and email", p: ["When you write to us via the contact form or by email, we process your details (name, company, email, phone, message) to answer your enquiry. Messages from the contact form are delivered to us via the email service Resend. Our emails run on Proton (Proton AG, Geneva)."] },
-        { h: "WhatsApp", p: ["For quick questions you can reach us via WhatsApp (Meta Platforms, USA). Please do not send sensitive financial or payroll documents via WhatsApp – for those we use encrypted exchange via Proton."] },
         { h: "Appointment booking", p: ["For appointment bookings we use Proton Calendar by Proton AG, Geneva. When you book an appointment, Proton's privacy policy also applies."] },
         { h: "Document exchange", p: ["For the secure exchange and storage of documents we use Proton. The data is stored encrypted via Proton, a Swiss provider."] },
         { h: "Data storage", p: ["Your documents are stored with Proton, a Swiss provider of encrypted email and cloud storage services. Your data is processed there only within the scope of the respective engagement."] },
