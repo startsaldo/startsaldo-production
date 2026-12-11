@@ -120,6 +120,8 @@
   --color-band-accent: var(--band-accent);
   --color-band-hover: var(--band-hover);
   --color-footer-surface: var(--footer-surface);
+  --color-warm-accent: var(--warm-accent);
+  --color-warm-soft: var(--warm-soft);
   --radius-button: 0.75rem;
 }
 
@@ -149,6 +151,8 @@
   --sage-soft: oklch(0.96 0.014 153);
   --deep: oklch(0.29 0.052 161);
   --success: oklch(0.48 0.06 157);
+  --warm-accent: oklch(0.40 0.052 55);
+  --warm-soft: oklch(0.92 0.022 65);
   --band-surface: var(--deep);
   --band-foreground: var(--primary-foreground);
   --band-accent: var(--sage);
@@ -172,6 +176,8 @@
 }
 
 :root[data-site-theme="light"] {
+  --warm-accent: oklch(0.44 0.060 55);
+  --warm-soft: oklch(0.95 0.016 65);
   --band-surface: var(--sage-soft);
   --band-foreground: var(--foreground);
   --band-accent: var(--primary);
@@ -252,6 +258,15 @@
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+/* Small, reversible coffee accents; never replace the section surfaces. */
+@utility warm-link {
+  transition: color 180ms ease, text-decoration-color 180ms ease;
+  &:hover, &:focus-visible {
+    color: var(--warm-accent);
+    text-decoration-color: var(--warm-accent);
+  }
 }
 
 @utility heading-xl {

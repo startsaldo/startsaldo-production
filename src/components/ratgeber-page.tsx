@@ -30,7 +30,7 @@ export function RatgeberIndex({ lang }: { lang: GuideLang }) {
             const a = localize(raw, lang);
             const cls = "flex h-full flex-col rounded-[20px] bg-sage-soft p-6 transition-colors hover:bg-sage md:rounded-[24px] md:p-8";
             const inner = (<>
-              <span className="text-xs font-semibold uppercase tracking-wide text-primary">{a.category}</span>
+              <span className="self-start rounded-md bg-warm-soft px-2.5 py-1 text-xs font-semibold uppercase tracking-wide text-warm-accent">{a.category}</span>
               <h2 className="mt-3 text-[22px] font-semibold leading-tight">{a.title}</h2>
               <p className="mt-3 flex-1 text-[15px] leading-6 text-muted-foreground">{a.desc}</p>
               <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">{c.more}<ArrowRight className="size-4" /></span>
@@ -60,7 +60,7 @@ const relatedServices: Record<string, ServiceSlug[]> = {
   "aufbewahrungspflicht-geschaeftsunterlagen": ["finanzbuchhaltung", "jahresabschluss", "st-gallen"],
 };
 
-const contentLinkClass = "font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary";
+const contentLinkClass = "warm-link font-medium text-primary underline decoration-primary/30 underline-offset-4";
 
 function ContentLink({ href, children, lang }: { href: string; children: ReactNode; lang: GuideLang }) {
   const path = href.replace("https://www.startsaldo.ch", "");
@@ -139,7 +139,7 @@ function ArticleBlocks({ blocks, lang, compact = false }: { blocks: ArticleBlock
               <ol key={i} className="space-y-3 rounded-[20px] bg-sage-soft p-5 md:p-6">
                 {block.items.map((item, index) => (
                   <li key={item} className="flex gap-3 text-[15px] leading-6">
-                    <span aria-hidden="true" className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-card text-xs font-semibold text-primary">{index + 1}</span>
+                    <span aria-hidden="true" className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-warm-soft text-xs font-semibold text-warm-accent">{index + 1}</span>
                     <span><InlineText text={item} lang={lang} /></span>
                   </li>
                 ))}
@@ -148,7 +148,7 @@ function ArticleBlocks({ blocks, lang, compact = false }: { blocks: ArticleBlock
           }
           return (
             <ul key={i} className="space-y-3 rounded-[20px] bg-sage-soft p-5 md:p-6">
-              {block.items.map((item) => <li key={item} className="flex gap-3 text-[15px] leading-6"><Check className="mt-1 size-4 shrink-0 text-success" strokeWidth={1.75} /><span><InlineText text={item} lang={lang} /></span></li>)}
+              {block.items.map((item) => <li key={item} className="flex gap-3 text-[15px] leading-6"><Check className="mt-1 size-4 shrink-0 text-warm-accent" strokeWidth={1.75} /><span><InlineText text={item} lang={lang} /></span></li>)}
             </ul>
           );
         }
@@ -185,7 +185,10 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
       <section className="section-pad bg-band-surface text-band-foreground">
         <div className="section-shell max-w-[820px]">
           <Link to={lang === "de" ? "/ratgeber" : "/en/guides"} className="text-sm text-band-foreground/70 hover:text-band-accent">{c.back}</Link>
-          <p className="mt-6 text-xs font-semibold uppercase tracking-wide text-band-accent">{a.category} · {date}</p>
+          <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold">
+            <span className="uppercase tracking-wide text-band-accent">{a.category}</span>
+            <time dateTime={a.date} className="rounded-md bg-warm-soft px-2.5 py-1.5 text-warm-accent">{date}</time>
+          </div>
           <h1 className="mt-3 heading-lg">{a.title}</h1>
           <p className="mt-5 text-base leading-7 text-band-foreground/75 md:text-[18px]">{a.desc}</p>
         </div>

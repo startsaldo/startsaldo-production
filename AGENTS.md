@@ -26,3 +26,4 @@
 - Service pages and Ratgeber articles cross-link via relatedGuides (service-page.tsx) and relatedServices (ratgeber-page.tsx); extend both maps when adding pages or articles.
 
 - Regional service blocks may include introductory paragraphs and official source links, pages may include a two-column task table, and FAQs may link to an available guide; reuse the shared page layout to preserve the site design.
+- Keep experimental small colour accents in dedicated theme-aware global tokens and scoped utilities, so they can be adjusted without changing section colours or primary actions.

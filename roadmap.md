@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Vier dezente Braun-Beispiele im Ratgeber (Kategorie, Datum, Listenpunkte, Linkzustand) für beide Anzeigemodi eingebaut; Handy/Computer, Farbwechsel bei Links und 45 bestehende Tests geprüft. Sektionsflächen, Fotos und Hauptbuttons unverändert.
+
 - [x] Use the supplied joint portrait as the hero background, keep the animation below, and verify both languages and screen sizes.
 
 - [x] Add a selectable light mode with reversed dark-band colours and verify switching on both languages.
