@@ -154,6 +154,7 @@
   --warm-accent: oklch(0.40 0.052 55);
   --warm-soft: oklch(0.92 0.022 65);
   --guide-date-surface: transparent;
+  --guide-date-foreground: var(--band-foreground);
   --guide-number-surface: var(--sage-soft);
   --guide-number-foreground: #000000;
   --guide-check: #A42C29;
@@ -183,6 +184,7 @@
   --warm-accent: oklch(0.44 0.060 55);
   --warm-soft: oklch(0.95 0.016 65);
   --guide-date-surface: var(--warm-soft);
+  --guide-date-foreground: var(--warm-accent);
   --guide-number-surface: var(--warm-soft);
   --guide-number-foreground: var(--warm-accent);
   --guide-check: var(--warm-accent);
@@ -271,6 +273,7 @@
 /* Small, reversible coffee accents; never replace the section surfaces. */
 @utility guide-date {
   background-color: var(--guide-date-surface);
+  color: var(--guide-date-foreground);
 }
 
 @utility guide-number {

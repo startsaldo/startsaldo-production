@@ -187,7 +187,7 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
           <Link to={lang === "de" ? "/ratgeber" : "/en/guides"} className="text-sm text-band-foreground/70 hover:text-band-accent">{c.back}</Link>
           <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold">
             <span className="uppercase tracking-wide text-band-accent">{a.category}</span>
-            <time dateTime={a.date} className="guide-date rounded-md px-2.5 py-1.5 text-warm-accent">{date}</time>
+            <time dateTime={a.date} className="guide-date rounded-md px-2.5 py-1.5">{date}</time>
           </div>
           <h1 className="mt-3 heading-lg">{a.title}</h1>
           <p className="mt-5 text-base leading-7 text-band-foreground/75 md:text-[18px]">{a.desc}</p>

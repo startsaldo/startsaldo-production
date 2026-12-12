@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Ratgeber im Dunkelmodus: Datum ohne Hintergrund und gut lesbar, Nummerierung schwarz, Listenhäkchen in #A42C29; Hellmodus unverändert, Handy und Computer geprüft.
+
 - [x] Vier dezente Braun-Beispiele im Ratgeber (Kategorie, Datum, Listenpunkte, Linkzustand) für beide Anzeigemodi eingebaut; Handy/Computer, Farbwechsel bei Links und 45 bestehende Tests geprüft. Sektionsflächen, Fotos und Hauptbuttons unverändert.
 
 - [x] Use the supplied joint portrait as the hero background, keep the animation below, and verify both languages and screen sizes.
