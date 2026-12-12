@@ -183,11 +183,11 @@
 :root[data-site-theme="light"] {
   --warm-accent: oklch(0.44 0.060 55);
   --warm-soft: oklch(0.95 0.016 65);
-  --guide-date-surface: var(--warm-soft);
-  --guide-date-foreground: var(--warm-accent);
-  --guide-number-surface: var(--warm-soft);
-  --guide-number-foreground: var(--warm-accent);
-  --guide-check: var(--warm-accent);
+  --guide-date-surface: transparent;
+  --guide-date-foreground: var(--band-accent);
+  --guide-number-surface: var(--sage-soft);
+  --guide-number-foreground: #000000;
+  --guide-check: #A42C29;
   --band-surface: var(--sage-soft);
   --band-foreground: var(--foreground);
   --band-accent: var(--primary);

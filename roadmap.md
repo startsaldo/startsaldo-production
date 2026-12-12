@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Startseite: Haupttitel und Leistungsliste DE/EN aktualisiert, zwei gelieferte Kundenstimmen ergänzt und Pittet umbenannt; Ratgeber-Akzente in beiden Modi angeglichen, auf Computer/Handy geprüft; 58 bestehende Tests bestehen. Live nach Vercel-Veröffentlichung.
+
 - [x] IndexNow: öffentlichen Nachweis und automatische Produktionskontrolle für neue, geänderte und entfernte URLs ergänzt; 7 neue Tests, 51 bestehende Tests, alle 53 Live-Seiten und Nachweis in der Vorschau geprüft.
 - [ ] IndexNow live aktivieren und Test-URL übermitteln – wartet auf Veröffentlichung der neuen Schlüsseldatei auf Vercel und aktivierte GitHub Actions im verbundenen Repository; die Live-Schlüsselprüfung lehnt den bisherigen Stand korrekt ab.
 
