@@ -29,3 +29,4 @@
 - Keep experimental small colour accents in dedicated theme-aware global tokens and scoped utilities, so they can be adjusted without changing section colours or primary actions.
 
 - Sitemap is served by src/routes/sitemap[.]xml.ts using the versioned router-derived src/lib/sitemap.ts helper; every route requires staticData.sitemap, and optional sitemapAlternates records language paths. Local guides use articlesForLang and typed router destinations, so new content needs no XML edits. Never restore public/sitemap.xml or enable a competing generator; omit lastmod without authoritative page-specific modification dates.
+- IndexNow runs only from scripts/indexnow.mjs and the GitHub workflow against the canonical live sitemap; verify the public key before submissions and persist the inventory only on acceptance, so previews and failed runs never advance notification state.

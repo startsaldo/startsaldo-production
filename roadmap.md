@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] IndexNow: öffentlichen Nachweis und automatische Produktionskontrolle für neue, geänderte und entfernte URLs ergänzt; 7 neue Tests, 51 bestehende Tests, alle 53 Live-Seiten und Nachweis in der Vorschau geprüft.
+- [ ] IndexNow live aktivieren und Test-URL übermitteln – wartet auf Veröffentlichung der neuen Schlüsseldatei auf Vercel und aktivierte GitHub Actions im verbundenen Repository; die Live-Schlüsselprüfung lehnt den bisherigen Stand korrekt ab.
+
 - [x] Ratgeber im Dunkelmodus: Datum ohne Hintergrund und gut lesbar, Nummerierung schwarz, Listenhäkchen in #A42C29; Hellmodus unverändert, Handy und Computer geprüft.
 
 - [x] Vier dezente Braun-Beispiele im Ratgeber (Kategorie, Datum, Listenpunkte, Linkzustand) für beide Anzeigemodi eingebaut; Handy/Computer, Farbwechsel bei Links und 45 bestehende Tests geprüft. Sektionsflächen, Fotos und Hauptbuttons unverändert.
