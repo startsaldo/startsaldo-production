@@ -103,7 +103,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "Bereit, die Buchhaltung abzugeben?",
       endSub: "Erzählen Sie uns in einem kostenlosen und unverbindlichen Gespräch, wie Ihr Unternehmen aufgestellt ist.",
-      metaTitle: "Finanzbuchhaltung für KMU und Start-ups in Schwyz & der Schweiz | StartSaldo",
+      metaTitle: "Finanzbuchhaltung für Schweizer KMU und Start-ups | StartSaldo",
       metaDesc: "Laufende Buchhaltung, Debitoren, Kreditoren, Bankabstimmungen und Abschlüsse für Schweizer KMU und Start-ups – persönlich betreut von StartSaldo aus Rothenthurm.",
     },
     en: {
@@ -140,8 +140,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       process: payrollCopy.de.process.map(([a, b]) => [a, b] as [string, string]),
       faq: payrollCopy.de.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
-      metaTitle: "Lohnbuchhaltung für KMU und Start-ups in Schwyz & der Schweiz | StartSaldo",
-      metaDesc: "Lohnabrechnung, Sozialversicherungen, Ein- und Austritte, Quellensteuer und Lohnausweise für Schweizer KMU und Start-ups – persönlich betreut von StartSaldo aus Rothenthurm.",
+      metaTitle: "Lohnbuchhaltung für Schweizer KMU und Start-ups | StartSaldo",
+      metaDesc: "Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise für Schweizer KMU und Start-ups – pünktlich und persönlich betreut von StartSaldo.",
     },
     en: {
       ...payrollCopy.en,
@@ -179,7 +179,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "MWST abgeben und Ruhe haben?",
       endSub: "Wir schauen gemeinsam, was Ihr Unternehmen braucht.",
-      metaTitle: "MWST-Abrechnung für KMU und Start-ups in Schwyz & der Schweiz | StartSaldo",
+      metaTitle: "MWST-Abrechnung für Schweizer KMU und Start-ups | StartSaldo",
       metaDesc: "MWST-Anmeldung, Abrechnung mit der ESTV, Saldosteuersatz oder effektive Methode – für Schweizer KMU und Start-ups, persönlich betreut von StartSaldo.",
     },
     en: {
@@ -287,7 +287,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "Den nächsten Abschluss entspannt angehen?",
       endSub: "Erzählen Sie uns in einem kostenlosen und unverbindlichen Gespräch, was Sie brauchen.",
-      metaTitle: "Jahresabschluss für KMU und Start-ups in Schwyz & der Schweiz | StartSaldo",
+      metaTitle: "Jahresabschluss für Schweizer KMU und Start-ups | StartSaldo",
       metaDesc: "Jahresabschluss mit Bilanz, Erfolgsrechnung und Anhang für Schweizer KMU und Start-ups – persönlich und verständlich erklärt von StartSaldo.",
     },
     en: {

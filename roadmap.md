@@ -64,3 +64,8 @@
 - [x] Neuen Ratgeber «Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten» auf Deutsch und Englisch im bestehenden Stil eingebunden; fünf offizielle Quellen, Querverlinkungen, SEO-Daten, Sitemap, Sprachwechsel, Terminlink und Darstellung bei 390, 623 und 1280 px geprüft. 44 Tests bestanden.
 
 - [x] Handynummer und WhatsApp aus allen deutschen/englischen Seiten und Suchmaschinenangaben entfernt; 53 Seiten, Handy-/Computeransicht und 45 Tests geprüft. E-Mail und Terminbuchung bleiben erhalten; live nach Vercel-Veröffentlichung.
+
+- [x] Search-Console-/Bing-Prüfung 12.12.2026: vier Bing-Titel und drei Meta-Descriptions gekürzt; übrige gemeldete Seiten live technisch in Ordnung (200, Canonical, kein noindex).
+- [ ] /buchhaltung-bern liefert live 404, weil die 16-Zeichen-Adresse von der QR-Weiterleitung in vercel.json abgefangen wird – Ausnahme wartet auf Zustimmung der Betreiberin.
+- [ ] Ratgeber /ratgeber/treuhaender-wechseln-schweiz existiert nicht im Projekt – wartet auf Text/Auftrag der Betreiberin.
+- [ ] Gekürzte Titel/Descriptions auf Vercel veröffentlichen – externer Deployment-Workflow.
