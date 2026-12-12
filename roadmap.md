@@ -66,6 +66,6 @@
 - [x] Handynummer und WhatsApp aus allen deutschen/englischen Seiten und Suchmaschinenangaben entfernt; 53 Seiten, Handy-/Computeransicht und 45 Tests geprüft. E-Mail und Terminbuchung bleiben erhalten; live nach Vercel-Veröffentlichung.
 
 - [x] Search-Console-/Bing-Prüfung 12.12.2026: vier Bing-Titel und drei Meta-Descriptions gekürzt; übrige gemeldete Seiten live technisch in Ordnung (200, Canonical, kein noindex).
-- [ ] /buchhaltung-bern liefert live 404, weil die 16-Zeichen-Adresse von der QR-Weiterleitung in vercel.json abgefangen wird – Ausnahme wartet auf Zustimmung der Betreiberin.
+- [x] /buchhaltung-bern: Ausnahme in der QR-Weiterleitung (vercel.json) ergänzt, per Test abgesichert; live nach Vercel-Veröffentlichung.
 - [ ] Ratgeber /ratgeber/treuhaender-wechseln-schweiz existiert nicht im Projekt – wartet auf Text/Auftrag der Betreiberin.
 - [ ] Gekürzte Titel/Descriptions auf Vercel veröffentlichen – externer Deployment-Workflow.

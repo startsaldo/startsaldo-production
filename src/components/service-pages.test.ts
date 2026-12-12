@@ -76,3 +76,17 @@ describe("Additional regions", () => {
     });
   }
 });
+describe("QR rewrite does not shadow site pages", () => {
+  it("lets every sitemap page through while still forwarding 16-character QR codes", async () => {
+    const { readFileSync } = await import("node:fs");
+    const vercel = JSON.parse(readFileSync("vercel.json", "utf8"));
+    const source: string = vercel.rewrites[0].source;
+    const group = source.slice(source.indexOf("(") + 1, source.lastIndexOf(")"));
+    const rewrite = new RegExp(`^/(?:${group})$`);
+    const paths = [...readFileSync("public/sitemap.xml", "utf8").matchAll(/<loc>https:\/\/www\.startsaldo\.ch([^<]*)<\/loc>/g)].map((m) => m[1] || "/");
+    assert.ok(paths.includes("/buchhaltung-bern"));
+    for (const path of paths) assert.equal(rewrite.test(path), false, path);
+    assert.equal(rewrite.test("/abcdefghij123456"), true);
+    assert.equal(rewrite.test("/AbC_-fghij123456"), true);
+  });
+});
