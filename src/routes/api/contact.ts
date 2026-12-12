@@ -21,6 +21,7 @@ function escapeHtml(value: string): string {
 }
 
 export const Route = createFileRoute("/api/contact")({
+  staticData: { sitemap: false },
   server: {
     handlers: {
       POST: async ({ request }) => {

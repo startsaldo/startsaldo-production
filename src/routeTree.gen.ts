@@ -28,6 +28,7 @@ import { Route as JahresabschlussRouteImport } from './routes/jahresabschluss'
 import { Route as KryptoRouteImport } from './routes/krypto'
 import { Route as LohnbuchhaltungRouteImport } from './routes/lohnbuchhaltung'
 import { Route as MwstRouteImport } from './routes/mwst'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SteuernRouteImport } from './routes/steuern'
 import { Route as TerminRouteImport } from './routes/termin'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
@@ -149,6 +150,11 @@ const LohnbuchhaltungRoute = LohnbuchhaltungRouteImport.update({
 const MwstRoute = MwstRouteImport.update({
   id: '/mwst',
   path: '/mwst',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SteuernRoute = SteuernRouteImport.update({
@@ -308,6 +314,7 @@ export interface FileRoutesByFullPath {
   '/krypto': typeof KryptoRoute
   '/lohnbuchhaltung': typeof LohnbuchhaltungRoute
   '/mwst': typeof MwstRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/steuern': typeof SteuernRoute
   '/termin': typeof TerminRoute
   '/api/contact': typeof ApiContactRoute
@@ -355,6 +362,7 @@ export interface FileRoutesByTo {
   '/krypto': typeof KryptoRoute
   '/lohnbuchhaltung': typeof LohnbuchhaltungRoute
   '/mwst': typeof MwstRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/steuern': typeof SteuernRoute
   '/termin': typeof TerminRoute
   '/api/contact': typeof ApiContactRoute
@@ -404,6 +412,7 @@ export interface FileRoutesById {
   '/krypto': typeof KryptoRoute
   '/lohnbuchhaltung': typeof LohnbuchhaltungRoute
   '/mwst': typeof MwstRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/steuern': typeof SteuernRoute
   '/termin': typeof TerminRoute
   '/api/contact': typeof ApiContactRoute
@@ -454,6 +463,7 @@ export interface FileRouteTypes {
     | '/krypto'
     | '/lohnbuchhaltung'
     | '/mwst'
+    | '/sitemap.xml'
     | '/steuern'
     | '/termin'
     | '/api/contact'
@@ -501,6 +511,7 @@ export interface FileRouteTypes {
     | '/krypto'
     | '/lohnbuchhaltung'
     | '/mwst'
+    | '/sitemap.xml'
     | '/steuern'
     | '/termin'
     | '/api/contact'
@@ -549,6 +560,7 @@ export interface FileRouteTypes {
     | '/krypto'
     | '/lohnbuchhaltung'
     | '/mwst'
+    | '/sitemap.xml'
     | '/steuern'
     | '/termin'
     | '/api/contact'
@@ -598,6 +610,7 @@ export interface RootRouteChildren {
   KryptoRoute: typeof KryptoRoute
   LohnbuchhaltungRoute: typeof LohnbuchhaltungRoute
   MwstRoute: typeof MwstRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SteuernRoute: typeof SteuernRoute
   TerminRoute: typeof TerminRoute
   ApiContactRoute: typeof ApiContactRoute
@@ -738,6 +751,13 @@ declare module '@tanstack/react-router' {
       path: '/mwst'
       fullPath: '/mwst'
       preLoaderRoute: typeof MwstRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/steuern': {
@@ -1004,6 +1024,7 @@ const rootRouteChildren: RootRouteChildren = {
   KryptoRoute: KryptoRoute,
   LohnbuchhaltungRoute: LohnbuchhaltungRoute,
   MwstRoute: MwstRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   SteuernRoute: SteuernRoute,
   TerminRoute: TerminRoute,
   ApiContactRoute: ApiContactRoute,

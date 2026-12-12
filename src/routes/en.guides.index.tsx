@@ -6,6 +6,7 @@ const title = "Guides on accounting, VAT & company formation | StartSaldo";
 const desc = "Articles for Swiss SMEs and start-ups: company formation, accounting, payroll and VAT explained clearly.";
 
 export const Route = createFileRoute("/en/guides/")({
+  staticData: { sitemap: true, sitemapAlternates: { "de": "/ratgeber", "en": "/en/guides", "x-default": "/ratgeber" } },
   head: () => ({
     meta: [
       { title }, { name: "description", content: desc },

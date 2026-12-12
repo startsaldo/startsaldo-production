@@ -6,6 +6,7 @@ const title = "Ratgeber Buchhaltung, MWST & Gründung | StartSaldo";
 const desc = "Fachbeiträge für Schweizer KMU und Start-ups: Gründung, Buchhaltung, Lohn und Mehrwertsteuer verständlich erklärt.";
 
 export const Route = createFileRoute("/ratgeber/")({
+  staticData: { sitemap: true, sitemapAlternates: { "de": "/ratgeber", "en": "/en/guides", "x-default": "/ratgeber" } },
   head: () => ({
     meta: [
       { title }, { name: "description", content: desc },

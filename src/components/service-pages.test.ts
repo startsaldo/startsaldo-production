@@ -83,7 +83,12 @@ describe("QR rewrite does not shadow site pages", () => {
     const source: string = vercel.rewrites[0].source;
     const group = source.slice(source.indexOf("(") + 1, source.lastIndexOf(")"));
     const rewrite = new RegExp(`^/(?:${group})$`);
-    const paths = [...readFileSync("public/sitemap.xml", "utf8").matchAll(/<loc>https:\/\/www\.startsaldo\.ch([^<]*)<\/loc>/g)].map((m) => m[1] || "/");
+    const { getRouter } = await import("@/router");
+    const { siteSitemapEntries } = await import("@/lib/sitemap-content");
+    const { createMemoryHistory } = await import("@tanstack/react-router");
+    const router = getRouter();
+    router.update({ history: createMemoryHistory({ initialEntries: ["/"] }), context: router.options.context });
+    const paths = siteSitemapEntries(router).map((entry) => entry.path);
     assert.ok(paths.includes("/buchhaltung-bern"));
     for (const path of paths) assert.equal(rewrite.test(path), false, path);
     assert.equal(rewrite.test("/abcdefghij123456"), true);

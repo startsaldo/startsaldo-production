@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ServicePage } from "@/components/service-page";
-import { serviceHead, SITE } from "@/components/service-pages";
+import { serviceHead, SITE, servicePaths } from "@/components/service-pages";
 
 export const Route = createFileRoute("/en/accounting-basel")({
+  staticData: { sitemap: true, sitemapAlternates: { de: servicePaths["basel"].de, en: servicePaths["basel"].en } },
   head: () => {
     const head = serviceHead("basel", "en");
     return { ...head, links: [...head.links,

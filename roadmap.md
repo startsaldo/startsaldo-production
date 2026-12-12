@@ -69,3 +69,6 @@
 - [x] /buchhaltung-bern: Ausnahme in der QR-Weiterleitung (vercel.json) ergänzt, per Test abgesichert; live nach Vercel-Veröffentlichung.
 - [ ] Ratgeber /ratgeber/treuhaender-wechseln-schweiz existiert nicht im Projekt – wartet auf Text/Auftrag der Betreiberin.
 - [ ] Gekürzte Titel/Descriptions auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Automatische Sitemap: 53 öffentliche Seiten, DE/EN-Ratgeber und 116 Sprachverknüpfungen automatisch erzeugt; neue Seiten/Artikel, Ausschlüsse, QR-Regel und HTTP-XML geprüft.
+- [ ] Automatische Sitemap auf Vercel veröffentlichen – wartet auf externen Deployment-Workflow.

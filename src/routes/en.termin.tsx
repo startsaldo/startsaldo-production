@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BookingPage } from "@/components/booking-page";
 
 export const Route = createFileRoute("/en/termin")({
+  staticData: { sitemap: true, sitemapAlternates: { "de": "/termin", "en": "/en/termin" } },
   head: () => ({
     meta: [
       { title: "Book a free initial consultation | StartSaldo" },

@@ -3,6 +3,7 @@ import { HomePage } from "@/components/home-page";
 import { businessJsonLd, shareMeta } from "@/components/structured-data";
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true, sitemapAlternates: { "de": "/", "en": "/en" } },
   head: () => ({
     meta: [
       { title: "Buchhaltung & Treuhand in Schwyz | StartSaldo" },

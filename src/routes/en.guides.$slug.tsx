@@ -4,6 +4,7 @@ import { articleBySlug, localize } from "@/components/ratgeber";
 import { SITE } from "@/components/service-pages";
 
 export const Route = createFileRoute("/en/guides/$slug")({
+  staticData: { sitemap: true },
   loader: ({ params }) => {
     const a = articleBySlug(params.slug, "en");
     if (!a) throw notFound();
