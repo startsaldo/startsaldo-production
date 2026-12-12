@@ -764,7 +764,7 @@ export const articles: Article[] = [
           {
             type: "list",
             items: [
-              "**Einzelfirma:** Der Geschäftsgewinn wird bei der Inhaberin oder beim Inhaber als Einkommen besteuert. Bei anerkannter selbstständiger Erwerbstätigkeit fallen entsprechende Sozialversicherungsbeiträge an.",
+              "**Einzelfirma:** Der Geschäftsgewinn wird beim Inhaber als Einkommen besteuert. Bei anerkannter selbstständiger Erwerbstätigkeit fallen entsprechende Sozialversicherungsbeiträge an.",
               "**GmbH:** Gewinn und Kapital werden auf Gesellschaftsebene besteuert. Löhne und allfällige Dividenden werden beim Empfänger nach den anwendbaren Regeln besteuert.",
             ],
           },
