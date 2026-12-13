@@ -30,3 +30,4 @@
 
 - Sitemap is served by src/routes/sitemap[.]xml.ts using the versioned router-derived src/lib/sitemap.ts helper; every route requires staticData.sitemap, and optional sitemapAlternates records language paths. Local guides use articlesForLang and typed router destinations, so new content needs no XML edits. Never restore public/sitemap.xml or enable a competing generator; omit lastmod without authoritative page-specific modification dates.
 - IndexNow runs only from scripts/indexnow.mjs and the GitHub workflow against the canonical live sitemap; verify the public key before submissions and persist the inventory only on acceptance, so previews and failed runs never advance notification state.
+- About pages share about-copy.ts and AboutPage for DE/EN content and metadata; MainNavLinks replaces the team anchor with the language-specific About route while the compact home team section remains, keeping navigation consistent.

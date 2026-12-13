@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Über uns: gelieferten Text DE/EN unter /ueber-uns und /en/about-us eingebunden; Menü-/Startseiten-/Footerlinks, SEO, Sprachwechsel, Terminlink und 55 Sitemap-URLs auf Computer/Handy in beiden Modi geprüft.
+- [ ] Über-uns-Seiten auf Vercel veröffentlichen – wartet auf den externen Deployment-Workflow der Betreiberin.
+
 - [x] Startseite: Haupttitel und Leistungsliste DE/EN aktualisiert, zwei gelieferte Kundenstimmen ergänzt und Pittet umbenannt; Ratgeber-Akzente in beiden Modi angeglichen, auf Computer/Handy geprüft; 58 bestehende Tests bestehen. Live nach Vercel-Veröffentlichung.
 
 - [x] IndexNow: öffentlichen Nachweis und automatische Produktionskontrolle für neue, geänderte und entfernte URLs ergänzt; 7 neue Tests, 51 bestehende Tests, alle 53 Live-Seiten und Nachweis in der Vorschau geprüft.

@@ -31,8 +31,10 @@ import { Route as MwstRouteImport } from './routes/mwst'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SteuernRouteImport } from './routes/steuern'
 import { Route as TerminRouteImport } from './routes/termin'
+import { Route as UeberUnsRouteImport } from './routes/ueber-uns'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as EnIndexRouteImport } from './routes/en.index'
+import { Route as EnAboutUsRouteImport } from './routes/en.about-us'
 import { Route as EnAccountingRouteImport } from './routes/en.accounting'
 import { Route as EnAccountingAargauRouteImport } from './routes/en.accounting-aargau'
 import { Route as EnAccountingAusserschwyzRouteImport } from './routes/en.accounting-ausserschwyz'
@@ -167,6 +169,11 @@ const TerminRoute = TerminRouteImport.update({
   path: '/termin',
   getParentRoute: () => rootRouteImport,
 } as any)
+const UeberUnsRoute = UeberUnsRouteImport.update({
+  id: '/ueber-uns',
+  path: '/ueber-uns',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiContactRoute = ApiContactRouteImport.update({
   id: '/api/contact',
   path: '/api/contact',
@@ -175,6 +182,11 @@ const ApiContactRoute = ApiContactRouteImport.update({
 const EnIndexRoute = EnIndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => EnRoute,
+} as any)
+const EnAboutUsRoute = EnAboutUsRouteImport.update({
+  id: '/about-us',
+  path: '/about-us',
   getParentRoute: () => EnRoute,
 } as any)
 const EnAccountingRoute = EnAccountingRouteImport.update({
@@ -317,7 +329,9 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/steuern': typeof SteuernRoute
   '/termin': typeof TerminRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
+  '/en/about-us': typeof EnAboutUsRoute
   '/en/accounting': typeof EnAccountingRoute
   '/en/accounting-aargau': typeof EnAccountingAargauRoute
   '/en/accounting-ausserschwyz': typeof EnAccountingAusserschwyzRoute
@@ -365,7 +379,9 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/steuern': typeof SteuernRoute
   '/termin': typeof TerminRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
+  '/en/about-us': typeof EnAboutUsRoute
   '/en/accounting': typeof EnAccountingRoute
   '/en/accounting-aargau': typeof EnAccountingAargauRoute
   '/en/accounting-ausserschwyz': typeof EnAccountingAusserschwyzRoute
@@ -415,7 +431,9 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/steuern': typeof SteuernRoute
   '/termin': typeof TerminRoute
+  '/ueber-uns': typeof UeberUnsRoute
   '/api/contact': typeof ApiContactRoute
+  '/en/about-us': typeof EnAboutUsRoute
   '/en/accounting': typeof EnAccountingRoute
   '/en/accounting-aargau': typeof EnAccountingAargauRoute
   '/en/accounting-ausserschwyz': typeof EnAccountingAusserschwyzRoute
@@ -466,7 +484,9 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/steuern'
     | '/termin'
+    | '/ueber-uns'
     | '/api/contact'
+    | '/en/about-us'
     | '/en/accounting'
     | '/en/accounting-aargau'
     | '/en/accounting-ausserschwyz'
@@ -514,7 +534,9 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/steuern'
     | '/termin'
+    | '/ueber-uns'
     | '/api/contact'
+    | '/en/about-us'
     | '/en/accounting'
     | '/en/accounting-aargau'
     | '/en/accounting-ausserschwyz'
@@ -563,7 +585,9 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/steuern'
     | '/termin'
+    | '/ueber-uns'
     | '/api/contact'
+    | '/en/about-us'
     | '/en/accounting'
     | '/en/accounting-aargau'
     | '/en/accounting-ausserschwyz'
@@ -613,6 +637,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SteuernRoute: typeof SteuernRoute
   TerminRoute: typeof TerminRoute
+  UeberUnsRoute: typeof UeberUnsRoute
   ApiContactRoute: typeof ApiContactRoute
   RatgeberSlugRoute: typeof RatgeberSlugRoute
   RatgeberIndexRoute: typeof RatgeberIndexRoute
@@ -774,6 +799,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TerminRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ueber-uns': {
+      id: '/ueber-uns'
+      path: '/ueber-uns'
+      fullPath: '/ueber-uns'
+      preLoaderRoute: typeof UeberUnsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/contact': {
       id: '/api/contact'
       path: '/api/contact'
@@ -786,6 +818,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/en/'
       preLoaderRoute: typeof EnIndexRouteImport
+      parentRoute: typeof EnRoute
+    }
+    '/en/about-us': {
+      id: '/en/about-us'
+      path: '/about-us'
+      fullPath: '/en/about-us'
+      preLoaderRoute: typeof EnAboutUsRouteImport
       parentRoute: typeof EnRoute
     }
     '/en/accounting': {
@@ -953,6 +992,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface EnRouteChildren {
+  EnAboutUsRoute: typeof EnAboutUsRoute
   EnAccountingRoute: typeof EnAccountingRoute
   EnAccountingAargauRoute: typeof EnAccountingAargauRoute
   EnAccountingAusserschwyzRoute: typeof EnAccountingAusserschwyzRoute
@@ -978,6 +1018,7 @@ interface EnRouteChildren {
 }
 
 const EnRouteChildren: EnRouteChildren = {
+  EnAboutUsRoute: EnAboutUsRoute,
   EnAccountingRoute: EnAccountingRoute,
   EnAccountingAargauRoute: EnAccountingAargauRoute,
   EnAccountingAusserschwyzRoute: EnAccountingAusserschwyzRoute,
@@ -1027,6 +1068,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SteuernRoute: SteuernRoute,
   TerminRoute: TerminRoute,
+  UeberUnsRoute: UeberUnsRoute,
   ApiContactRoute: ApiContactRoute,
   RatgeberSlugRoute: RatgeberSlugRoute,
   RatgeberIndexRoute: RatgeberIndexRoute,

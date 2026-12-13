@@ -53,6 +53,14 @@ export function GuideNavLink({ lang, className, onClick }: { lang: Lang; classNa
   return <Link to={lang === "de" ? "/ratgeber" : "/en/guides"} onClick={onClick} className={className}>{lang === "de" ? "Ratgeber" : "Guides"}</Link>;
 }
 
+/** Keep the existing menu order, but give About its own crawlable page. */
+export function MainNavLinks({ lang, className, onClick, subpage = false }: { lang: Lang; className: string; onClick?: () => void; subpage?: boolean }) {
+  const home = lang === "de" ? "/" : "/en";
+  return copy[lang].nav.filter(([, href]) => href !== "#dienstleistungen").map(([label, href]) => href === "#team"
+    ? <Link key={href} to={lang === "de" ? "/ueber-uns" : "/en/about-us"} className={className} onClick={onClick}>{label}</Link>
+    : <a key={href} href={subpage ? `${home === "/" ? "" : home}/${href}` : href} className={className} onClick={onClick}>{label}</a>);
+}
+
 /** Header for sub pages: same menu as the home page, anchors point back to home sections. */
 export function SiteHeader({ lang, slug, altTo }: { lang: Lang; slug?: ServiceSlug; altTo?: string }) {
   const t = copy[lang];
@@ -63,7 +71,6 @@ export function SiteHeader({ lang, slug, altTo }: { lang: Lang; slug?: ServiceSl
   const home = lang === "de" ? "/" : "/en";
   const other: Lang = lang === "de" ? "en" : "de";
   const otherTo = altTo ?? (slug ? servicePaths[slug][other] : other === "en" ? "/en" : "/");
-  const anchors = t.nav.filter(([, h]) => h !== "#dienstleistungen");
   const langLink = (cls: string) => (
     <Link to={otherTo} hrefLang={other} aria-label={t.switchLabel} className={cls} onClick={() => setOpen(false)}>{other.toUpperCase()}</Link>
   );
@@ -75,7 +82,7 @@ export function SiteHeader({ lang, slug, altTo }: { lang: Lang; slug?: ServiceSl
         </Link>
         <nav className="hidden items-center justify-center gap-4 text-[13.5px] min-[860px]:flex lg:gap-7 lg:text-[14px]">
           <ServicesMenu lang={lang} />
-          {anchors.map(([label, href]) => <a key={href} href={`${home === "/" ? "" : home}/${href}`} className="whitespace-nowrap font-medium text-band-foreground transition-colors hover:text-band-accent">{label}</a>)}
+          <MainNavLinks lang={lang} subpage className="whitespace-nowrap font-medium text-band-foreground transition-colors hover:text-band-accent" />
           <GuideNavLink lang={lang} className="whitespace-nowrap font-medium text-band-foreground transition-colors hover:text-band-accent" />
         </nav>
         <Button asChild className="hidden bg-band-accent text-band-surface hover:bg-band-hover min-[860px]:inline-flex"><Link to={lang === "de" ? "/termin" : "/en/termin"}>{t.cta}</Link></Button>
@@ -86,7 +93,7 @@ export function SiteHeader({ lang, slug, altTo }: { lang: Lang; slug?: ServiceSl
       <div className={`absolute inset-x-0 top-full z-40 border-b border-band-foreground/15 bg-band-surface text-band-foreground shadow-[0_24px_40px_-20px_rgba(23,32,28,0.25)] transition-all duration-300 ease-out min-[860px]:hidden ${open ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-3 opacity-0"}`} aria-hidden={!open}>
         <nav className="section-shell flex flex-col py-2">
           <MobileServiceLinks lang={lang} onClick={() => setOpen(false)} />
-          {anchors.map(([label, href]) => <a key={href} href={`${home === "/" ? "" : home}/${href}`} className="border-b border-band-foreground/15 py-3.5 text-base font-medium">{label}</a>)}
+          <MainNavLinks lang={lang} subpage onClick={() => setOpen(false)} className="border-b border-band-foreground/15 py-3.5 text-base font-medium" />
           <GuideNavLink lang={lang} onClick={() => setOpen(false)} className="border-b border-band-foreground/15 py-3.5 text-base font-medium" />
           {langLink("py-3.5 text-base font-semibold text-band-accent")}
         </nav>
@@ -107,6 +114,7 @@ export function FooterServiceLinks({ lang }: { lang: Lang }) {
         {regionOrder.map((s, i) => <span key={s}>{i > 0 && " · "}<Link to={servicePaths[s][lang]} className="text-band-foreground hover:text-band-accent">{regionShort[s]}</Link></span>)}
       </p>
       <Link to={lang === "de" ? "/ratgeber" : "/en/guides"} className="hover:text-band-accent">{lang === "de" ? "Ratgeber" : "Guides"}</Link>
+      <Link to={lang === "de" ? "/ueber-uns" : "/en/about-us"} className="hover:text-band-accent">{lang === "de" ? "Über uns" : "About us"}</Link>
     </nav>
   );
 }
