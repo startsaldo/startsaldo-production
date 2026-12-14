@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] Häufige Fragen: 20 gelieferte Antworten zentral (DE/EN) unter /faq und /en/faq; Startseite zeigt fünf davon aus derselben Quelle; Menü, Fusszeile, SEO, Sitemap (57 URLs) ergänzt.
-- [ ] Frage 15 (Software-Nennung «Banana») – wartet auf Antwort der Betreiberin; vorerst wie geliefert.
+- [x] Frage 15: Software-Antwort auf Wunsch der Betreiberin neutral ohne Produktnamen formuliert (DE/EN).
 - [ ] FAQ-Seiten auf Vercel veröffentlichen – externer Deployment-Workflow.
 
 - [x] Über uns: gelieferten Text DE/EN unter /ueber-uns und /en/about-us eingebunden; Menü-/Startseiten-/Footerlinks, SEO, Sprachwechsel, Terminlink und 55 Sitemap-URLs auf Computer/Handy in beiden Modi geprüft.
