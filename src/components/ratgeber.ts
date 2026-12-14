@@ -32,6 +32,218 @@ export type Article = ArticleContent & {
 
 export const articles: Article[] = [
   {
+    slug: "treuhaender-wechseln-schweiz",
+    title: "Treuhänder wechseln in der Schweiz: So gelingt der Wechsel",
+    desc: "Ein neuer Treuhandpartner, eine persönliche Betreuung und eine gut organisierte Buchhaltung – worauf Schweizer KMU und Start-ups bei einem Treuhänderwechsel achten sollten.",
+    seoTitle: "Treuhänder wechseln in der Schweiz: Ablauf | StartSaldo",
+    metaDescription: "Treuhänder wechseln in der Schweiz: Ablauf, Checkliste und gesetzliche Grundlagen für KMU und Start-ups – auch für einen Wechsel unter dem Jahr.",
+    category: "Zusammenarbeit",
+    date: "2026-12-14",
+    cta: "Kostenloses Erstgespräch vereinbaren",
+    defaultNote: false,
+    lead: [
+      "Ein Treuhänderwechsel ist in der Schweiz grundsätzlich jederzeit möglich. Der Jahreswechsel bietet sich besonders an, da ein neues Geschäftsjahr beginnt. Mit einer vollständigen Übergabe der Buchhaltungsunterlagen und klar geregelten Zuständigkeiten lässt sich der Wechsel aber auch unter dem Jahr organisieren.",
+    ],
+    sections: [
+      {
+        h: "Gründe für einen Treuhänderwechsel",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Die Anforderungen an einen Treuhänder können sich im Laufe der Zeit verändern. Vielleicht wächst Ihr Unternehmen oder Sie wünschen sich eine andere Form der Zusammenarbeit." },
+          { type: "paragraph", text: "Typische Gründe für einen Wechsel sind:" },
+          {
+            type: "list",
+            items: [
+              "Fehlende persönliche Betreuung oder lange Antwortzeiten",
+              "Unübersichtliche oder schwer nachvollziehbare Kosten",
+              "Zu aufwendige administrative Abläufe",
+              "Wunsch nach einer digitalen Zusammenarbeit",
+              "Veränderte Anforderungen an die Buchhaltung und Beratung",
+            ],
+          },
+          { type: "paragraph", text: "Eine gute Treuhandbetreuung sollte zu Ihrem Unternehmen, Ihren Bedürfnissen und Ihrer Arbeitsweise passen." },
+        ],
+      },
+      {
+        h: "Der richtige Zeitpunkt für den Wechsel",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Viele Unternehmen entscheiden sich für einen Treuhänderwechsel zu Beginn eines neuen Geschäftsjahres. Das erleichtert die zeitliche Abgrenzung der Zuständigkeiten." },
+          { type: "paragraph", text: "Ein Wechsel ist aber auch während des laufenden Geschäftsjahres möglich." },
+          { type: "paragraph", text: "Gemäss Art. 404 des Schweizer Obligationenrechts kann ein Auftragsverhältnis grundsätzlich jederzeit beendet werden. Bei einer Kündigung zur Unzeit können jedoch Schadenersatzansprüche entstehen. Prüfen Sie deshalb vorab Ihren bestehenden Mandatsvertrag und die konkreten Umstände." },
+          { type: "paragraph", text: "**Wichtig zum Jahreswechsel:** Der bisherige Treuhänder kann beispielsweise noch den Jahresabschluss 2026 erstellen, während der neue Treuhänder bereits die laufende Buchhaltung für 2027 übernimmt. Die Zuständigkeiten sollten dabei eindeutig vereinbart werden." },
+        ],
+      },
+      {
+        h: "Checkliste: Diese Unterlagen benötigen Sie",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Für eine möglichst lückenlose Weiterführung der Buchhaltung sollten insbesondere folgende Unterlagen bereitgestellt werden:" },
+          {
+            type: "table",
+            label: "Benötigte Unterlagen für einen Treuhänderwechsel",
+            headers: ["Bereich", "Benötigte Unterlagen"],
+            rows: [
+              ["Finanzbuchhaltung", "Kontenplan, Saldenbilanz, Buchungsjournal, Kontenblätter und Belege"],
+              ["Jahresabschluss", "Bisherige Jahresrechnungen und relevante Abschlussunterlagen"],
+              ["Offene Rechnungen", "Debitoren- und Kreditorenlisten"],
+              ["MWST", "Bisherige Abrechnungen und relevante Korrespondenz"],
+              ["Lohnbuchhaltung", "Lohnabrechnungen, Lohndaten und Sozialversicherungsunterlagen"],
+              ["Steuern", "Steuererklärungen, Veranlagungen und offene Steuerangelegenheiten"],
+              ["Administration", "Vollmachten, Zugriffsberechtigungen und Übersicht laufender Fristen"],
+            ],
+          },
+          { type: "paragraph", text: "Welche Unterlagen tatsächlich benötigt werden, hängt vom Unternehmen und dem bisherigen Leistungsumfang ab." },
+          { type: "paragraph", text: "Art. 400 OR regelt die Rechenschafts- und Herausgabepflichten des Beauftragten. Rein interne Arbeitsunterlagen können davon ausgenommen sein." },
+        ],
+      },
+      {
+        h: "Ablauf eines Treuhänderwechsels",
+        p: [],
+        blocks: [
+          {
+            type: "list",
+            variant: "numbered",
+            items: [
+              "**Neue Zusammenarbeit besprechen.** Klären Sie zunächst, welche Dienstleistungen Sie künftig benötigen und wie Sie sich die Zusammenarbeit vorstellen.",
+              "**Bisheriges Mandat beenden.** Vereinbaren Sie den Übergabezeitpunkt und teilen Sie dem bisherigen Treuhänder die Beendigung des Mandats möglichst schriftlich mit.",
+              "**Unterlagen und Daten übergeben.** Stellen Sie sicher, dass die relevanten Buchhaltungsdaten vollständig und in einem geeigneten Format übergeben werden.",
+              "**Zuständigkeiten und Vollmachten klären.** Legen Sie fest, wer noch offene Jahresabschlüsse, MWST-Abrechnungen, Steuererklärungen und Sozialversicherungsmeldungen übernimmt. Passen Sie auch die notwendigen Vollmachten und Zugriffsberechtigungen an.",
+              "**Neue Buchhaltungsbetreuung starten.** Sobald die Grundlagen geklärt sind, kann die laufende Betreuung aufgenommen werden. Noch offene Arbeiten aus dem bisherigen Geschäftsjahr sollten entsprechend der vereinbarten Aufgabenverteilung abgeschlossen werden.",
+            ],
+          },
+          { type: "paragraph", text: "Ihre gesetzlichen Buchführungs- und Aufbewahrungspflichten bestehen unabhängig vom Treuhänderwechsel weiter. Weitere Informationen finden Sie in unserem [Ratgeber zur Aufbewahrungspflicht](/ratgeber/aufbewahrungspflicht-geschaeftsunterlagen)." },
+        ],
+      },
+      {
+        h: "Treuhänder wechseln mit StartSaldo",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Sie wünschen sich eine persönlichere Betreuung, eine unkomplizierte Kommunikation oder eine stärker digital organisierte Buchhaltung?" },
+          { type: "paragraph", text: "StartSaldo unterstützt Schweizer KMU, Start-ups und Selbstständige bei der [Finanzbuchhaltung](/finanzbuchhaltung), Lohnadministration, MWST, Steuern und beim [Jahresabschluss](/jahresabschluss)." },
+          { type: "paragraph", text: "Gerne besprechen wir mit Ihnen Ihre aktuelle Situation und unterstützen Sie bei der Organisation des Treuhänderwechsels." },
+          { type: "paragraph", text: "**Fragen zu Ihrer Situation?**" },
+          { type: "cta", label: "Kostenloses Erstgespräch vereinbaren", to: "/termin" },
+        ],
+      },
+      {
+        h: "Quellen und Stand",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "[Schweizerisches Obligationenrecht – Art. 400, 404 und 958f](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de)" },
+          { type: "paragraph", text: "[SECO KMU-Portal – Buchhaltung auslagern oder selbst führen](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
+          { type: "paragraph", text: "[ESTV – Online-Dienstleistungen und Berechtigungen](https://www.estv.admin.ch/de/onlineservices-der-estv)" },
+          { type: "paragraph", text: "*Stand: Dezember 2026. Dieser Beitrag gibt einen allgemeinen Überblick und ersetzt keine individuelle Beratung.*" },
+        ],
+      },
+    ],
+    en: {
+      title: "Changing your accounting firm in Switzerland: How to ensure a smooth transition",
+      desc: "A new accounting partner, more personal support and well-organised bookkeeping – what Swiss SMEs and start-ups should consider when changing their accounting firm.",
+      seoTitle: "Changing your accounting firm in Switzerland | StartSaldo",
+      metaDescription: "Changing your accounting firm in Switzerland: checklist, legal basis and practical steps for SMEs and start-ups, including switching mid-year.",
+      category: "Working together",
+      cta: "Book a free initial consultation",
+      defaultNote: false,
+      lead: [
+        "In Switzerland, changing your accounting firm is generally possible at any time. The beginning of a new financial year is particularly convenient. However, with a complete handover of accounting records and clearly defined responsibilities, a transition can also be organised during the financial year.",
+      ],
+      sections: [
+        {
+          h: "Reasons for changing your accounting firm",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Your requirements for an accounting partner may change over time. Perhaps your business is growing, or you are looking for a different way of working together." },
+            { type: "paragraph", text: "Common reasons for switching include:" },
+            {
+              type: "list",
+              items: [
+                "Lack of personal support or long response times",
+                "Unclear or difficult-to-understand costs",
+                "Time-consuming administrative processes",
+                "A preference for digital collaboration",
+                "Changing accounting and advisory requirements",
+              ],
+            },
+            { type: "paragraph", text: "A good accounting partner should suit your business, your needs and the way you work." },
+          ],
+        },
+        {
+          h: "When is the right time to switch?",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Many businesses choose to change their accounting firm at the beginning of a new financial year. This makes it easier to clearly separate responsibilities between the previous and the new accounting firm." },
+            { type: "paragraph", text: "However, switching during the current financial year is also possible." },
+            { type: "paragraph", text: "Under Art. 404 of the Swiss Code of Obligations, a mandate agreement can generally be terminated at any time. However, termination at an inopportune time may result in claims for damages. You should therefore review your existing mandate agreement and the specific circumstances beforehand." },
+            { type: "paragraph", text: "**Important when switching at year-end:** Your previous accounting firm may, for example, still prepare the 2026 annual financial statements, while your new accounting firm takes over the ongoing bookkeeping for 2027. Responsibilities should be clearly agreed upon." },
+          ],
+        },
+        {
+          h: "Checklist: Documents you will need",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "To ensure continuity in your bookkeeping, the following documents should be made available:" },
+            {
+              type: "table",
+              label: "Documents required when changing your accounting firm",
+              headers: ["Area", "Required documents"],
+              rows: [
+                ["Financial accounting", "Chart of accounts, trial balance, accounting journal, general ledger accounts and supporting documents"],
+                ["Annual financial statements", "Previous annual financial statements and relevant closing documents"],
+                ["Outstanding invoices", "Accounts receivable and accounts payable lists"],
+                ["VAT", "Previous VAT returns and relevant correspondence"],
+                ["Payroll accounting", "Payslips, payroll data and social insurance documents"],
+                ["Taxes", "Tax returns, tax assessments and outstanding tax matters"],
+                ["Administration", "Powers of attorney, access permissions and an overview of upcoming deadlines"],
+              ],
+            },
+            { type: "paragraph", text: "The documents actually required depend on your business and the scope of services previously provided." },
+            { type: "paragraph", text: "Art. 400 of the Swiss Code of Obligations governs the agent's obligations to account for their activities and hand over relevant records and assets. Documents intended solely for internal use may be exempt from these obligations." },
+          ],
+        },
+        {
+          h: "How to change your accounting firm",
+          p: [],
+          blocks: [
+            {
+              type: "list",
+              variant: "numbered",
+              items: [
+                "**Discuss the new arrangement.** First, clarify which services you will need going forward and how you would like to work with your new accounting partner.",
+                "**Terminate the existing mandate.** Agree on a handover date and notify your previous accounting firm of the termination, preferably in writing.",
+                "**Transfer documents and data.** Ensure that all relevant accounting data is transferred in full and in a suitable format.",
+                "**Clarify responsibilities and powers of attorney.** Determine who will be responsible for outstanding annual financial statements, VAT returns, tax returns and social insurance declarations. Update the necessary powers of attorney and access permissions accordingly.",
+                "**Start working with your new accounting partner.** Once the necessary arrangements have been made, ongoing accounting support can begin. Any outstanding work from the previous financial year should be completed in accordance with the agreed division of responsibilities.",
+              ],
+            },
+            { type: "paragraph", text: "Your statutory bookkeeping and record retention obligations remain in effect regardless of the change of accounting firm. Read more in our [guide to record retention obligations](/ratgeber/aufbewahrungspflicht-geschaeftsunterlagen)." },
+          ],
+        },
+        {
+          h: "Changing your accounting firm with StartSaldo",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Are you looking for more personal support, straightforward communication or a more digitally organised accounting process?" },
+            { type: "paragraph", text: "StartSaldo supports Swiss SMEs, start-ups and self-employed individuals with [financial accounting](/finanzbuchhaltung), payroll administration, VAT, taxes and [annual financial statements](/jahresabschluss)." },
+            { type: "paragraph", text: "We would be happy to discuss your current situation and help you organise the transition to a new accounting firm." },
+            { type: "paragraph", text: "**Questions about your situation?**" },
+            { type: "cta", label: "Book a free initial consultation", to: "/termin" },
+          ],
+        },
+        {
+          h: "Sources and last updated",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "[Swiss Code of Obligations – Art. 400, 404 and 958f](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de)" },
+            { type: "paragraph", text: "[SECO SME Portal – Outsourcing or managing your own bookkeeping](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
+            { type: "paragraph", text: "[Swiss Federal Tax Administration (FTA) – Online services and access permissions](https://www.estv.admin.ch/de/onlineservices-der-estv)" },
+            { type: "paragraph", text: "*Last updated: December 2026. This article provides a general overview and does not replace individual professional advice.*" },
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "jahresende-2026-checkliste-kmu",
     title: "Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten",
     desc: "Die praktische Jahresend-Checkliste für Schweizer KMU und Start-ups: Belege, Buchungen, Abgrenzungen, Lohn, MWST und Steuern rechtzeitig vorbereiten.",

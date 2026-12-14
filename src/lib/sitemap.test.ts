@@ -16,7 +16,7 @@ function entries() {
 describe("Automatic sitemap", () => {
   it("includes all public pages once with canonical paths and excludes endpoints", () => {
     const paths = entries().map((entry) => entry.path);
-    assert.equal(paths.length, 57);
+    assert.equal(paths.length, 59);
     assert.equal(new Set(paths).size, paths.length);
     for (const pair of Object.values(servicePaths)) {
       assert.ok(paths.includes(pair.de));
@@ -52,7 +52,7 @@ describe("Automatic sitemap", () => {
     const xml = sitemapXML(SITE, list);
     assert.equal(xml.includes("<lastmod>"), false);
     assert.equal(xml.includes("lovable.app"), false);
-    assert.equal((xml.match(/<loc>/g) ?? []).length, 57);
+    assert.equal((xml.match(/<loc>/g) ?? []).length, 59);
   });
 
   it("discovers newly added static routes but respects ancestor exclusions", () => {

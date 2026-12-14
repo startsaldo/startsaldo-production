@@ -85,7 +85,7 @@
 
 - [x] Search-Console-/Bing-Prüfung 12.12.2026: vier Bing-Titel und drei Meta-Descriptions gekürzt; übrige gemeldete Seiten live technisch in Ordnung (200, Canonical, kein noindex).
 - [x] /buchhaltung-bern: Ausnahme in der QR-Weiterleitung (vercel.json) ergänzt, per Test abgesichert; live nach Vercel-Veröffentlichung.
-- [ ] Ratgeber /ratgeber/treuhaender-wechseln-schweiz existiert nicht im Projekt – wartet auf Text/Auftrag der Betreiberin.
+- [x] Neuen Ratgeber «Treuhänder wechseln in der Schweiz» aus den gelieferten DE/EN-Texten eingebunden: Checkliste mit sieben Bereichen, fünf Schritte, drei geprüfte amtliche Quellen, SEO, Querverlinkungen, 59 Sitemap-URLs und llms.txt; Übersicht, Sprachwechsel, Termin- und Leistungslinks, Handyansicht sowie Inhalte ohne JavaScript geprüft; 63 Tests bestanden. Live nach Vercel-Veröffentlichung.
 - [ ] Gekürzte Titel/Descriptions auf Vercel veröffentlichen – externer Deployment-Workflow.
 
 - [x] Automatische Sitemap: 53 öffentliche Seiten, DE/EN-Ratgeber und 116 Sprachverknüpfungen automatisch erzeugt; neue Seiten/Artikel, Ausschlüsse, QR-Regel und HTTP-XML geprüft.

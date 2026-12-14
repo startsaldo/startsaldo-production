@@ -14,15 +14,19 @@ const yearEndSlug = "jahresende-2026-checkliste-kmu";
 const yearEndArticle = articleBySlug(yearEndSlug);
 if (!yearEndArticle) throw new Error("Jahresende-Ratgeber fehlt");
 
+const switchingSlug = "treuhaender-wechseln-schweiz";
+const switchingArticle = articleBySlug(switchingSlug);
+if (!switchingArticle) throw new Error("Ratgeber zum Treuhänderwechsel fehlt");
+
 const contents: { slug: string; lang: "de" | "en"; content: ArticleContent }[] = articles.flatMap((article) => [
   { slug: article.slug, lang: "de" as const, content: article },
   ...(article.en ? [{ slug: article.slug, lang: "en" as const, content: article.en }] : []),
 ]);
 
 describe("Einheitlicher Aufbau aller Ratgeber", () => {
-  it("enthält sechs deutsche und fünf englische Fassungen", () => {
-    assert.equal(articlesForLang("de").length, 6);
-    assert.equal(articlesForLang("en").length, 5);
+  it("enthält sieben deutsche und sechs englische Fassungen", () => {
+    assert.equal(articlesForLang("de").length, 7);
+    assert.equal(articlesForLang("en").length, 6);
   });
 
   it("beginnt jede Fassung mit genau einer Kurzfassung", () => {
@@ -114,6 +118,42 @@ describe("Ratgeber zur Buchhaltungs-Auslagerung", () => {
     if (table?.type !== "table") return;
     assert.equal(table.headers.length, 3);
     assert.equal(table.rows.length, 3);
+  });
+});
+
+describe("Ratgeber zum Treuhänderwechsel", () => {
+  it("ist unter der vorgesehenen URL auf Deutsch und Englisch verfügbar", () => {
+    assert.equal(switchingArticle.slug, switchingSlug);
+    assert.equal(localize(switchingArticle, "de").title, "Treuhänder wechseln in der Schweiz: So gelingt der Wechsel");
+    assert.equal(localize(switchingArticle, "en").title, "Changing your accounting firm in Switzerland: How to ensure a smooth transition");
+    assert.equal(switchingArticle.date, "2026-12-14");
+  });
+
+  it("enthält in beiden Sprachen sieben Unterlagenbereiche und fünf Wechselschritte", () => {
+    for (const lang of ["de", "en"] as const) {
+      const content = localize(switchingArticle, lang);
+      const table = content.sections.flatMap((section) => section.blocks ?? []).find((block) => block.type === "table");
+      assert.equal(table?.type, "table");
+      if (table?.type === "table") {
+        assert.equal(table.headers.length, 2);
+        assert.equal(table.rows.length, 7);
+      }
+      const steps = content.sections.flatMap((section) => section.blocks ?? []).find((block) => block.type === "list" && block.variant === "numbered");
+      assert.equal(steps?.type, "list");
+      if (steps?.type === "list") assert.equal(steps.items.length, 5);
+    }
+  });
+
+  it("nennt die Herausgabepflicht, Kündigungsmöglichkeit und drei erreichbare offizielle Quellen", () => {
+    const de = JSON.stringify(switchingArticle.sections);
+    const en = JSON.stringify(switchingArticle.en?.sections);
+    for (const text of [de, en]) {
+      assert.ok(text.includes("Art. 400"));
+      assert.ok(text.includes("Art. 404"));
+      assert.ok(text.includes("https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"));
+      assert.ok(text.includes("https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren"));
+      assert.ok(text.includes("https://www.estv.admin.ch/de/onlineservices-der-estv"));
+    }
   });
 });
 
