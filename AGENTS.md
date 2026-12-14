@@ -32,3 +32,5 @@
 - IndexNow runs only from scripts/indexnow.mjs and the GitHub workflow against the canonical live sitemap; verify the public key before submissions and persist the inventory only on acceptance, so previews and failed runs never advance notification state.
 - About pages share about-copy.ts and AboutPage for DE/EN content and metadata; MainNavLinks replaces the team anchor with the language-specific About route while the compact home team section remains, keeping navigation consistent.
 - All questions and answers (DE/EN) live once in src/components/faq-data.ts; /faq and /en/faq render every category via FaqPage and the home pages render homeFaqIds from the same data, so an answer is never maintained in two places.
+
+- Service FAQ paragraphs, optional tables/lists and sources stay in service-pages.ts for both languages; ServicePage renders them inside the existing FAQ section to preserve shared content and alternating section colours.

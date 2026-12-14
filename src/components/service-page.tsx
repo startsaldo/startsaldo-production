@@ -175,15 +175,38 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
       <section className="section-pad bg-sage-soft">
         <div className="section-shell grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
           <Reveal><h2 className="heading-lg text-center">{p.faqTitle}</h2></Reveal>
-          <Reveal delay={120}>
+          <Reveal delay={120} className="min-w-0">
             <Accordion type="single" collapsible>
-              {p.faq.map(([q, a]) => (
+              {p.faq.map(([q, a]) => {
+                const details = p.faqDetails?.[q];
+                return (
                 <AccordionItem key={q} value={q}>
                   <AccordionTrigger className="min-h-[72px] text-left text-base hover:no-underline">{q}</AccordionTrigger>
-                  <AccordionContent className="max-w-[600px] pb-6 leading-7 text-muted-foreground">{a}{lang === "de" && p.faqGuide?.question === q && <Link to="/ratgeber/$slug" params={{ slug: p.faqGuide.slug }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}</AccordionContent>
+                  <AccordionContent className="max-w-[600px] pb-6 leading-7 text-muted-foreground">
+                    {details?.items && <ul className="mb-5 space-y-3">
+                      {details.items.map((item) => <li key={item} className="flex items-start gap-3"><Check aria-hidden="true" className="mt-1.5 size-4 shrink-0 text-success" /><span>{item}</span></li>)}
+                    </ul>}
+                    {a.split("\n\n").map((paragraph, i) => <div key={paragraph} className={i > 0 ? "mt-4" : undefined}>
+                      <p>{paragraph}</p>
+                      {i === 0 && details?.table && <div className="my-5 overflow-hidden rounded-[16px] border border-border">
+                        <table aria-label={q} className="w-full table-fixed border-collapse text-left text-sm leading-6">
+                          <thead className="bg-card text-primary"><tr>{details.table.headers.map((header) => <th key={header} scope="col" className="w-1/2 break-words px-3 py-3 font-semibold sm:px-4">{header}</th>)}</tr></thead>
+                          <tbody className="divide-y divide-border">{details.table.rows.map(([method, period]) => <tr key={method}>
+                            <th scope="row" className="break-words px-3 py-3 font-medium text-foreground sm:px-4">{method}</th>
+                            <td className="break-words px-3 py-3 sm:px-4">{period}</td>
+                          </tr>)}</tbody>
+                        </table>
+                      </div>}
+                    </div>)}
+                    {lang === "de" && p.faqGuide?.question === q && <Link to="/ratgeber/$slug" params={{ slug: p.faqGuide.slug }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
+                  </AccordionContent>
                 </AccordionItem>
-              ))}
+              ); })}
             </Accordion>
+            {p.faqSources && <div className="mt-8 text-sm leading-6 text-muted-foreground">
+              <h3 className="font-semibold text-foreground">{lang === "de" ? "Quellen: Eidgenössische Steuerverwaltung (ESTV)" : "Sources: Federal Tax Administration (FTA)"}</h3>
+              <ul className="mt-3 space-y-2">{p.faqSources.map((source) => <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">{source.label}</a></li>)}</ul>
+            </div>}
           </Reveal>
         </div>
       </section>

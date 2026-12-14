@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] MWST-Seite: gelieferte Präzisierungen, Fristen-Tabelle, Auslandgeschäfte, freiwillige Anmeldung, Fehlerliste und sechs unterschiedliche ESTV-Quellen DE/EN ergänzt; Computer/Handy, beide Modi und Inhalte ohne JavaScript geprüft, 60 Tests bestanden.
+- [ ] Aktualisierte MWST-Seiten auf Vercel veröffentlichen – externer Deployment-Workflow.
+
 - [x] Häufige Fragen: 20 gelieferte Antworten zentral (DE/EN) unter /faq und /en/faq; Startseite zeigt fünf davon aus derselben Quelle; Menü, Fusszeile, SEO, Sitemap (57 URLs) ergänzt.
 - [x] Frage 15: Software-Antwort auf Wunsch der Betreiberin neutral ohne Produktnamen formuliert (DE/EN).
 - [ ] FAQ-Seiten auf Vercel veröffentlichen – externer Deployment-Workflow.
