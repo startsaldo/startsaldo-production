@@ -8,6 +8,7 @@ import { useSiteTheme } from "@/hooks/use-site-theme";
 import startsaldoLogoLightUrl from "@/assets/startsaldo-logo.png";
 import startsaldoLogoDarkUrl from "@/assets/startsaldo-logo-dark.png";
 import { LegalLinks } from "@/components/legal-page";
+import { faqPaths } from "@/components/faq-data";
 
 export const servicesLabel = { de: "Leistungen", en: "Services" } as const;
 
@@ -58,6 +59,8 @@ export function MainNavLinks({ lang, className, onClick, subpage = false }: { la
   const home = lang === "de" ? "/" : "/en";
   return copy[lang].nav.filter(([, href]) => href !== "#dienstleistungen").map(([label, href]) => href === "#team"
     ? <Link key={href} to={lang === "de" ? "/ueber-uns" : "/en/about-us"} className={className} onClick={onClick}>{label}</Link>
+    : href === "#faq"
+    ? <Link key={href} to={faqPaths[lang]} className={className} onClick={onClick}>{label}</Link>
     : <a key={href} href={subpage ? `${home === "/" ? "" : home}/${href}` : href} className={className} onClick={onClick}>{label}</a>);
 }
 
@@ -115,6 +118,7 @@ export function FooterServiceLinks({ lang }: { lang: Lang }) {
       </p>
       <Link to={lang === "de" ? "/ratgeber" : "/en/guides"} className="hover:text-band-accent">{lang === "de" ? "Ratgeber" : "Guides"}</Link>
       <Link to={lang === "de" ? "/ueber-uns" : "/en/about-us"} className="hover:text-band-accent">{lang === "de" ? "Über uns" : "About us"}</Link>
+      <Link to={faqPaths[lang]} className="hover:text-band-accent">{lang === "de" ? "Häufige Fragen" : "FAQ"}</Link>
     </nav>
   );
 }

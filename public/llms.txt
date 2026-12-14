@@ -34,6 +34,7 @@ We are a small, personal team: Audelia Babbev-Pittet (financial accountant), Sar
 
 - [Home](https://www.startsaldo.ch/): Overview of the company and services.
 - [Über StartSaldo](https://www.startsaldo.ch/ueber-uns): Our story, team, qualifications and way of working. [English](https://www.startsaldo.ch/en/about-us).
+- [Häufige Fragen (FAQ)](https://www.startsaldo.ch/faq): Answers on getting started, changing fiduciary, costs, contract terms, workflows and data protection. [English](https://www.startsaldo.ch/en/faq).
 - [Book an appointment](https://www.startsaldo.ch/termin): How the free initial consultation works and how to book it.
 
 ## Optional

@@ -21,6 +21,7 @@ import { Route as BuchhaltungZuerichRouteImport } from './routes/buchhaltung-zue
 import { Route as BuchhaltungZugRouteImport } from './routes/buchhaltung-zug'
 import { Route as DatenschutzRouteImport } from './routes/datenschutz'
 import { Route as EnRouteImport } from './routes/en'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as FinanzbuchhaltungRouteImport } from './routes/finanzbuchhaltung'
 import { Route as GruendungStartupsRouteImport } from './routes/gruendung-startups'
 import { Route as ImpressumRouteImport } from './routes/impressum'
@@ -47,6 +48,7 @@ import { Route as EnAccountingZugRouteImport } from './routes/en.accounting-zug'
 import { Route as EnAccountingZurichRouteImport } from './routes/en.accounting-zurich'
 import { Route as EnAnnualAccountsRouteImport } from './routes/en.annual-accounts'
 import { Route as EnCryptoRouteImport } from './routes/en.crypto'
+import { Route as EnFaqRouteImport } from './routes/en.faq'
 import { Route as EnLegalNoticeRouteImport } from './routes/en.legal-notice'
 import { Route as EnPayrollRouteImport } from './routes/en.payroll'
 import { Route as EnPrivacyRouteImport } from './routes/en.privacy'
@@ -117,6 +119,11 @@ const DatenschutzRoute = DatenschutzRouteImport.update({
 const EnRoute = EnRouteImport.update({
   id: '/en',
   path: '/en',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FinanzbuchhaltungRoute = FinanzbuchhaltungRouteImport.update({
@@ -250,6 +257,11 @@ const EnCryptoRoute = EnCryptoRouteImport.update({
   path: '/crypto',
   getParentRoute: () => EnRoute,
 } as any)
+const EnFaqRoute = EnFaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => EnRoute,
+} as any)
 const EnLegalNoticeRoute = EnLegalNoticeRouteImport.update({
   id: '/legal-notice',
   path: '/legal-notice',
@@ -319,6 +331,7 @@ export interface FileRoutesByFullPath {
   '/buchhaltung-zug': typeof BuchhaltungZugRoute
   '/datenschutz': typeof DatenschutzRoute
   '/en': typeof EnRouteWithChildren
+  '/faq': typeof FaqRoute
   '/finanzbuchhaltung': typeof FinanzbuchhaltungRoute
   '/gruendung-startups': typeof GruendungStartupsRoute
   '/impressum': typeof ImpressumRoute
@@ -344,6 +357,7 @@ export interface FileRoutesByFullPath {
   '/en/accounting-zurich': typeof EnAccountingZurichRoute
   '/en/annual-accounts': typeof EnAnnualAccountsRoute
   '/en/crypto': typeof EnCryptoRoute
+  '/en/faq': typeof EnFaqRoute
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
   '/en/privacy': typeof EnPrivacyRoute
@@ -369,6 +383,7 @@ export interface FileRoutesByTo {
   '/buchhaltung-zuerich': typeof BuchhaltungZuerichRoute
   '/buchhaltung-zug': typeof BuchhaltungZugRoute
   '/datenschutz': typeof DatenschutzRoute
+  '/faq': typeof FaqRoute
   '/finanzbuchhaltung': typeof FinanzbuchhaltungRoute
   '/gruendung-startups': typeof GruendungStartupsRoute
   '/impressum': typeof ImpressumRoute
@@ -394,6 +409,7 @@ export interface FileRoutesByTo {
   '/en/accounting-zurich': typeof EnAccountingZurichRoute
   '/en/annual-accounts': typeof EnAnnualAccountsRoute
   '/en/crypto': typeof EnCryptoRoute
+  '/en/faq': typeof EnFaqRoute
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
   '/en/privacy': typeof EnPrivacyRoute
@@ -421,6 +437,7 @@ export interface FileRoutesById {
   '/buchhaltung-zug': typeof BuchhaltungZugRoute
   '/datenschutz': typeof DatenschutzRoute
   '/en': typeof EnRouteWithChildren
+  '/faq': typeof FaqRoute
   '/finanzbuchhaltung': typeof FinanzbuchhaltungRoute
   '/gruendung-startups': typeof GruendungStartupsRoute
   '/impressum': typeof ImpressumRoute
@@ -446,6 +463,7 @@ export interface FileRoutesById {
   '/en/accounting-zurich': typeof EnAccountingZurichRoute
   '/en/annual-accounts': typeof EnAnnualAccountsRoute
   '/en/crypto': typeof EnCryptoRoute
+  '/en/faq': typeof EnFaqRoute
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
   '/en/privacy': typeof EnPrivacyRoute
@@ -474,6 +492,7 @@ export interface FileRouteTypes {
     | '/buchhaltung-zug'
     | '/datenschutz'
     | '/en'
+    | '/faq'
     | '/finanzbuchhaltung'
     | '/gruendung-startups'
     | '/impressum'
@@ -499,6 +518,7 @@ export interface FileRouteTypes {
     | '/en/accounting-zurich'
     | '/en/annual-accounts'
     | '/en/crypto'
+    | '/en/faq'
     | '/en/legal-notice'
     | '/en/payroll'
     | '/en/privacy'
@@ -524,6 +544,7 @@ export interface FileRouteTypes {
     | '/buchhaltung-zuerich'
     | '/buchhaltung-zug'
     | '/datenschutz'
+    | '/faq'
     | '/finanzbuchhaltung'
     | '/gruendung-startups'
     | '/impressum'
@@ -549,6 +570,7 @@ export interface FileRouteTypes {
     | '/en/accounting-zurich'
     | '/en/annual-accounts'
     | '/en/crypto'
+    | '/en/faq'
     | '/en/legal-notice'
     | '/en/payroll'
     | '/en/privacy'
@@ -575,6 +597,7 @@ export interface FileRouteTypes {
     | '/buchhaltung-zug'
     | '/datenschutz'
     | '/en'
+    | '/faq'
     | '/finanzbuchhaltung'
     | '/gruendung-startups'
     | '/impressum'
@@ -600,6 +623,7 @@ export interface FileRouteTypes {
     | '/en/accounting-zurich'
     | '/en/annual-accounts'
     | '/en/crypto'
+    | '/en/faq'
     | '/en/legal-notice'
     | '/en/payroll'
     | '/en/privacy'
@@ -627,6 +651,7 @@ export interface RootRouteChildren {
   BuchhaltungZugRoute: typeof BuchhaltungZugRoute
   DatenschutzRoute: typeof DatenschutzRoute
   EnRoute: typeof EnRouteWithChildren
+  FaqRoute: typeof FaqRoute
   FinanzbuchhaltungRoute: typeof FinanzbuchhaltungRoute
   GruendungStartupsRoute: typeof GruendungStartupsRoute
   ImpressumRoute: typeof ImpressumRoute
@@ -727,6 +752,13 @@ declare module '@tanstack/react-router' {
       path: '/en'
       fullPath: '/en'
       preLoaderRoute: typeof EnRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/finanzbuchhaltung': {
@@ -911,6 +943,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnCryptoRouteImport
       parentRoute: typeof EnRoute
     }
+    '/en/faq': {
+      id: '/en/faq'
+      path: '/faq'
+      fullPath: '/en/faq'
+      preLoaderRoute: typeof EnFaqRouteImport
+      parentRoute: typeof EnRoute
+    }
     '/en/legal-notice': {
       id: '/en/legal-notice'
       path: '/legal-notice'
@@ -1005,6 +1044,7 @@ interface EnRouteChildren {
   EnAccountingZurichRoute: typeof EnAccountingZurichRoute
   EnAnnualAccountsRoute: typeof EnAnnualAccountsRoute
   EnCryptoRoute: typeof EnCryptoRoute
+  EnFaqRoute: typeof EnFaqRoute
   EnLegalNoticeRoute: typeof EnLegalNoticeRoute
   EnPayrollRoute: typeof EnPayrollRoute
   EnPrivacyRoute: typeof EnPrivacyRoute
@@ -1031,6 +1071,7 @@ const EnRouteChildren: EnRouteChildren = {
   EnAccountingZurichRoute: EnAccountingZurichRoute,
   EnAnnualAccountsRoute: EnAnnualAccountsRoute,
   EnCryptoRoute: EnCryptoRoute,
+  EnFaqRoute: EnFaqRoute,
   EnLegalNoticeRoute: EnLegalNoticeRoute,
   EnPayrollRoute: EnPayrollRoute,
   EnPrivacyRoute: EnPrivacyRoute,
@@ -1058,6 +1099,7 @@ const rootRouteChildren: RootRouteChildren = {
   BuchhaltungZugRoute: BuchhaltungZugRoute,
   DatenschutzRoute: DatenschutzRoute,
   EnRoute: EnRouteWithChildren,
+  FaqRoute: FaqRoute,
   FinanzbuchhaltungRoute: FinanzbuchhaltungRoute,
   GruendungStartupsRoute: GruendungStartupsRoute,
   ImpressumRoute: ImpressumRoute,
