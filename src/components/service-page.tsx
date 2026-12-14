@@ -192,7 +192,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                         <table aria-label={q} className="w-full table-fixed border-collapse text-left text-sm leading-6">
                           <thead className="bg-card text-primary"><tr>{details.table.headers.map((header) => <th key={header} scope="col" className="w-1/2 break-words px-3 py-3 font-semibold sm:px-4">{header}</th>)}</tr></thead>
                           <tbody className="divide-y divide-border">{details.table.rows.map(([method, period]) => <tr key={method}>
-                            <th scope="row" className="break-words px-3 py-3 font-medium text-foreground sm:px-4">{method}</th>
+                            <th scope="row" className="hyphens-auto break-words px-3 py-3 font-medium text-foreground sm:px-4">{method}</th>
                             <td className="break-words px-3 py-3 sm:px-4">{period}</td>
                           </tr>)}</tbody>
                         </table>

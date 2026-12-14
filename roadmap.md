@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Bewertungen: Pittet Lampengestelle entfernt und Zita zu «Groomer Zita Hundecoiffeur, Einzelfirma» umbenannt (DE/EN); beide Startseiten auf Computer und Handy geprüft.
+- [ ] Neue Bewertungsfassung auf Vercel veröffentlichen – externer Deployment-Workflow.
+
 - [x] MWST-Seite: gelieferte Präzisierungen, Fristen-Tabelle, Auslandgeschäfte, freiwillige Anmeldung, Fehlerliste und sechs unterschiedliche ESTV-Quellen DE/EN ergänzt; Computer/Handy, beide Modi und Inhalte ohne JavaScript geprüft, 60 Tests bestanden.
 - [ ] Aktualisierte MWST-Seiten auf Vercel veröffentlichen – externer Deployment-Workflow.
 

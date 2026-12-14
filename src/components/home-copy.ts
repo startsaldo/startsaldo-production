@@ -46,8 +46,7 @@ const de = {
   testiTitle: "Was unsere Kunden über die Zusammenarbeit sagen.",
   testiLabel: "Kundenfeedback – horizontal scrollbar",
   testimonials: [
-    { quote: "«Die Buchhaltung meiner GmbH wird stets pünktlich und ordentlich erledigt. Ich bin mit der Kommunikation zufrieden und der Austausch mit Frau Sarah Mogel verläuft immer unkompliziert.»", name: "Pittet Lampengestelle GmbH" },
-    { quote: "«Meine Buchhaltung wird zuverlässig und unkompliziert vorgenommen. Ich bin sehr dankbar für die Unterstützung und kann das Team sehr weiterempfehlen :)»", name: "Zita Varga", role: "Hundecoiffeursalon" },
+    { quote: "«Meine Buchhaltung wird zuverlässig und unkompliziert vorgenommen. Ich bin sehr dankbar für die Unterstützung und kann das Team sehr weiterempfehlen :)»", name: "Groomer Zita Hundecoiffeur, Einzelfirma" },
     { quote: "«Ich bin Selbsständig und lasse meine Buchhaltung von Audelia und Sarah machen. Ich kann das Team von herzen empfehlen. Sie arbeiten übersichtlich, Termin-Einhaltend und antworten immer schnell auf meine Anliegen.»", name: "Hermissa", role: "Einzelfirma" },
     { quote: "«Sarah hat mir bei der Umwandlung meiner Einzelfirma zur GmbH geholfen. Sie berät mich immer kompetent und zuverlässig über Buchhaltungs- und Lohnthemen.»", name: "Autohandel-Weber GmbH" },
   ] as { quote: string; name: string; role?: string }[],
@@ -136,8 +135,7 @@ const en: typeof de = {
   testiTitle: "What our clients say about working with us.",
   testiLabel: "Client feedback – horizontally scrollable",
   testimonials: [
-    { quote: "“The accounting for my GmbH is always done punctually and properly. I am happy with the communication, and working with Ms Sarah Mogel is always straightforward.”", name: "Pittet Lampengestelle GmbH" },
-    { quote: "“My accounting is handled reliably and without complications. I am very grateful for the support and can highly recommend the team :)”", name: "Zita Varga", role: "Dog grooming salon" },
+    { quote: "“My accounting is handled reliably and without complications. I am very grateful for the support and can highly recommend the team :)”", name: "Groomer Zita Hundecoiffeur, Einzelfirma" },
     { quote: "“I am self-employed and have Audelia and Sarah take care of my accounting. I can wholeheartedly recommend the team. Their work is well organised, they meet deadlines and always respond quickly to my concerns.”", name: "Hermissa", role: "Sole proprietorship" },
     { quote: "“Sarah helped me convert my sole proprietorship into a GmbH. She always gives me competent and reliable advice on accounting and payroll matters.”", name: "Autohandel-Weber GmbH" },
   ],
