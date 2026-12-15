@@ -143,7 +143,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       faq: payrollCopy.de.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
       faqGuide: { question: "Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", slug: "lohnbuchhaltung-auslagern-kleinunternehmen", label: "Ratgeber: Lohnbuchhaltung auslagern" },
-      metaTitle: "Lohnbuchhaltung für Schweizer KMU und Start-ups | StartSaldo",
+      metaTitle: "Lohnbuchhaltung für Schweizer KMU & Kleinbetriebe | StartSaldo",
       metaDesc: "Externe Lohnbuchhaltung für Kleinunternehmen, KMU und Start-ups: Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise. Persönlich betreut.",
     },
     en: {
