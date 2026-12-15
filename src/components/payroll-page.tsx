@@ -2,10 +2,10 @@ export const payrollCopy = {
   de: {
     title: "Lohnbuchhaltung für Schweizer KMU und Start-ups",
     titleAccent: "Pünktlich, korrekt und persönlich.",
-    sub: "Von der monatlichen Lohnabrechnung bis zum Lohnausweis Ende Jahr.",
+    sub: "Externe Lohnbuchhaltung für Kleinunternehmen und wachsende Teams – von der monatlichen Lohnabrechnung bis zum Lohnausweis Ende Jahr.",
     cta: "Kostenloses Erstgespräch",
     ctaContact: "Kontakt aufnehmen",
-    blocksTitle: "Was wir für Sie übernehmen",
+    blocksTitle: "Externe Lohnbuchhaltung: Was wir für Sie übernehmen",
     blocks: [
       {
         title: "Monatliche Lohnabrechnung",
@@ -37,7 +37,7 @@ export const payrollCopy = {
     personText: "Bei uns landen Sie nicht in einer Warteschlange. Sie haben eine feste Ansprechpartnerin, die Ihren Betrieb kennt und Ihre Fragen zu Löhnen und Sozialversicherungen verständlich beantwortet.",
     faqTitle: "Häufige Fragen zur Lohnbuchhaltung",
     faq: [
-      ["Lohnt sich die Auslagerung auch für kleine Betriebe?", "Ja. Gerade bei wenigen Mitarbeitenden ist der Aufwand für Sozialversicherungen, Quellensteuer und Lohnausweise im Verhältnis gross. Wir nehmen Ihnen diese Arbeit ab."],
+      ["Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", "Ja. Die Auslagerung kann sich bereits ab dem ersten Mitarbeitenden lohnen. Gerade bei wenigen Mitarbeitenden ist der Aufwand für Sozialversicherungen, Quellensteuer und Lohnausweise im Verhältnis gross. Wir nehmen Ihnen diese Arbeit ab."],
       ["Wie übermittle ich Stunden und Spesen?", "Ganz so, wie es für Sie am einfachsten ist – per E-Mail, als Liste oder digital. Ihre Lohndaten übermitteln wir über Proton: verschlüsselt, diskret und auf Schweizer Infrastruktur. Wir besprechen das im Erstgespräch."],
       ["Was passiert bei einem Ein- oder Austritt?", "Sie informieren uns, wir kümmern uns um alle An- und Abmeldungen bei den Versicherungen und um die nötigen Bescheinigungen."],
       ["Übernehmen Sie auch die Finanzbuchhaltung?", "Ja. Auf Wunsch übernehmen wir auch die laufende Buchhaltung, MWST und den Jahresabschluss – alles aus einer Hand."],
@@ -49,10 +49,10 @@ export const payrollCopy = {
   en: {
     title: "Payroll for Swiss SMEs and start-ups",
     titleAccent: "On time, accurate and personal.",
-    sub: "From the monthly payslip to the annual salary certificate.",
+    sub: "Payroll outsourcing for small businesses and growing teams in Switzerland – from the monthly payslip to the annual salary certificate.",
     cta: "Free initial consultation",
     ctaContact: "Get in touch",
-    blocksTitle: "What we take care of",
+    blocksTitle: "Payroll outsourcing: what we take care of",
     blocks: [
       {
         title: "Monthly payroll",
@@ -84,7 +84,7 @@ export const payrollCopy = {
     personText: "With us you never end up in a queue. You have one fixed contact person who knows your business and answers your questions on payroll and social insurance clearly.",
     faqTitle: "Frequently asked questions on payroll",
     faq: [
-      ["Is outsourcing worthwhile for small businesses?", "Yes. Especially with few employees, the effort for social insurance, withholding tax and salary certificates is relatively high. We take this work off your hands."],
+      ["Is payroll outsourcing worthwhile for small businesses?", "Yes. Outsourcing can make sense even when you have only one employee. Especially with few employees, the effort for social insurance, withholding tax and salary certificates is relatively high. We take this work off your hands."],
       ["How do I send hours and expenses?", "Whichever way is easiest for you – by e-mail, as a list or digitally. We exchange payroll data via Proton: encrypted, discreet and on Swiss infrastructure. We discuss this in the initial meeting."],
       ["What happens when someone joins or leaves?", "You let us know, and we handle all registrations with the insurers and the required certificates."],
       ["Do you also do financial accounting?", "Yes. On request we also handle bookkeeping, VAT and the annual accounts – all from one source."],

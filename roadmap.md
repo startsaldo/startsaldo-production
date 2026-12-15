@@ -90,3 +90,6 @@
 
 - [x] Automatische Sitemap: 53 öffentliche Seiten, DE/EN-Ratgeber und 116 Sprachverknüpfungen automatisch erzeugt; neue Seiten/Artikel, Ausschlüsse, QR-Regel und HTTP-XML geprüft.
 - [ ] Automatische Sitemap auf Vercel veröffentlichen – wartet auf externen Deployment-Workflow.
+
+- [x] Lohnbuchhaltung (Hebel A + B): Leistungsseiten DE/EN auf «externe Lohnbuchhaltung», «Kleinunternehmen» und «payroll outsourcing» geschärft; neuer Ratgeber «Lohnbuchhaltung auslagern» DE/EN mit geprüften amtlichen Quellen, Querverlinkungen, Sitemap (61 URLs) und llms.txt.
+- [ ] Lohnbuchhaltungs-Seiten und neuen Ratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.

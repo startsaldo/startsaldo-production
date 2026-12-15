@@ -45,6 +45,7 @@ We are a small, personal team: Audelia Babbev-Pittet (financial accountant), Sar
 ## Guides
 
 - [Ratgeber](https://www.startsaldo.ch/ratgeber): Articles on formation, accounting and VAT for Swiss SMEs and start-ups.
+- [Lohnbuchhaltung auslagern](https://www.startsaldo.ch/ratgeber/lohnbuchhaltung-auslagern-kleinunternehmen): When outsourcing payroll makes sense for Swiss small businesses, which tasks are involved and what remains with the employer. [English](https://www.startsaldo.ch/en/guides/lohnbuchhaltung-auslagern-kleinunternehmen).
 - [Treuhänder wechseln in der Schweiz](https://www.startsaldo.ch/ratgeber/treuhaender-wechseln-schweiz): Checklist, legal basis and five steps for a smooth transition to a new accounting firm. [English](https://www.startsaldo.ch/en/guides/treuhaender-wechseln-schweiz).
 - [Jahresende 2026: Checkliste für KMU](https://www.startsaldo.ch/ratgeber/jahresende-2026-checkliste-kmu): Seven year-end checks covering receipts, bookkeeping, payroll, VAT and taxes. [English](https://www.startsaldo.ch/en/guides/jahresende-2026-checkliste-kmu).
 - [Buchhaltung selber machen oder auslagern](https://www.startsaldo.ch/ratgeber/buchhaltung-selber-machen-oder-auslagern): A comparison of doing your own bookkeeping, partial outsourcing and full outsourcing for Swiss SMEs. [English](https://www.startsaldo.ch/en/guides/buchhaltung-selber-machen-oder-auslagern).

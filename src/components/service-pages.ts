@@ -142,8 +142,9 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       process: payrollCopy.de.process.map(([a, b]) => [a, b] as [string, string]),
       faq: payrollCopy.de.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
+      faqGuide: { question: "Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", slug: "lohnbuchhaltung-auslagern-kleinunternehmen", label: "Ratgeber: Lohnbuchhaltung auslagern" },
       metaTitle: "Lohnbuchhaltung für Schweizer KMU und Start-ups | StartSaldo",
-      metaDesc: "Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise für Schweizer KMU und Start-ups – pünktlich und persönlich betreut von StartSaldo.",
+      metaDesc: "Externe Lohnbuchhaltung für Kleinunternehmen, KMU und Start-ups: Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise. Persönlich betreut.",
     },
     en: {
       ...payrollCopy.en,
@@ -152,8 +153,9 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       process: payrollCopy.en.process.map(([a, b]) => [a, b] as [string, string]),
       faq: payrollCopy.en.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
-      metaTitle: "Payroll services for SMEs in Schwyz & Zug | StartSaldo",
-      metaDesc: "Payroll, social insurance, employee onboarding and offboarding, withholding tax and salary certificates for Swiss SMEs and start-ups – personally handled by StartSaldo from Rothenthurm (canton of Schwyz).",
+      faqGuide: { question: "Is payroll outsourcing worthwhile for small businesses?", slug: "lohnbuchhaltung-auslagern-kleinunternehmen", label: "Guide: Payroll outsourcing in Switzerland" },
+      metaTitle: "Swiss payroll outsourcing for SMEs and start-ups | StartSaldo",
+      metaDesc: "Outsource your Swiss payroll: monthly payslips, social insurance, withholding tax and salary certificates for SMEs and start-ups. Handled personally.",
     },
   },
   mwst: {

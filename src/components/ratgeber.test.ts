@@ -24,9 +24,9 @@ const contents: { slug: string; lang: "de" | "en"; content: ArticleContent }[] =
 ]);
 
 describe("Einheitlicher Aufbau aller Ratgeber", () => {
-  it("enthält sieben deutsche und sechs englische Fassungen", () => {
-    assert.equal(articlesForLang("de").length, 7);
-    assert.equal(articlesForLang("en").length, 6);
+  it("enthält acht deutsche und sieben englische Fassungen", () => {
+    assert.equal(articlesForLang("de").length, 8);
+    assert.equal(articlesForLang("en").length, 7);
   });
 
   it("beginnt jede Fassung mit genau einer Kurzfassung", () => {
@@ -206,5 +206,23 @@ describe("Datenspeicherung und Sprache", () => {
 
   it("verwendet in deutschen Texten kein «ß»", () => {
     for (const article of articles) assert.ok(!JSON.stringify({ ...article, en: undefined }).includes("ß"), article.slug);
+  });
+});
+
+describe("Ratgeber Lohnbuchhaltung auslagern", () => {
+  const payroll = articleBySlug("lohnbuchhaltung-auslagern-kleinunternehmen");
+  it("ist auf Deutsch und Englisch mit den gelieferten Titeln verfügbar", () => {
+    assert.ok(payroll?.en);
+    assert.equal(payroll.title, "Lohnbuchhaltung auslagern: Wann lohnt es sich für Schweizer Kleinunternehmen?");
+    assert.equal(payroll.en.title, "Payroll outsourcing in Switzerland: A practical guide for SMEs and start-ups");
+  });
+  it("führt in beiden Sprachen sieben Versicherungs- und sieben Informationszeilen", () => {
+    for (const content of [payroll, payroll?.en]) {
+      const tables = (content?.sections ?? []).flatMap((s) => s.blocks ?? []).filter((b) => b.type === "table");
+      assert.deepEqual(tables.map((t) => t.type === "table" ? t.rows.length : 0), [7, 7]);
+    }
+  });
+  it("hält die Arbeitgeberverantwortung fest", () => {
+    assert.ok(JSON.stringify(payroll?.sections).includes("entbindet den Arbeitgeber nicht von seiner Verantwortung"));
   });
 });

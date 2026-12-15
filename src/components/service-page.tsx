@@ -13,7 +13,7 @@ import audeliaPhoto from "@/assets/audelia-photo.webp";
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
 const relatedGuides: Record<ServiceSlug, string[]> = {
   finanzbuchhaltung: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz", "aufbewahrungspflicht-geschaeftsunterlagen", "mwst-pflicht-schweiz"],
-  lohnbuchhaltung: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
+  lohnbuchhaltung: ["lohnbuchhaltung-auslagern-kleinunternehmen", "treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   mwst: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "mwst-pflicht-schweiz"],
   steuern: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "gmbh-oder-einzelfirma", "aufbewahrungspflicht-geschaeftsunterlagen"],
   jahresabschluss: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
@@ -198,7 +198,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                         </table>
                       </div>}
                     </div>)}
-                    {lang === "de" && p.faqGuide?.question === q && <Link to="/ratgeber/$slug" params={{ slug: p.faqGuide.slug }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
+                    {p.faqGuide?.question === q && <Link to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: p.faqGuide.slug }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
                   </AccordionContent>
                 </AccordionItem>
               ); })}
