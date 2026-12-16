@@ -35,4 +35,4 @@
 
 - Service FAQ paragraphs, optional tables/lists and sources stay in service-pages.ts for both languages; ServicePage renders them inside the existing FAQ section to preserve shared content and alternating section colours.
 
-- Fixed GmbH service content lives in gmbh-copy.ts and uses ServicePage with GmbhSections for alternating editorial sections and tables; keep both languages together to prevent content drift. GmbH is a target-group page linked from the footer and relevant guides, not a new core-service menu item.
+- Fixed target-group pages (GmbH, Einzelfirma) keep their content in gmbh-copy.ts / einzelfirma-copy.ts (both languages together) and render through ServicePage; GmbhSections reuses the guide's ArticleBlocks in one article column, so lists, tables and links look identical to Ratgeber articles. They are linked from the home "Für wen wir da sind" block, the footer and relevant guides, not from the core-service menu.

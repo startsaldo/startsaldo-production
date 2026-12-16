@@ -1,4 +1,4 @@
-import { services, servicePaths, type ServiceSlug } from "@/components/service-pages";
+import { serviceOrder, services, servicePaths, type ServiceSlug } from "@/components/service-pages";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
 import type { ReactNode } from "react";
@@ -57,8 +57,8 @@ const relatedServices: Record<string, ServiceSlug[]> = {
   "jahresende-2026-checkliste-kmu": ["finanzbuchhaltung", "jahresabschluss", "lohnbuchhaltung", "mwst", "steuern"],
   "buchhaltung-selber-machen-oder-auslagern": ["finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "startups"],
   "treuhaender-kosten-gmbh-schweiz": ["gmbh", "finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "zuerich", "luzern", "aargau"],
-  "gmbh-oder-einzelfirma": ["gmbh", "startups", "steuern", "bern"],
-  "mwst-pflicht-schweiz": ["mwst", "finanzbuchhaltung", "basel"],
+  "gmbh-oder-einzelfirma": ["gmbh", "einzelfirma", "startups", "steuern", "bern"],
+  "mwst-pflicht-schweiz": ["mwst", "finanzbuchhaltung", "einzelfirma", "basel"],
   "aufbewahrungspflicht-geschaeftsunterlagen": ["finanzbuchhaltung", "jahresabschluss", "st-gallen"],
 };
 
@@ -66,11 +66,8 @@ const contentLinkClass = "warm-link font-medium text-primary underline decoratio
 
 function ContentLink({ href, children, lang }: { href: string; children: ReactNode; lang: GuideLang }) {
   const path = href.replace("https://www.startsaldo.ch", "");
-  if (path === "/mwst") return <Link to={lang === "de" ? "/mwst" : "/en/vat"} className={contentLinkClass}>{children}</Link>;
-  if (path === "/jahresabschluss") return <Link to={lang === "de" ? "/jahresabschluss" : "/en/annual-accounts"} className={contentLinkClass}>{children}</Link>;
-  if (path === "/lohnbuchhaltung") return <Link to={lang === "de" ? "/lohnbuchhaltung" : "/en/payroll"} className={contentLinkClass}>{children}</Link>;
-  if (path === "/finanzbuchhaltung") return <Link to={lang === "de" ? "/finanzbuchhaltung" : "/en/accounting"} className={contentLinkClass}>{children}</Link>;
-  if (path === "/gruendung-startups") return <Link to={lang === "de" ? "/gruendung-startups" : "/en/startups"} className={contentLinkClass}>{children}</Link>;
+  const service = serviceOrder.find((sv) => servicePaths[sv].de === path);
+  if (service) return <Link to={servicePaths[service][lang]} className={contentLinkClass}>{children}</Link>;
   if (path === "/termin") return <Link to={lang === "de" ? "/termin" : "/en/termin"} className={contentLinkClass}>{children}</Link>;
   const guide = path.match(/^\/ratgeber\/([^/]+)$/);
   if (guide?.[1]) {
@@ -93,7 +90,7 @@ function InlineText({ text, lang }: { text: string; lang: GuideLang }): ReactNod
   });
 }
 
-function ArticleBlocks({ blocks, lang, compact = false }: { blocks: ArticleBlock[]; lang: GuideLang; compact?: boolean }) {
+export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: ArticleBlock[]; lang: GuideLang; compact?: boolean }) {
   return (
     <div className="mt-4 space-y-4">
       {blocks.map((block, i) => {

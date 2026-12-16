@@ -8,6 +8,7 @@ We are a small, personal team: Audelia Babbev-Pittet (financial accountant), Sar
 
 ## Services
 
+- [Buchhaltung für Einzelfirmen](https://www.startsaldo.ch/buchhaltung-einzelfirma): Bookkeeping, social security administration and personal tax returns for sole proprietors and the self-employed. [English](https://www.startsaldo.ch/en/sole-proprietor-accounting).
 - [Buchhaltung für GmbH](https://www.startsaldo.ch/buchhaltung-gmbh): Bookkeeping, managing director payroll, dividends and annual financial statements for Swiss GmbHs. [English](https://www.startsaldo.ch/en/gmbh-accounting).
 
 - [Financial accounting](https://www.startsaldo.ch/finanzbuchhaltung): Ongoing bookkeeping for Swiss SMEs and start-ups.

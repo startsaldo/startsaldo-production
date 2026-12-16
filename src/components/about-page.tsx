@@ -40,7 +40,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
             {portraits.map((person, i) => {
               const bio = t.people[i];
               if (!bio) return null;
-              return <Reveal key={person.name} delay={i * 80}><article className="overflow-hidden rounded-[20px] border border-border bg-card md:rounded-[24px]">
+              return <Reveal key={person.name} delay={i * 80}><article className="overflow-hidden rounded-[20px] bg-card md:rounded-[24px]">
                 <img src={person.photo} alt={person.name} loading="lazy" decoding="async" className="aspect-square w-full object-cover object-top" />
                 <div className="p-6 md:p-8"><h3 className="text-[25px] font-semibold">{person.name}</h3><p className="mt-2 font-semibold text-primary">{bio.role}</p>
                   <div className="mt-5 space-y-4 leading-7 text-muted-foreground">

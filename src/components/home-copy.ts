@@ -22,6 +22,11 @@ const de = {
     { title: "Bilanz", rows: ["Flüssige Mittel", "Forderungen", "Eigenkapital", "Verbindlichkeiten"] },
     { title: "Erfolgsrechnung", rows: ["Nettoerlös", "Warenaufwand", "Betriebserfolg", "Jahresergebnis"] },
   ],
+  audTitle: "Für wen wir da sind",
+  aud: [
+    { slug: "einzelfirma", title: "Buchhaltung für Einzelfirmen & Selbstständige", text: "Buchhaltung, Abrechnung mit der Ausgleichskasse und Steuererklärung – im Haupt- oder Nebenerwerb." },
+    { slug: "gmbh", title: "Buchhaltung für GmbHs", text: "Finanzbuchhaltung, Lohnadministration, MWST, Jahresabschluss und Steuererklärung für Ihre GmbH." },
+  ] as { slug: "einzelfirma" | "gmbh"; title: string; text: string }[],
   svcTitle: "Was wir Ihnen abnehmen.",
   svcSub: "Von der laufenden Finanzbuchhaltung bis zur monatlichen Lohnadministration.",
   svcLink: "Jetzt Kontakt aufnehmen",
@@ -111,6 +116,11 @@ const en: typeof de = {
     { title: "Balance sheet", rows: ["Cash", "Receivables", "Equity", "Payables"] },
     { title: "Income statement", rows: ["Net revenue", "Cost of goods", "Operating profit", "Net income"] },
   ],
+  audTitle: "Who we work for",
+  aud: [
+    { slug: "einzelfirma", title: "Accounting for sole proprietors & the self-employed", text: "Bookkeeping, social security administration and tax returns – full-time or alongside employment." },
+    { slug: "gmbh", title: "Accounting for GmbHs", text: "Bookkeeping, payroll administration, VAT, annual financial statements and tax returns for your GmbH." },
+  ] as { slug: "einzelfirma" | "gmbh"; title: string; text: string }[],
   svcTitle: "What we take off your hands.",
   svcSub: "From ongoing bookkeeping to monthly payroll administration.",
   svcLink: "Get in touch now",

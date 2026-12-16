@@ -14,6 +14,7 @@ import { Route as BuchhaltungAargauRouteImport } from './routes/buchhaltung-aarg
 import { Route as BuchhaltungAusserschwyzRouteImport } from './routes/buchhaltung-ausserschwyz'
 import { Route as BuchhaltungBaselRouteImport } from './routes/buchhaltung-basel'
 import { Route as BuchhaltungBernRouteImport } from './routes/buchhaltung-bern'
+import { Route as BuchhaltungEinzelfirmaRouteImport } from './routes/buchhaltung-einzelfirma'
 import { Route as BuchhaltungGmbhRouteImport } from './routes/buchhaltung-gmbh'
 import { Route as BuchhaltungLuzernRouteImport } from './routes/buchhaltung-luzern'
 import { Route as BuchhaltungSchwyzRouteImport } from './routes/buchhaltung-schwyz'
@@ -54,6 +55,7 @@ import { Route as EnGmbhAccountingRouteImport } from './routes/en.gmbh-accountin
 import { Route as EnLegalNoticeRouteImport } from './routes/en.legal-notice'
 import { Route as EnPayrollRouteImport } from './routes/en.payroll'
 import { Route as EnPrivacyRouteImport } from './routes/en.privacy'
+import { Route as EnSoleProprietorAccountingRouteImport } from './routes/en.sole-proprietor-accounting'
 import { Route as EnStartupsRouteImport } from './routes/en.startups'
 import { Route as EnTaxRouteImport } from './routes/en.tax'
 import { Route as EnTerminRouteImport } from './routes/en.termin'
@@ -86,6 +88,11 @@ const BuchhaltungBaselRoute = BuchhaltungBaselRouteImport.update({
 const BuchhaltungBernRoute = BuchhaltungBernRouteImport.update({
   id: '/buchhaltung-bern',
   path: '/buchhaltung-bern',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BuchhaltungEinzelfirmaRoute = BuchhaltungEinzelfirmaRouteImport.update({
+  id: '/buchhaltung-einzelfirma',
+  path: '/buchhaltung-einzelfirma',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BuchhaltungGmbhRoute = BuchhaltungGmbhRouteImport.update({
@@ -289,6 +296,12 @@ const EnPrivacyRoute = EnPrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => EnRoute,
 } as any)
+const EnSoleProprietorAccountingRoute =
+  EnSoleProprietorAccountingRouteImport.update({
+    id: '/sole-proprietor-accounting',
+    path: '/sole-proprietor-accounting',
+    getParentRoute: () => EnRoute,
+  } as any)
 const EnStartupsRoute = EnStartupsRouteImport.update({
   id: '/startups',
   path: '/startups',
@@ -336,6 +349,7 @@ export interface FileRoutesByFullPath {
   '/buchhaltung-ausserschwyz': typeof BuchhaltungAusserschwyzRoute
   '/buchhaltung-basel': typeof BuchhaltungBaselRoute
   '/buchhaltung-bern': typeof BuchhaltungBernRoute
+  '/buchhaltung-einzelfirma': typeof BuchhaltungEinzelfirmaRoute
   '/buchhaltung-gmbh': typeof BuchhaltungGmbhRoute
   '/buchhaltung-luzern': typeof BuchhaltungLuzernRoute
   '/buchhaltung-schwyz': typeof BuchhaltungSchwyzRoute
@@ -375,6 +389,7 @@ export interface FileRoutesByFullPath {
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
   '/en/privacy': typeof EnPrivacyRoute
+  '/en/sole-proprietor-accounting': typeof EnSoleProprietorAccountingRoute
   '/en/startups': typeof EnStartupsRoute
   '/en/tax': typeof EnTaxRoute
   '/en/termin': typeof EnTerminRoute
@@ -391,6 +406,7 @@ export interface FileRoutesByTo {
   '/buchhaltung-ausserschwyz': typeof BuchhaltungAusserschwyzRoute
   '/buchhaltung-basel': typeof BuchhaltungBaselRoute
   '/buchhaltung-bern': typeof BuchhaltungBernRoute
+  '/buchhaltung-einzelfirma': typeof BuchhaltungEinzelfirmaRoute
   '/buchhaltung-gmbh': typeof BuchhaltungGmbhRoute
   '/buchhaltung-luzern': typeof BuchhaltungLuzernRoute
   '/buchhaltung-schwyz': typeof BuchhaltungSchwyzRoute
@@ -429,6 +445,7 @@ export interface FileRoutesByTo {
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
   '/en/privacy': typeof EnPrivacyRoute
+  '/en/sole-proprietor-accounting': typeof EnSoleProprietorAccountingRoute
   '/en/startups': typeof EnStartupsRoute
   '/en/tax': typeof EnTaxRoute
   '/en/termin': typeof EnTerminRoute
@@ -446,6 +463,7 @@ export interface FileRoutesById {
   '/buchhaltung-ausserschwyz': typeof BuchhaltungAusserschwyzRoute
   '/buchhaltung-basel': typeof BuchhaltungBaselRoute
   '/buchhaltung-bern': typeof BuchhaltungBernRoute
+  '/buchhaltung-einzelfirma': typeof BuchhaltungEinzelfirmaRoute
   '/buchhaltung-gmbh': typeof BuchhaltungGmbhRoute
   '/buchhaltung-luzern': typeof BuchhaltungLuzernRoute
   '/buchhaltung-schwyz': typeof BuchhaltungSchwyzRoute
@@ -485,6 +503,7 @@ export interface FileRoutesById {
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
   '/en/privacy': typeof EnPrivacyRoute
+  '/en/sole-proprietor-accounting': typeof EnSoleProprietorAccountingRoute
   '/en/startups': typeof EnStartupsRoute
   '/en/tax': typeof EnTaxRoute
   '/en/termin': typeof EnTerminRoute
@@ -503,6 +522,7 @@ export interface FileRouteTypes {
     | '/buchhaltung-ausserschwyz'
     | '/buchhaltung-basel'
     | '/buchhaltung-bern'
+    | '/buchhaltung-einzelfirma'
     | '/buchhaltung-gmbh'
     | '/buchhaltung-luzern'
     | '/buchhaltung-schwyz'
@@ -542,6 +562,7 @@ export interface FileRouteTypes {
     | '/en/legal-notice'
     | '/en/payroll'
     | '/en/privacy'
+    | '/en/sole-proprietor-accounting'
     | '/en/startups'
     | '/en/tax'
     | '/en/termin'
@@ -558,6 +579,7 @@ export interface FileRouteTypes {
     | '/buchhaltung-ausserschwyz'
     | '/buchhaltung-basel'
     | '/buchhaltung-bern'
+    | '/buchhaltung-einzelfirma'
     | '/buchhaltung-gmbh'
     | '/buchhaltung-luzern'
     | '/buchhaltung-schwyz'
@@ -596,6 +618,7 @@ export interface FileRouteTypes {
     | '/en/legal-notice'
     | '/en/payroll'
     | '/en/privacy'
+    | '/en/sole-proprietor-accounting'
     | '/en/startups'
     | '/en/tax'
     | '/en/termin'
@@ -612,6 +635,7 @@ export interface FileRouteTypes {
     | '/buchhaltung-ausserschwyz'
     | '/buchhaltung-basel'
     | '/buchhaltung-bern'
+    | '/buchhaltung-einzelfirma'
     | '/buchhaltung-gmbh'
     | '/buchhaltung-luzern'
     | '/buchhaltung-schwyz'
@@ -651,6 +675,7 @@ export interface FileRouteTypes {
     | '/en/legal-notice'
     | '/en/payroll'
     | '/en/privacy'
+    | '/en/sole-proprietor-accounting'
     | '/en/startups'
     | '/en/tax'
     | '/en/termin'
@@ -668,6 +693,7 @@ export interface RootRouteChildren {
   BuchhaltungAusserschwyzRoute: typeof BuchhaltungAusserschwyzRoute
   BuchhaltungBaselRoute: typeof BuchhaltungBaselRoute
   BuchhaltungBernRoute: typeof BuchhaltungBernRoute
+  BuchhaltungEinzelfirmaRoute: typeof BuchhaltungEinzelfirmaRoute
   BuchhaltungGmbhRoute: typeof BuchhaltungGmbhRoute
   BuchhaltungLuzernRoute: typeof BuchhaltungLuzernRoute
   BuchhaltungSchwyzRoute: typeof BuchhaltungSchwyzRoute
@@ -728,6 +754,13 @@ declare module '@tanstack/react-router' {
       path: '/buchhaltung-bern'
       fullPath: '/buchhaltung-bern'
       preLoaderRoute: typeof BuchhaltungBernRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/buchhaltung-einzelfirma': {
+      id: '/buchhaltung-einzelfirma'
+      path: '/buchhaltung-einzelfirma'
+      fullPath: '/buchhaltung-einzelfirma'
+      preLoaderRoute: typeof BuchhaltungEinzelfirmaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/buchhaltung-gmbh': {
@@ -1010,6 +1043,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnPrivacyRouteImport
       parentRoute: typeof EnRoute
     }
+    '/en/sole-proprietor-accounting': {
+      id: '/en/sole-proprietor-accounting'
+      path: '/sole-proprietor-accounting'
+      fullPath: '/en/sole-proprietor-accounting'
+      preLoaderRoute: typeof EnSoleProprietorAccountingRouteImport
+      parentRoute: typeof EnRoute
+    }
     '/en/startups': {
       id: '/en/startups'
       path: '/startups'
@@ -1088,6 +1128,7 @@ interface EnRouteChildren {
   EnLegalNoticeRoute: typeof EnLegalNoticeRoute
   EnPayrollRoute: typeof EnPayrollRoute
   EnPrivacyRoute: typeof EnPrivacyRoute
+  EnSoleProprietorAccountingRoute: typeof EnSoleProprietorAccountingRoute
   EnStartupsRoute: typeof EnStartupsRoute
   EnTaxRoute: typeof EnTaxRoute
   EnTerminRoute: typeof EnTerminRoute
@@ -1116,6 +1157,7 @@ const EnRouteChildren: EnRouteChildren = {
   EnLegalNoticeRoute: EnLegalNoticeRoute,
   EnPayrollRoute: EnPayrollRoute,
   EnPrivacyRoute: EnPrivacyRoute,
+  EnSoleProprietorAccountingRoute: EnSoleProprietorAccountingRoute,
   EnStartupsRoute: EnStartupsRoute,
   EnTaxRoute: EnTaxRoute,
   EnTerminRoute: EnTerminRoute,
@@ -1133,6 +1175,7 @@ const rootRouteChildren: RootRouteChildren = {
   BuchhaltungAusserschwyzRoute: BuchhaltungAusserschwyzRoute,
   BuchhaltungBaselRoute: BuchhaltungBaselRoute,
   BuchhaltungBernRoute: BuchhaltungBernRoute,
+  BuchhaltungEinzelfirmaRoute: BuchhaltungEinzelfirmaRoute,
   BuchhaltungGmbhRoute: BuchhaltungGmbhRoute,
   BuchhaltungLuzernRoute: BuchhaltungLuzernRoute,
   BuchhaltungSchwyzRoute: BuchhaltungSchwyzRoute,

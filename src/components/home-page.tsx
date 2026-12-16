@@ -331,7 +331,7 @@ export function HomePage({ lang }: { lang: Lang }) {
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
   }, []);
-  const checks = (items: string[], light = false) => <ul className="mt-7 space-y-3.5">{items.map((item) => <li key={item} className="flex gap-3 text-[15px] leading-6"><Check className={`mt-1 size-4 shrink-0 ${light ? "text-band-accent" : "text-success"}`} />{item}</li>)}</ul>;
+  const checks = (items: string[], light = false) => <ul className="mt-7 space-y-3.5">{items.map((item) => <li key={item} className="flex gap-3 text-[15px] leading-6"><Check className={`mt-1 size-4 shrink-0 guide-check`} />{item}</li>)}</ul>;
   return (
     <main className="bg-background text-foreground">
       <header className={`sticky top-0 z-50 border-b border-band-foreground/15 bg-band-surface/95 text-band-foreground backdrop-blur-md transition-transform duration-300 ease-out ${headerHidden ? "-translate-y-full" : "translate-y-0"}`}>
@@ -359,7 +359,7 @@ export function HomePage({ lang }: { lang: Lang }) {
           <div className="section-shell portrait-hero-layout">
             <div className="portrait-hero-copy">
 <h1 className="hero-reveal hero-reveal-2 portrait-hero-heading">{t.h1a}<br/><span className="text-band-accent">{t.h1b}</span></h1>
-              <ul className="hero-reveal hero-reveal-3 portrait-hero-sub mt-5 flex max-w-[470px] flex-col gap-2.5 text-base leading-6 text-band-foreground/75 md:text-[17px] max-[1023px]:items-center"><li className="sr-only">{lang === "de" ? "Unsere Leistungen" : "Our services"}</li>{t.heroServices.map((s) => <li key={s} className="flex items-center gap-2.5"><Check className="size-4 shrink-0 text-band-accent" />{s}</li>)}</ul>
+              <ul className="hero-reveal hero-reveal-3 portrait-hero-sub mt-5 flex max-w-[470px] flex-col gap-2.5 text-base leading-6 text-band-foreground/75 md:text-[17px] max-[1023px]:items-center"><li className="sr-only">{lang === "de" ? "Unsere Leistungen" : "Our services"}</li>{t.heroServices.map((s) => <li key={s} className="flex items-center gap-2.5"><Check className="guide-check size-4 shrink-0" />{s}</li>)}</ul>
               <div className="hero-reveal hero-reveal-4 portrait-hero-actions mt-7 flex flex-wrap gap-3">
                 <Button asChild className="h-auto min-h-11 whitespace-normal bg-band-accent px-5 py-3 text-band-surface hover:bg-band-hover"><Link to={lang === "de" ? "/termin" : "/en/termin"}>{t.heroBtn1}<ArrowRight className="size-4 shrink-0" /></Link></Button>
                 <Button variant="outline" asChild className="h-auto min-h-11 whitespace-normal border-band-accent/60 bg-transparent px-5 py-3 text-band-accent hover:bg-band-foreground/10 hover:text-band-accent"><a href="#dienstleistungen">{t.heroBtn2}</a></Button>
@@ -378,6 +378,8 @@ export function HomePage({ lang }: { lang: Lang }) {
       <section id="dienstleistungen" className="section-pad bg-card"><div className="section-shell"><Reveal><div className="text-center"><h2 className="heading-lg">{t.svcTitle}</h2><p className="mx-auto mt-4 max-w-[350px] text-base leading-7 text-muted-foreground md:mt-5 md:max-w-none md:text-[18px]">{t.svcSub}</p></div></Reveal>
         <div className="mt-10 grid items-stretch gap-5 md:mt-14 md:gap-6 lg:grid-cols-2"><Reveal className="h-full"><article className="flex h-full min-w-0 flex-col rounded-[20px] bg-sage-soft p-6 md:rounded-[24px] md:p-10"><h3 className="break-words text-[26px] font-semibold md:text-[30px]">{t.fin.title}</h3><p className="mt-4 leading-7 text-muted-foreground">{t.fin.text}</p><div className="my-6 border-t border-border md:my-7"/>{checks(t.fin.items)}<Link to={servicePaths.finanzbuchhaltung[lang]} className="mt-8 inline-flex items-center gap-2 font-semibold text-primary lg:mt-auto lg:pt-8">{t.more} <ArrowRight className="size-4"/></Link></article></Reveal>
           <Reveal delay={120} className="h-full"><article className="flex h-full min-w-0 flex-col rounded-[20px] bg-sage-soft p-6 md:rounded-[24px] md:p-10"><h3 className="break-words text-[26px] font-semibold md:text-[30px]">{t.pay.title}</h3><p className="mt-4 leading-7 text-muted-foreground">{t.pay.text}</p><div className="my-6 border-t border-border md:my-7"/>{checks(t.pay.items)}<Link to={servicePaths.lohnbuchhaltung[lang]} className="mt-8 inline-flex items-center gap-2 font-semibold text-primary lg:mt-auto lg:pt-8">{t.more} <ArrowRight className="size-4"/></Link></article></Reveal></div>
+        <Reveal><h2 className="heading-lg mt-16 text-center md:mt-24">{t.audTitle}</h2></Reveal>
+        <div className="mt-8 grid items-stretch gap-5 md:mt-10 md:grid-cols-2 md:gap-6">{t.aud.map((a, i) => <Reveal key={a.slug} delay={i * 120} className="h-full"><Link to={servicePaths[a.slug][lang]} className="flex h-full min-w-0 flex-col rounded-[20px] bg-sage-soft p-6 transition-colors hover:bg-sage md:rounded-[24px] md:p-8"><h3 className="break-words text-[22px] font-semibold leading-tight md:text-[24px]">{a.title}</h3><p className="mt-3 flex-1 text-[15px] leading-6 text-muted-foreground">{a.text}</p><span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">{t.more} <ArrowRight className="size-4"/></span></Link></Reveal>)}</div>
       </div></section>
 
 

@@ -7,9 +7,9 @@ export const Route = createFileRoute("/en/")({
   head: () => ({
     meta: [
       { title: "Accountant & Fiduciary Services in Schwyz and Zug | StartSaldo" },
-      { name: "description", content: "Financial accounting, payroll, VAT and annual accounts for SMEs and start-ups – personally handled from Rothenthurm for clients in the cantons of Schwyz and Zug. Free initial consultation." },
+      { name: "description", content: "Accounting, payroll, VAT and annual accounts for SMEs – sole proprietors, GmbHs and start-ups. Personally handled from Rothenthurm, Schwyz. Free consultation." },
       { property: "og:title", content: "Accountant & Fiduciary Services in Schwyz and Zug | StartSaldo" },
-      { property: "og:description", content: "Financial accounting, payroll, VAT and annual accounts for SMEs and start-ups – personally handled from Rothenthurm in the canton of Schwyz." },
+      { property: "og:description", content: "Accounting, payroll, VAT and annual accounts for SMEs – sole proprietors, GmbHs and start-ups. Personally handled from Rothenthurm, Schwyz." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.startsaldo.ch/en" },
       ...shareMeta("en"),

@@ -5,6 +5,7 @@ import { Reveal } from "@/components/reveal";
 import { services, type Person, type ServiceSlug } from "@/components/service-pages";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { articleBySlug, localize } from "@/components/ratgeber";
+import { ArticleBlocks } from "@/components/ratgeber-page";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import sarahPhoto from "@/assets/sarah-photo.webp";
@@ -14,6 +15,7 @@ import { GmbhSections } from "@/components/gmbh-sections";
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
 const relatedGuides: Record<ServiceSlug, string[]> = {
   gmbh: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "treuhaender-wechseln-schweiz"],
+  einzelfirma: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "buchhaltung-selber-machen-oder-auslagern"],
   finanzbuchhaltung: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz", "aufbewahrungspflicht-geschaeftsunterlagen", "mwst-pflicht-schweiz"],
   lohnbuchhaltung: ["lohnbuchhaltung-auslagern-kleinunternehmen", "treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   mwst: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "mwst-pflicht-schweiz"],
@@ -76,8 +78,8 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
               {p.checklist.items.map((item, i) => (
                 <li key={item}>
                   <Reveal delay={i * 60}>
-                    <div className="flex h-full items-start gap-4 rounded-[16px] border border-border bg-card p-5">
-                      <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-md border border-primary/30 text-primary"><Check className="size-3.5" strokeWidth={2} /></span>
+                    <div className="flex h-full items-start gap-4 rounded-[16px] bg-card p-5">
+                      <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-md border border-primary/30"><Check className="guide-check size-3.5" strokeWidth={2} /></span>
                       <span className="text-[15px] leading-6">{item}</span>
                     </div>
                   </Reveal>
@@ -101,7 +103,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                   <ul className="space-y-3.5">
                     {b.items.map((it) => (
                       <li key={it} className="flex gap-3 break-words text-[15px] leading-6">
-                        <Check className="mt-1 size-4 shrink-0 text-success" />{it}
+                        <Check className="guide-check mt-1 size-4 shrink-0" />{it}
                       </li>
                     ))}
                   </ul>
@@ -113,19 +115,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
           {p.taskTable && (
             <Reveal className="mx-auto mt-12 max-w-[900px] min-w-0">
               <h3 className="heading-lg text-center">{p.taskTable.title}</h3>
-              <div className="mt-6 overflow-hidden rounded-[20px] border border-border md:rounded-[24px]">
-                <table aria-label={p.taskTable.title} className="w-full table-fixed border-collapse text-left text-[14px] leading-6 md:text-[15px]">
-                  <thead className="bg-sage-soft text-primary">
-                    <tr>{p.taskTable.headers.map((header) => <th key={header} scope="col" className="w-1/2 break-words px-4 py-4 font-semibold md:px-6">{header}</th>)}</tr>
-                  </thead>
-                  <tbody className="divide-y divide-border bg-card">
-                    {p.taskTable.rows.map(([company, service]) => <tr key={company}>
-                      <th scope="row" className="break-words px-4 py-4 font-normal text-foreground/85 md:px-6">{company}</th>
-                      <td className="break-words px-4 py-4 text-foreground/85 md:px-6">{service}</td>
-                    </tr>)}
-                  </tbody>
-                </table>
-              </div>
+              <div className="mt-2 text-left"><ArticleBlocks lang={lang} blocks={[{ type: "table", label: p.taskTable.title, headers: p.taskTable.headers, rows: p.taskTable.rows }]} /></div>
               <p className="mt-4 text-sm text-muted-foreground">{p.taskTable.note}</p>
             </Reveal>
           )}
@@ -138,7 +128,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
           <div className={`mt-10 grid gap-5 md:mt-14 md:grid-cols-2 md:gap-6 ${p.process.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
             {p.process.map(([title, text], i) => (
               <Reveal key={title} delay={i * 80} className="h-full">
-                <div className="h-full rounded-[20px] border border-border bg-card p-6 md:rounded-[24px] md:p-8">
+                <div className="h-full rounded-[20px] bg-card p-6 md:rounded-[24px] md:p-8">
                   <span className="text-sm font-semibold text-primary">0{i + 1}</span>
                   <h3 className="mt-2 text-xl font-semibold">{title}</h3>
                   <p className="mt-2 leading-6 text-muted-foreground">{text}</p>
@@ -189,19 +179,11 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                   <AccordionTrigger className="min-h-[72px] text-left text-base hover:no-underline">{q}</AccordionTrigger>
                   <AccordionContent className="max-w-[600px] pb-6 leading-7 text-muted-foreground">
                     {details?.items && <ul className="mb-5 space-y-3">
-                      {details.items.map((item) => <li key={item} className="flex items-start gap-3"><Check aria-hidden="true" className="mt-1.5 size-4 shrink-0 text-success" /><span>{item}</span></li>)}
+                      {details.items.map((item) => <li key={item} className="flex items-start gap-3"><Check aria-hidden="true" className="guide-check mt-1.5 size-4 shrink-0" /><span>{item}</span></li>)}
                     </ul>}
                     {a.split("\n\n").map((paragraph, i) => <div key={paragraph} className={i > 0 ? "mt-4" : undefined}>
                       <p>{paragraph}</p>
-                      {i === 0 && details?.table && <div className="my-5 overflow-hidden rounded-[16px] border border-border">
-                        <table aria-label={q} className="w-full table-fixed border-collapse text-left text-sm leading-6">
-                          <thead className="bg-card text-primary"><tr>{details.table.headers.map((header) => <th key={header} scope="col" className="w-1/2 break-words px-3 py-3 font-semibold sm:px-4">{header}</th>)}</tr></thead>
-                          <tbody className="divide-y divide-border">{details.table.rows.map(([method, period]) => <tr key={method}>
-                            <th scope="row" className="hyphens-auto break-words px-3 py-3 font-medium text-foreground sm:px-4">{method}</th>
-                            <td className="break-words px-3 py-3 sm:px-4">{period}</td>
-                          </tr>)}</tbody>
-                        </table>
-                      </div>}
+                      {i === 0 && details?.table && <div className="mb-5"><ArticleBlocks lang={lang} blocks={[{ type: "table", label: q, headers: details.table.headers, rows: details.table.rows }]} /></div>}
                     </div>)}
                     {p.faqGuide?.question === q && <Link to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: p.faqGuide.slug }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
                   </AccordionContent>
@@ -209,9 +191,9 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
               ); })}
             </Accordion>
             {p.faqSources && <div className="mt-8 text-sm leading-6 text-muted-foreground">
-              <h3 className="font-semibold text-foreground">{slug === "gmbh" ? (lang === "de" ? "Fachliche Grundlagen" : "Legal and professional references") : (lang === "de" ? "Quellen: Eidgenössische Steuerverwaltung (ESTV)" : "Sources: Federal Tax Administration (FTA)")}</h3>
+              <h3 className="font-semibold text-foreground">{p.sections ? (lang === "de" ? "Fachliche Grundlagen" : "Legal and professional references") : (lang === "de" ? "Quellen: Eidgenössische Steuerverwaltung (ESTV)" : "Sources: Federal Tax Administration (FTA)")}</h3>
               <ul className="mt-3 space-y-2">{p.faqSources.map((source) => <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">{source.label}</a></li>)}</ul>
-              {slug === "gmbh" && <p className="mt-4">{lang === "de" ? "Fachlicher Stand: Dezember 2026." : "Last updated: December 2026."}</p>}
+              {p.sections && <p className="mt-4">{lang === "de" ? "Fachlicher Stand: Dezember 2026." : "Last updated: December 2026."}</p>}
             </div>}
           </Reveal>
         </div>

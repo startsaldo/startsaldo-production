@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Einzelfirmen-Seiten DE/EN aus gelieferten Texten, Block «Für wen wir da sind» auf der Startseite, Meta-Beschreibungen mit «Einzelfirmen, GmbHs und Start-ups» und einheitliche Gestaltung nach Ratgeber-Vorbild (GmbH, Einzelfirma, Leistungs-/Regionsseiten, Über uns).
+- [x] Alle Häkchen der Website auf Wunsch der Betreiberin braun (#A42C29) wie im Ratgeber.
+- [ ] Einzelfirmen-Seiten und Designangleichung auf Vercel veröffentlichen – externer Deployment-Workflow.
+
 - [x] Bewertungen: Pittet Lampengestelle entfernt und Zita zu «Groomer Zita Hundecoiffeur, Einzelfirma» umbenannt (DE/EN); beide Startseiten auf Computer und Handy geprüft.
 - [ ] Neue Bewertungsfassung auf Vercel veröffentlichen – externer Deployment-Workflow.
 

@@ -1,9 +1,10 @@
 import { shareMeta } from "@/components/structured-data";
 import type { Lang } from "@/components/home-copy";
 import { gmbhCopy } from "@/components/gmbh-copy";
+import { einzelfirmaCopy } from "@/components/einzelfirma-copy";
 import { payrollCopy } from "@/components/payroll-page";
 
-export type ServiceSlug = "gmbh" | "finanzbuchhaltung" | "lohnbuchhaltung" | "mwst" | "steuern" | "jahresabschluss" | "krypto" | "startups" | "schwyz" | "zug" | "hoefe" | "zuerich" | "luzern" | "aargau" | "st-gallen" | "bern" | "basel";
+export type ServiceSlug = "gmbh" | "einzelfirma" | "finanzbuchhaltung" | "lohnbuchhaltung" | "mwst" | "steuern" | "jahresabschluss" | "krypto" | "startups" | "schwyz" | "zug" | "hoefe" | "zuerich" | "luzern" | "aargau" | "st-gallen" | "bern" | "basel";
 export type Person = "sarah" | "audelia";
 
 export type GmbhBlock =
@@ -42,6 +43,7 @@ export type ServiceCopy = {
 /** Route paths per page and language. Kept literal so Link stays type-safe. */
 export const servicePaths = {
   gmbh: { de: "/buchhaltung-gmbh", en: "/en/gmbh-accounting" },
+  einzelfirma: { de: "/buchhaltung-einzelfirma", en: "/en/sole-proprietor-accounting" },
   finanzbuchhaltung: { de: "/finanzbuchhaltung", en: "/en/accounting" },
   lohnbuchhaltung: { de: "/lohnbuchhaltung", en: "/en/payroll" },
   mwst: { de: "/mwst", en: "/en/vat" },
@@ -61,11 +63,11 @@ export const servicePaths = {
 
 } as const;
 
-export const serviceOrder: ServiceSlug[] = ["gmbh", "finanzbuchhaltung", "lohnbuchhaltung", "mwst", "steuern", "jahresabschluss", "krypto", "startups", "schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
+export const serviceOrder: ServiceSlug[] = ["gmbh", "einzelfirma", "finanzbuchhaltung", "lohnbuchhaltung", "mwst", "steuern", "jahresabschluss", "krypto", "startups", "schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
 /** Region pages: footer shows them as one compact line. */
 export const regionOrder: ServiceSlug[] = ["schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
 /** Header menu: core services only; start-up and region pages stay footer-only. */
-export const navOrder: ServiceSlug[] = serviceOrder.filter((s) => s !== "gmbh" && s !== "startups" && !regionOrder.includes(s));
+export const navOrder: ServiceSlug[] = serviceOrder.filter((s) => s !== "gmbh" && s !== "einzelfirma" && s !== "startups" && !regionOrder.includes(s));
 
 const stdProcess = {
   de: [
@@ -93,6 +95,7 @@ const en = {
 
 export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
   gmbh: gmbhCopy,
+  einzelfirma: einzelfirmaCopy,
   finanzbuchhaltung: {
     de: {
       ...de,
@@ -117,7 +120,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Bereit, die Buchhaltung abzugeben?",
       endSub: "Erzählen Sie uns in einem kostenlosen und unverbindlichen Gespräch, wie Ihr Unternehmen aufgestellt ist.",
       metaTitle: "Finanzbuchhaltung für Schweizer KMU und Start-ups | StartSaldo",
-      metaDesc: "Laufende Buchhaltung, Debitoren, Kreditoren, Bankabstimmungen und Abschlüsse für Schweizer KMU und Start-ups – persönlich betreut von StartSaldo aus Rothenthurm.",
+      metaDesc: "Laufende Buchhaltung, Debitoren, Kreditoren und Abschlüsse für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut von StartSaldo aus Rothenthurm.",
     },
     en: {
       ...en,
@@ -142,7 +145,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Ready to hand over your accounting?",
       endSub: "Tell us about your business in a free, no-obligation conversation.",
       metaTitle: "Financial accounting for SMEs in Schwyz & Zug | StartSaldo",
-      metaDesc: "Bookkeeping, receivables, payables, bank reconciliations and closings for Swiss SMEs and start-ups – personally handled by StartSaldo from Rothenthurm (canton of Schwyz).",
+      metaDesc: "Bookkeeping, receivables, payables and closings for Swiss SMEs – sole proprietors, GmbHs and start-ups. Personally handled by StartSaldo.",
     },
   },
   lohnbuchhaltung: {
@@ -260,7 +263,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Die nächste Steuererklärung abgeben?",
       endSub: "Wir besprechen in einem kostenlosen und unverbindlichen Gespräch, was Sie brauchen.",
       metaTitle: "Steuererklärung für KMU und Start-ups in Schwyz | StartSaldo",
-      metaDesc: "Steuererklärung für Schweizer KMU und Start-ups – vorbereitet, ausgefüllt und fristgerecht eingereicht. Persönlich betreut von StartSaldo aus Rothenthurm.",
+      metaDesc: "Steuererklärung für KMU – Einzelfirmen, GmbHs und Start-ups: vorbereitet, ausgefüllt und fristgerecht eingereicht. Persönlich betreut von StartSaldo.",
     },
     en: {
       ...en,
@@ -286,7 +289,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Hand over your next tax return?",
       endSub: "Let's discuss what you need in a free, no-obligation conversation.",
       metaTitle: "Tax returns for Swiss SMEs and start-ups | StartSaldo",
-      metaDesc: "Tax returns for Swiss SMEs and start-ups – prepared, completed and filed on time. Personally handled by StartSaldo.",
+      metaDesc: "Tax returns for Swiss SMEs – sole proprietors, GmbHs and start-ups: prepared, completed and filed on time. Personally handled by StartSaldo.",
     },
   },
   jahresabschluss: {
