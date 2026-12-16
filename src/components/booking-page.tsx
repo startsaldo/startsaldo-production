@@ -56,7 +56,7 @@ export function BookingPage({ lang }: { lang: Lang }) {
         <div className="section-shell">
           <div className="mx-auto max-w-[720px] text-center">
             <h1 className="hero-reveal hero-reveal-1 heading-lg">{t.terminTitle}</h1>
-            <p className="mx-auto mt-5 max-w-[560px] text-base leading-7 text-band-foreground/75 md:text-[18px]">
+            <p className="hero-reveal hero-reveal-2 mx-auto mt-5 max-w-[560px] text-base leading-7 text-band-foreground/75 md:text-[18px]">
               {t.terminSub}
             </p>
           </div>

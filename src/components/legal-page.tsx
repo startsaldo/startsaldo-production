@@ -2,6 +2,7 @@ import { shareMeta } from "@/components/structured-data";
 import { SITE } from "@/components/service-pages";
 import { Link } from "@tanstack/react-router";
 import type { Lang } from "@/components/home-copy";
+import { Reveal } from "@/components/reveal";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
 
 export type LegalKind = "imprint" | "privacy";
@@ -106,17 +107,17 @@ export function LegalPage({ kind, lang }: { kind: LegalKind; lang: Lang }) {
       <main className="bg-background text-foreground">
         <section className="section-pad bg-sage-soft">
           <div className="section-shell max-w-[760px]">
-            <h1 className="heading-lg">{c.title}</h1>
+            <h1 className="hero-reveal hero-reveal-1 heading-lg">{c.title}</h1>
             <div className="mt-10 space-y-8">
               {c.blocks.map((b) => (
-                <div key={b.h}>
+                <Reveal key={b.h}>
                   <h2 className="text-lg font-semibold">{b.h}</h2>
                   {b.p.map((para, i) =>
                     Array.isArray(para)
                       ? <p key={i} className="mt-2 leading-7 text-muted-foreground">{para.map((line, j) => <span key={j}>{line}<br /></span>)}</p>
                       : <p key={i} className="mt-2 leading-7 text-muted-foreground">{para}</p>,
                   )}
-                </div>
+                </Reveal>
               ))}
             </div>
           </div>

@@ -185,47 +185,49 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
       <section className="section-pad bg-band-surface text-band-foreground">
         <div className="section-shell max-w-[820px]">
           <Link to={lang === "de" ? "/ratgeber" : "/en/guides"} className="text-sm text-band-foreground/70 hover:text-band-accent">{c.back}</Link>
-          <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold">
+          <div className="hero-reveal hero-reveal-1 mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold">
             <span className="uppercase tracking-wide text-band-accent">{a.category}</span>
             <time dateTime={a.date} className="guide-date rounded-md px-2.5 py-1.5">{date}</time>
           </div>
-          <h1 className="mt-3 heading-lg">{a.title}</h1>
-          <p className="mt-5 text-base leading-7 text-band-foreground/75 md:text-[18px]">{a.desc}</p>
+          <h1 className="hero-reveal hero-reveal-1 mt-3 heading-lg">{a.title}</h1>
+          <p className="hero-reveal hero-reveal-2 mt-5 text-base leading-7 text-band-foreground/75 md:text-[18px]">{a.desc}</p>
         </div>
       </section>
       <article className="section-pad bg-card">
         <div className="section-shell max-w-[720px] space-y-10">
-          <section aria-labelledby="article-summary" className="rounded-[20px] border border-border bg-sage-soft p-5 md:rounded-[24px] md:p-7">
+          <Reveal><section aria-labelledby="article-summary" className="rounded-[20px] border border-border bg-sage-soft p-5 md:rounded-[24px] md:p-7">
             <h2 id="article-summary" className="text-xs font-semibold uppercase tracking-wide text-primary">{c.summary}</h2>
             <div className="mt-3 space-y-4">{a.lead.map((p) => <p key={p} className="text-[16px] leading-7 text-foreground/85 md:text-[17px]"><InlineText text={p} lang={lang} /></p>)}</div>
-          </section>
+          </section></Reveal>
           {a.sections.map((s, sectionIndex) => {
             const isSources = sectionIndex === a.sections.length - 1;
             return (
               <section key={s.h} className={isSources ? "border-t border-border pt-8" : undefined}>
-                <h2 className={isSources ? "text-[20px] font-semibold md:text-[22px]" : "text-[24px] font-semibold md:text-[28px]"}>{s.h}</h2>
-                {s.blocks ? <ArticleBlocks blocks={s.blocks} lang={lang} compact={isSources} /> : s.p.map((p) => <p key={p} className="mt-4 text-[16px] leading-7 text-foreground/85">{p}</p>)}
+                <Reveal>
+                  <h2 className={isSources ? "text-[20px] font-semibold md:text-[22px]" : "text-[24px] font-semibold md:text-[28px]"}>{s.h}</h2>
+                  {s.blocks ? <ArticleBlocks blocks={s.blocks} lang={lang} compact={isSources} /> : s.p.map((p) => <p key={p} className="mt-4 text-[16px] leading-7 text-foreground/85">{p}</p>)}
+                </Reveal>
               </section>
             );
           })}
-          {a.defaultNote !== false && <p className="text-sm text-muted-foreground">{c.note}</p>}
+          {a.defaultNote !== false && <Reveal><p className="text-sm text-muted-foreground">{c.note}</p></Reveal>}
           {(relatedServices[a.slug] ?? []).length > 0 && (
-            <nav aria-label={lang === "de" ? "Passende Leistungen" : "Related services"} className="border-t border-border pt-6 text-[15px]">
+            <Reveal><nav aria-label={lang === "de" ? "Passende Leistungen" : "Related services"} className="border-t border-border pt-6 text-[15px]">
               <p className="font-semibold">{lang === "de" ? "Passende Leistungen von StartSaldo:" : "Related StartSaldo services:"}</p>
               <ul className="mt-2 space-y-1.5">
                 {(relatedServices[a.slug] ?? []).map((sv) => <li key={sv}><Link to={servicePaths[sv][lang]} className="text-primary underline-offset-4 hover:underline">{services[sv][lang].menu}</Link></li>)}
               </ul>
-            </nav>
+            </nav></Reveal>
           )}
         </div>
       </article>
       <section className="section-pad bg-sage-soft">
-        <div className="section-shell max-w-[720px] text-center">
+        <Reveal className="section-shell max-w-[720px] text-center">
           <h2 className="heading-lg">{c.q}</h2>
           <Button asChild className="mt-8 h-auto min-h-11 bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
             <Link to={lang === "de" ? "/termin" : "/en/termin"}>{a.cta ?? c.cta}<ArrowRight className="size-4" /></Link>
           </Button>
-        </div>
+        </Reveal>
       </section>
       <SiteFooter lang={lang} />
     </main>

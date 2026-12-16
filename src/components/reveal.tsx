@@ -21,7 +21,8 @@ export function Reveal({ children, delay = 0, className }: { children: ReactNode
             }
           }
         },
-      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+      // Trigger on a fixed strip rather than a share of the element, so very tall blocks (long article sections) still fade in.
+      { threshold: 0, rootMargin: "0px 0px -80px 0px" }
     );
     io.observe(el);
     return () => io.disconnect();
