@@ -100,3 +100,6 @@
 
 - [x] GmbH-Seiten DE/EN aus gelieferten Texten im bestehenden Design ergänzt: drei Tabellen, fünf FAQ, SEO (52/48 Zeichen Titel; 134/143 Zeichen Description), Sprachwechsel, Footer-/Ratgeberlinks, 63 Sitemap-URLs und QR-Ausnahme; Computer/Handy, beide Modi, Server-HTML und 66 Tests geprüft.
 - [ ] GmbH-Seiten auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Gründungsseite DE/EN nach geliefertem Text neu aufgebaut (Checkliste, vier Leistungsblöcke, Kostentabelle, vier Schritte, sechs Fragen, vier Ratgeber-Links); Einblenden beim Scrollen auf Ratgeber-Artikeln, Impressum und Datenschutz ergänzt. Computer/Handy geprüft, 66 Tests.
+- [ ] Gründungsseite auf Vercel veröffentlichen – externer Deployment-Workflow.

@@ -100,6 +100,8 @@ export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: Artic
         }
         if (block.type === "table") {
           const twoColumns = block.headers.length === 2;
+          // Long column titles do not fit the narrow label column on phones, so label and value stack instead.
+          const stacked = twoColumns || block.headers.some((header) => header.length > 24);
           const cellPadding = twoColumns ? "px-4 py-3.5 sm:px-5 sm:py-4" : "px-3 py-3.5 sm:px-4 sm:py-4";
           return (
             <div key={i} className="overflow-hidden rounded-[20px] border border-border bg-card pt-0">
@@ -107,7 +109,7 @@ export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: Artic
                 {block.rows.map((row, rowIndex) => (
                   <dl key={row[0] ?? rowIndex} className="space-y-3 px-4 py-5 text-[14px] leading-6">
                     {row.map((cell, cellIndex) => (
-                      <div key={cellIndex} className={twoColumns ? "space-y-1.5" : "grid grid-cols-[92px_minmax(0,1fr)] gap-3"}>
+                      <div key={cellIndex} className={stacked ? "space-y-1.5" : "grid grid-cols-[92px_minmax(0,1fr)] gap-3"}>
                         <dt className="font-semibold text-primary">{block.headers[cellIndex]}</dt>
                         <dd className={`min-w-0 break-words ${twoColumns && cellIndex > 0 ? "font-semibold text-foreground" : "text-foreground/85"}`}>{cell}</dd>
                       </div>
@@ -124,7 +126,7 @@ export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: Artic
                   {block.rows.map((row, rowIndex) => (
                     <tr key={row[0] ?? rowIndex}>
                       {row.map((cell, cellIndex) => cellIndex === 0
-                        ? <th key={cellIndex} scope="row" className={`${cellPadding} break-words font-normal text-foreground/85`}>{cell}</th>
+                        ? <th key={cellIndex} scope="row" className={`${cellPadding} hyphens-auto break-words font-normal text-foreground/85`}>{cell}</th>
                         : <td key={cellIndex} className={`${cellPadding} break-words ${twoColumns ? "font-semibold text-foreground" : "text-foreground/85"}`}>{cell}</td>)}
                     </tr>
                   ))}

@@ -22,7 +22,7 @@ const relatedGuides: Record<ServiceSlug, string[]> = {
   steuern: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "gmbh-oder-einzelfirma", "aufbewahrungspflicht-geschaeftsunterlagen"],
   jahresabschluss: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   krypto: ["aufbewahrungspflicht-geschaeftsunterlagen"],
-  startups: ["buchhaltung-selber-machen-oder-auslagern", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
+  startups: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz"],
   schwyz: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
   zug: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
   zuerich: ["treuhaender-kosten-gmbh-schweiz", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
@@ -117,6 +117,17 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
               <h3 className="heading-lg text-center">{p.taskTable.title}</h3>
               <div className="mt-2 text-left"><ArticleBlocks lang={lang} blocks={[{ type: "table", label: p.taskTable.title, headers: p.taskTable.headers, rows: p.taskTable.rows }]} /></div>
               <p className="mt-4 text-sm text-muted-foreground">{p.taskTable.note}</p>
+            </Reveal>
+          )}
+          {p.costs && (
+            <Reveal className="mx-auto mt-16 max-w-[900px] min-w-0 md:mt-24">
+              <h2 className="heading-lg text-center">{p.costs.title}</h2>
+              <p className="mx-auto mt-4 max-w-[600px] text-center text-base leading-7 text-muted-foreground md:text-[18px]">{p.costs.sub}</p>
+              <div className="mt-6 text-left"><ArticleBlocks lang={lang} blocks={[{ type: "table", label: p.costs.title, headers: p.costs.headers, rows: p.costs.rows }]} /></div>
+              <div className="mt-6 space-y-4 text-left">
+                {p.costs.notes.map((note) => <p key={note} className="text-[16px] leading-7 text-foreground/85">{note}</p>)}
+                <p className="text-sm leading-6 text-muted-foreground">{p.costs.footnote}</p>
+              </div>
             </Reveal>
           )}
         </div>
