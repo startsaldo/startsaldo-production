@@ -56,8 +56,8 @@ const relatedServices: Record<string, ServiceSlug[]> = {
   "treuhaender-wechseln-schweiz": ["finanzbuchhaltung", "lohnbuchhaltung", "jahresabschluss", "mwst", "steuern"],
   "jahresende-2026-checkliste-kmu": ["finanzbuchhaltung", "jahresabschluss", "lohnbuchhaltung", "mwst", "steuern"],
   "buchhaltung-selber-machen-oder-auslagern": ["finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "startups"],
-  "treuhaender-kosten-gmbh-schweiz": ["finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "zuerich", "luzern", "aargau"],
-  "gmbh-oder-einzelfirma": ["startups", "steuern", "bern"],
+  "treuhaender-kosten-gmbh-schweiz": ["gmbh", "finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "zuerich", "luzern", "aargau"],
+  "gmbh-oder-einzelfirma": ["gmbh", "startups", "steuern", "bern"],
   "mwst-pflicht-schweiz": ["mwst", "finanzbuchhaltung", "basel"],
   "aufbewahrungspflicht-geschaeftsunterlagen": ["finanzbuchhaltung", "jahresabschluss", "st-gallen"],
 };

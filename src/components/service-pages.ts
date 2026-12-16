@@ -1,11 +1,20 @@
 import { shareMeta } from "@/components/structured-data";
 import type { Lang } from "@/components/home-copy";
+import { gmbhCopy } from "@/components/gmbh-copy";
 import { payrollCopy } from "@/components/payroll-page";
 
-export type ServiceSlug = "finanzbuchhaltung" | "lohnbuchhaltung" | "mwst" | "steuern" | "jahresabschluss" | "krypto" | "startups" | "schwyz" | "zug" | "hoefe" | "zuerich" | "luzern" | "aargau" | "st-gallen" | "bern" | "basel";
+export type ServiceSlug = "gmbh" | "finanzbuchhaltung" | "lohnbuchhaltung" | "mwst" | "steuern" | "jahresabschluss" | "krypto" | "startups" | "schwyz" | "zug" | "hoefe" | "zuerich" | "luzern" | "aargau" | "st-gallen" | "bern" | "basel";
 export type Person = "sarah" | "audelia";
 
+export type GmbhBlock =
+  | { type: "paragraph"; text: string }
+  | { type: "list"; items: string[] }
+  | { type: "table"; headers: string[]; rows: string[][] }
+  | { type: "link"; slug: ServiceSlug; label: string };
+
 export type ServiceCopy = {
+  intro?: string[];
+  sections?: { title: string; blocks: GmbhBlock[] }[];
   menu: string;
   title: string;
   titleAccent: string;
@@ -32,6 +41,7 @@ export type ServiceCopy = {
 
 /** Route paths per page and language. Kept literal so Link stays type-safe. */
 export const servicePaths = {
+  gmbh: { de: "/buchhaltung-gmbh", en: "/en/gmbh-accounting" },
   finanzbuchhaltung: { de: "/finanzbuchhaltung", en: "/en/accounting" },
   lohnbuchhaltung: { de: "/lohnbuchhaltung", en: "/en/payroll" },
   mwst: { de: "/mwst", en: "/en/vat" },
@@ -51,11 +61,11 @@ export const servicePaths = {
 
 } as const;
 
-export const serviceOrder: ServiceSlug[] = ["finanzbuchhaltung", "lohnbuchhaltung", "mwst", "steuern", "jahresabschluss", "krypto", "startups", "schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
+export const serviceOrder: ServiceSlug[] = ["gmbh", "finanzbuchhaltung", "lohnbuchhaltung", "mwst", "steuern", "jahresabschluss", "krypto", "startups", "schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
 /** Region pages: footer shows them as one compact line. */
 export const regionOrder: ServiceSlug[] = ["schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
 /** Header menu: core services only; start-up and region pages stay footer-only. */
-export const navOrder: ServiceSlug[] = serviceOrder.filter((s) => s !== "startups" && !regionOrder.includes(s));
+export const navOrder: ServiceSlug[] = serviceOrder.filter((s) => s !== "gmbh" && s !== "startups" && !regionOrder.includes(s));
 
 const stdProcess = {
   de: [
@@ -82,6 +92,7 @@ const en = {
 };
 
 export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
+  gmbh: gmbhCopy,
   finanzbuchhaltung: {
     de: {
       ...de,

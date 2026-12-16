@@ -93,3 +93,6 @@
 
 - [x] Lohnbuchhaltung (Hebel A + B): Leistungsseiten DE/EN auf «externe Lohnbuchhaltung», «Kleinunternehmen» und «payroll outsourcing» geschärft; neuer Ratgeber «Lohnbuchhaltung auslagern» DE/EN mit geprüften amtlichen Quellen, Querverlinkungen, Sitemap (61 URLs) und llms.txt.
 - [ ] Lohnbuchhaltungs-Seiten und neuen Ratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] GmbH-Seiten DE/EN aus gelieferten Texten im bestehenden Design ergänzt: drei Tabellen, fünf FAQ, SEO (52/48 Zeichen Titel; 134/143 Zeichen Description), Sprachwechsel, Footer-/Ratgeberlinks, 63 Sitemap-URLs und QR-Ausnahme; Computer/Handy, beide Modi, Server-HTML und 66 Tests geprüft.
+- [ ] GmbH-Seiten auf Vercel veröffentlichen – externer Deployment-Workflow.

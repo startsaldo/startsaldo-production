@@ -9,9 +9,11 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Button } from "@/components/ui/button";
 import sarahPhoto from "@/assets/sarah-photo.webp";
 import audeliaPhoto from "@/assets/audelia-photo.webp";
+import { GmbhSections } from "@/components/gmbh-sections";
 
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
 const relatedGuides: Record<ServiceSlug, string[]> = {
+  gmbh: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "treuhaender-wechseln-schweiz"],
   finanzbuchhaltung: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz", "aufbewahrungspflicht-geschaeftsunterlagen", "mwst-pflicht-schweiz"],
   lohnbuchhaltung: ["lohnbuchhaltung-auslagern-kleinunternehmen", "treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   mwst: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "mwst-pflicht-schweiz"],
@@ -54,6 +56,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
             <span className="block text-band-accent">{p.titleAccent}</span>
           </h1>
           <p className="hero-reveal hero-reveal-2 mx-auto mt-6 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{p.sub}</p>
+          {p.intro?.map(paragraph => <p key={paragraph} className="hero-reveal hero-reveal-2 mx-auto mt-4 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{paragraph}</p>)}
           <div className="hero-reveal hero-reveal-3 mt-9 flex justify-center">
             <Button asChild className="h-auto min-h-11 bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
               <Link to={terminTo}>{lang === "de" ? "Kostenloses Erstgespräch" : "Free initial consultation"}<ArrowRight className="size-4" /></Link>
@@ -85,7 +88,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
         </section>
       )}
 
-      <section className="section-pad bg-card">
+      {p.sections ? <GmbhSections sections={p.sections} lang={lang} /> : <><section className="section-pad bg-card">
         <div className="section-shell">
           <Reveal><h2 className="heading-lg text-center">{p.blocksTitle}</h2></Reveal>
           <div className={`mt-10 grid items-stretch gap-5 md:mt-14 md:gap-6 ${blockCols}`}>
@@ -146,7 +149,9 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
         </div>
       </section>
 
-      <section className="section-pad bg-card">
+      </>}
+
+      <section className={`section-pad ${p.sections ? "bg-sage-soft" : "bg-card"}`}>
         <div className="section-shell">
           <Reveal className="text-center">
             <h2 className="heading-lg">{contactTitle}</h2>
@@ -157,7 +162,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
               const person = people[k];
               return (
                 <Reveal key={k} delay={i * 120}>
-                  <article className="overflow-hidden rounded-[20px] bg-sage-soft md:rounded-[24px]">
+                  <article className={`overflow-hidden rounded-[20px] ${p.sections ? "bg-card" : "bg-sage-soft"} md:rounded-[24px]`}>
                     <img src={person.photo} alt={person.name} loading="lazy" className="aspect-square w-full object-cover object-top" />
                     <div className="min-w-0 p-6 md:p-8">
                       <h3 className="break-words text-[25px] font-semibold md:text-[28px]">{person.name}</h3>
@@ -172,7 +177,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
         </div>
       </section>
 
-      <section className="section-pad bg-sage-soft">
+      <section className={`section-pad ${p.sections ? "bg-card" : "bg-sage-soft"}`}>
         <div className="section-shell grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
           <Reveal><h2 className="heading-lg text-center">{p.faqTitle}</h2></Reveal>
           <Reveal delay={120} className="min-w-0">
@@ -204,8 +209,9 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
               ); })}
             </Accordion>
             {p.faqSources && <div className="mt-8 text-sm leading-6 text-muted-foreground">
-              <h3 className="font-semibold text-foreground">{lang === "de" ? "Quellen: Eidgenössische Steuerverwaltung (ESTV)" : "Sources: Federal Tax Administration (FTA)"}</h3>
+              <h3 className="font-semibold text-foreground">{slug === "gmbh" ? (lang === "de" ? "Fachliche Grundlagen" : "Legal and professional references") : (lang === "de" ? "Quellen: Eidgenössische Steuerverwaltung (ESTV)" : "Sources: Federal Tax Administration (FTA)")}</h3>
               <ul className="mt-3 space-y-2">{p.faqSources.map((source) => <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">{source.label}</a></li>)}</ul>
+              {slug === "gmbh" && <p className="mt-4">{lang === "de" ? "Fachlicher Stand: Dezember 2026." : "Last updated: December 2026."}</p>}
             </div>}
           </Reveal>
         </div>
