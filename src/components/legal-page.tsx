@@ -38,7 +38,7 @@ const content: Record<LegalKind, Record<Lang, { title: string; blocks: Block[] }
     de: {
       title: "Impressum",
       blocks: [
-        { h: "Betreiberin der Website", p: ["StartSaldo ist die Marke für den Accounting-Bereich der Digital Trust Solutions GmbH.", company] },
+        { h: "Betreiberin der Website", p: ["StartSaldo ist eine Marke der Digital Trust Solutions GmbH für Buchhaltungs- und Treuhanddienstleistungen.", company] },
         { h: "Kontakt", p: [["E-Mail: info@startsaldo.ch"]] },
         { h: "Vertretungsberechtigte Personen", p: ["Daniel Babbev, Audelia Babbev"] },
         { h: "Unternehmens-Identifikationsnummer (UID)", p: ["CHE-147.018.858"] },
@@ -49,7 +49,7 @@ const content: Record<LegalKind, Record<Lang, { title: string; blocks: Block[] }
     en: {
       title: "Legal notice",
       blocks: [
-        { h: "Website operator", p: ["StartSaldo is the accounting brand of Digital Trust Solutions GmbH.", companyEn] },
+        { h: "Website operator", p: ["StartSaldo is a brand of Digital Trust Solutions GmbH for accounting and fiduciary services.", companyEn] },
         { h: "Contact", p: [["Email: info@startsaldo.ch"]] },
         { h: "Authorised representatives", p: ["Daniel Babbev, Audelia Babbev"] },
         { h: "Business identification number (UID)", p: ["CHE-147.018.858"] },

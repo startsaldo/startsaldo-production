@@ -56,13 +56,22 @@ export function BookingPage({ lang }: { lang: Lang }) {
         <div className="section-shell">
           <div className="mx-auto max-w-[720px] text-center">
             <h1 className="hero-reveal hero-reveal-1 heading-lg">{t.terminTitle}</h1>
-            <p className="hero-reveal hero-reveal-2 mx-auto mt-5 max-w-[560px] text-base leading-7 text-band-foreground/75 md:text-[18px]">
-              {t.terminSub}
-            </p>
+            <div className="hero-reveal hero-reveal-2 mx-auto mt-5 max-w-[640px] space-y-4 text-base leading-7 text-band-foreground/75 md:text-[18px]">
+              <p>{t.terminReason}</p>
+              <p>{t.terminSub}</p>
+            </div>
           </div>
           <Reveal className="mx-auto mt-10 max-w-[640px] md:mt-14">
             <div className="booking-card rounded-[24px] bg-sage-soft p-6 text-foreground md:p-10">
-              <p className="leading-7 text-muted-foreground">{t.terminTrust}</p>
+              <dl className="space-y-4 text-left">
+                {t.terminFacts.map(([label, value]) => (
+                  <div key={label} className="grid gap-1 border-b border-foreground/10 pb-4 last:border-b-0 last:pb-0 sm:grid-cols-[140px_minmax(0,1fr)] sm:gap-5">
+                    <dt className="font-semibold">{label}:</dt>
+                    <dd className="leading-7 text-muted-foreground">{value}</dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-7 leading-7 text-muted-foreground">{t.terminSelect}</p>
               <Button
                 asChild
                 className="mt-7 h-auto min-h-11 w-full whitespace-normal bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover sm:w-auto"

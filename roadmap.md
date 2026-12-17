@@ -150,3 +150,6 @@
 
 - [x] Autorenprofil unter jedem Ratgeber DE/EN (Audelia; Lohn: Sarah; Krypto: Daniel) mit Link zur Person auf «Über uns»; Übersichtskarten auf Wunsch unverändert.
 - [ ] Autorenprofile auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Terminseite DE/EN mit Gesprächsdetails und neuem Ablauf; Impressum DE/EN mit Marke für Buchhaltungs- und Treuhanddienstleistungen.
+- [ ] Terminseite und Impressum auf Vercel veröffentlichen – externer Deployment-Workflow.
