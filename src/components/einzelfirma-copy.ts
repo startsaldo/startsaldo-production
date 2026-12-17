@@ -16,11 +16,8 @@ export const einzelfirmaCopy: Record<Lang, ServiceCopy> = {
     menu: "Buchhaltung für Einzelfirmen",
     title: "Buchhaltung für Einzelfirmen und Selbstständige in der Schweiz",
     titleAccent: "",
-    sub: "Sie haben sich selbstständig gemacht, arbeiten nebenberuflich auf eigene Rechnung oder führen bereits seit einigen Jahren eine Einzelfirma?",
-    intro: [
-      "Wir unterstützen Sie bei Ihrer Buchhaltung, der Abrechnung mit der Ausgleichskasse und Ihrer Steuererklärung. Dabei übernehmen wir genau die Aufgaben, bei denen Sie Unterstützung benötigen.",
-      "Persönlich betreut. Digital organisiert. Individuell abgerechnet.",
-    ],
+    sub: "Für neu Selbstständige, nebenberuflich Tätige und bestehende Einzelfirmen.",
+    points: ["Buchhaltung", "Abrechnung mit der Ausgleichskasse", "Steuererklärung", "Persönlich betreut, digital organisiert, individuell abgerechnet"],
     sections: [
       {
         title: "Selbstständig – und plötzlich für alles selbst verantwortlich",
@@ -166,11 +163,8 @@ export const einzelfirmaCopy: Record<Lang, ServiceCopy> = {
     menu: "Sole proprietorship accounting",
     title: "Accounting Services for Sole Proprietors and Self-Employed Professionals in Switzerland",
     titleAccent: "",
-    sub: "Have you recently become self-employed, started working freelance alongside your regular job or been running your own sole proprietorship for several years?",
-    intro: [
-      "We support you with your bookkeeping, social security administration and personal tax return. Together, we determine which tasks you would like us to take care of.",
-      "Personal support. Digital collaboration. Transparent fees.",
-    ],
+    sub: "For the newly self-employed, freelancers with a regular job and established sole proprietorships.",
+    points: ["Bookkeeping", "Social security administration", "Personal tax return", "Personal support, digital collaboration, transparent fees"],
     sections: [
       {
         title: "Self-employed – and suddenly responsible for everything",

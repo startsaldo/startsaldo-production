@@ -136,3 +136,6 @@
 - [x] FAQ DE/EN: Auswertungsantwort gekürzt, Software-Frage angepasst, fünf neue Fragen ergänzt (neu 25 Fragen).
 - [x] Regionale Empfehlungen aus den Ratgeber-Verlinkungen entfernt; Steuer-Seite um Frage zu privaten Steuererklärungen (Einzelfirmen) ergänzt.
 - [ ] Text-, Team- und FAQ-Änderungen vom 17.12. auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Untertitel der Unterseiten geprüft: neun Seiten (GmbH, Einzelfirma, Gründung, Zürich, Luzern, Aargau, St. Gallen, Bern, Basel) DE/EN gekürzt und mit Häkchen-Aufzählung wie auf der Startseite versehen.
+- [ ] Gekürzte Untertitel auf Vercel veröffentlichen – externer Deployment-Workflow.

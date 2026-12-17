@@ -122,3 +122,14 @@ describe("QR rewrite does not shadow site pages", () => {
     }
   });
 });
+
+it("hero subtitles stay short and long intros are bullet points", () => {
+  for (const [slug, page] of Object.entries(services)) {
+    for (const lang of ["de", "en"] as const) {
+      const copy = page[lang];
+      assert.ok(copy.sub.length <= 160, `${slug}/${lang} subtitle has ${copy.sub.length} characters`);
+      assert.equal(copy.intro, undefined, `${slug}/${lang} uses bullet points instead of intro paragraphs`);
+      assert.equal(copy.points?.length, page.de.points?.length, `${slug}/${lang} has the same number of points in both languages`);
+    }
+  }
+});

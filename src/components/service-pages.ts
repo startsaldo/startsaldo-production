@@ -25,6 +25,7 @@ export type ServiceCopy = {
   title: string;
   titleAccent: string;
   sub: string;
+  points?: string[];
   blocksTitle: string;
   blocks: { title: string; description?: string; source?: { label: string; href: string }; items: string[] }[];
   taskTable?: { title: string; headers: [string, string]; rows: [string, string][]; note: string };
@@ -469,7 +470,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       menu: "Gründung & Start-ups",
       title: "GmbH und Einzelfirma gründen in der Schweiz",
       titleAccent: "Von Anfang an sauber aufgestellt.",
-      sub: "Wir begleiten Sie bei der Gründung Ihrer Einzelfirma oder GmbH – von den ersten administrativen Schritten bis zur laufenden Buchhaltung. Persönlich, digital und in der gesamten Deutschschweiz.",
+      sub: "Wir begleiten Sie bei der Gründung Ihrer Einzelfirma oder GmbH.",
+    points: ["Von den ersten administrativen Schritten bis zur laufenden Buchhaltung", "Persönlich und digital", "In der gesamten Deutschschweiz"],
       blocksTitle: "Was wir für Sie übernehmen",
       blocks: [
         { title: "Gründung einer Einzelfirma", items: ["Unterstützung bei der Wahl der Rechtsform", "Anmeldung als selbstständig erwerbende Person", "Vorbereitung des Handelsregistereintrags", "Abklärung der MWST-Pflicht", "Einrichtung der Buchhaltung"] },
@@ -496,7 +498,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       checklist: {
         title: "Checkliste für Ihre Firmengründung",
-        sub: "Diese Punkte sind vor, während und nach einer Firmengründung wichtig. Wir prüfen sie gemeinsam und übernehmen die Aufgaben, bei denen Sie Unterstützung wünschen.",
+        sub: "Wir prüfen diese Punkte gemeinsam und übernehmen, wo Sie Unterstützung wünschen.",
         items: [
           "Rechtsform, Firmenname und Geschäftssitz festlegen",
           "Gründungsunterlagen vorbereiten",
@@ -540,7 +542,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       menu: "Founders & start-ups",
       title: "Set up a GmbH or sole proprietorship in Switzerland",
       titleAccent: "Get your business off to a solid start.",
-      sub: "We support you in setting up your sole proprietorship or limited liability company (GmbH) – from the initial administrative steps to ongoing accounting. Personal, digital and available throughout German-speaking Switzerland.",
+      sub: "We support you in setting up your sole proprietorship or GmbH.",
+    points: ["From the first administrative steps to ongoing accounting", "Personal and digital", "Throughout German-speaking Switzerland"],
       blocksTitle: "What we take care of for you",
       blocks: [
         { title: "Sole proprietorship formation", items: ["Support in choosing the right legal structure", "Registration as a self-employed person", "Preparation of Commercial Register applications", "Assessment of VAT liability", "Accounting setup"] },
@@ -567,7 +570,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       checklist: {
         title: "Your business formation checklist",
-        sub: "These are the key steps before, during and after setting up your business. Together, we review your requirements and take care of the tasks you need support with.",
+        sub: "We review these points together and take over where you need support.",
         items: [
           "Choose a legal structure, company name and registered office",
           "Prepare the formation documents",
@@ -724,7 +727,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Region Zürich",
     "title": "Treuhänder für GmbHs, KMU und Start-ups in Zürich",
     "titleAccent": "Persönlich und digital.",
-    "sub": "Sie führen eine GmbH, ein KMU oder ein Start-up in Zürich und möchten Ihre Buchhaltung professionell organisieren? StartSaldo unterstützt Zürcher Unternehmen bei der laufenden Finanzbuchhaltung, MWST, Lohnbuchhaltung und beim Jahresabschluss. Digital organisiert, mit persönlicher Betreuung – auch ohne Treuhandbüro in Zürich.",
+    "sub": "Für GmbHs, KMU und Start-ups in Zürich, die ihre Buchhaltung professionell organisieren möchten.",
+    "points": ["Laufende Finanzbuchhaltung und MWST", "Lohnbuchhaltung", "Jahresabschluss", "Digital organisiert, persönlich betreut – auch ohne Treuhandbüro in Zürich"],
     "blocksTitle": "Was braucht eine GmbH für eine gut organisierte Buchhaltung?",
     "blocks": [
       {
@@ -813,7 +817,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Zurich region",
     "title": "Accountant for GmbHs, SMEs and start-ups in Zurich",
     "titleAccent": "Personal and digital.",
-    "sub": "Do you run a GmbH, SME or start-up in Zurich and want to organise your accounting professionally? StartSaldo supports Zurich businesses with ongoing financial accounting, VAT, payroll and annual accounts. Digitally organised with personal support – without an accounting office in Zurich.",
+    "sub": "For GmbHs, SMEs and start-ups in Zurich that want to organise their accounting professionally.",
+    "points": ["Ongoing financial accounting and VAT", "Payroll", "Annual accounts", "Digitally organised with personal support – without an accounting office in Zurich"],
     "blocksTitle": "What does a GmbH need for well-organised accounting?",
     "blocks": [
       {
@@ -904,7 +909,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Region Luzern",
     "title": "Buchhaltung in Luzern auslagern",
     "titleAccent": "Mehr Zeit fürs Unternehmen.",
-    "sub": "Sie führen ein KMU, ein Start-up oder eine GmbH im Kanton Luzern und möchten weniger Zeit mit Buchungsbelegen, Kontenabstimmungen und Abschlussarbeiten verbringen? StartSaldo unterstützt Luzerner Unternehmen bei der Finanzbuchhaltung, MWST und beim Jahresabschluss. Sie entscheiden, welche Arbeiten Sie selbst übernehmen und welche Sie uns übergeben.",
+    "sub": "Weniger Zeit für Belege, Kontenabstimmungen und Abschlussarbeiten – für KMU, Start-ups und GmbHs im Kanton Luzern.",
+    "points": ["Finanzbuchhaltung", "MWST", "Jahresabschluss", "Sie entscheiden, was Sie selbst übernehmen und was Sie uns übergeben"],
     "blocksTitle": "Wann lohnt es sich, die Buchhaltung auszulagern?",
     "blocks": [
       {
@@ -1011,7 +1017,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Lucerne region",
     "title": "Outsource accounting in Lucerne",
     "titleAccent": "More time for your business.",
-    "sub": "Do you run an SME, start-up or GmbH in the canton of Lucerne and want to spend less time on receipts, account reconciliations and closing work? StartSaldo supports Lucerne businesses with financial accounting, VAT and annual accounts. You decide which tasks to keep and which to hand over.",
+    "sub": "Less time spent on receipts, reconciliations and closing work – for SMEs, start-ups and GmbHs in the canton of Lucerne.",
+    "points": ["Financial accounting", "VAT", "Annual accounts", "You decide which tasks to keep and which to hand over"],
     "blocksTitle": "When does outsourcing your accounting make sense?",
     "blocks": [
       {
@@ -1121,7 +1128,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Region Aargau",
     "title": "Treuhänder im Aargau",
     "titleAccent": "Buchhaltung auslagern oder wechseln.",
-    "sub": "Sie führen eine GmbH, ein KMU oder ein Start-up im Aargau und möchten Ihre Buchhaltung professionell betreuen lassen? StartSaldo unterstützt Aargauer Unternehmen bei der Finanzbuchhaltung, MWST, Lohnadministration und beim Jahresabschluss. Persönlich betreut und digital organisiert – auch wenn Sie Ihre bisherige Treuhandlösung wechseln möchten.",
+    "sub": "Professionelle Buchhaltungsbetreuung für GmbHs, KMU und Start-ups im Aargau.",
+    "points": ["Finanzbuchhaltung und MWST", "Lohnadministration", "Jahresabschluss", "Persönlich betreut und digital organisiert", "Auch beim Wechsel Ihrer bisherigen Treuhandlösung"],
     "blocksTitle": "Treuhänder wechseln: Worauf sollten Sie achten?",
     "blocks": [
       {
@@ -1210,7 +1218,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Aargau region",
     "title": "Accountant in Aargau",
     "titleAccent": "Outsource accounting or change providers.",
-    "sub": "Do you run a GmbH, SME or start-up in Aargau and want professional accounting support? StartSaldo supports Aargau businesses with financial accounting, VAT, payroll and annual accounts. Personal support and digital organisation – including when you want to change your current accountant.",
+    "sub": "Professional accounting support for GmbHs, SMEs and start-ups in Aargau.",
+    "points": ["Financial accounting and VAT", "Payroll", "Annual accounts", "Personal support, digitally organised", "Also when you change your current accountant"],
     "blocksTitle": "Changing accountants: what should you consider?",
     "blocks": [
       {
@@ -1301,7 +1310,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Region St. Gallen",
     "title": "Digitale Treuhand für KMU und Start-ups in St. Gallen",
     "titleAccent": "Persönlich betreut.",
-    "sub": "Sie führen ein Unternehmen im Kanton St. Gallen und möchten Ihre Buchhaltung effizienter organisieren? StartSaldo unterstützt GmbHs, KMU und Start-ups bei der Finanzbuchhaltung, MWST, Lohnadministration und beim Jahresabschluss. Persönliche Betreuung und digitale Abläufe stehen dabei im Mittelpunkt.",
+    "sub": "Buchhaltung effizienter organisieren – für GmbHs, KMU und Start-ups im Kanton St. Gallen.",
+    "points": ["Finanzbuchhaltung und MWST", "Lohnadministration", "Jahresabschluss", "Persönliche Betreuung und digitale Abläufe"],
     "blocksTitle": "Digitale Buchhaltung bedeutet nicht, alles selbst zu erledigen",
     "blocks": [
       {
@@ -1393,7 +1403,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "St. Gallen region",
     "title": "Digital accounting for SMEs and start-ups in St. Gallen",
     "titleAccent": "Personal support, clear processes.",
-    "sub": "Do you run a business in the canton of St. Gallen and want to organise accounting more efficiently? StartSaldo supports GmbHs, SMEs and start-ups with financial accounting, VAT, payroll and annual accounts. Personal support and digital processes are at the heart of our work.",
+    "sub": "Organise your accounting more efficiently – for GmbHs, SMEs and start-ups in the canton of St. Gallen.",
+    "points": ["Financial accounting and VAT", "Payroll", "Annual accounts", "Personal support and digital processes"],
     "blocksTitle": "Digital accounting does not mean doing everything yourself",
     "blocks": [
       {
@@ -1487,7 +1498,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Region Bern",
     "title": "Buchhaltung für KMU und Start-ups in Bern",
     "titleAccent": "Persönlich und digital.",
-    "sub": "Ihr Unternehmen wächst und mit ihm der administrative Aufwand? StartSaldo unterstützt GmbHs, KMU und Start-ups im Kanton Bern bei der Finanzbuchhaltung, Lohnadministration, MWST und beim Jahresabschluss. Wir helfen Ihnen, Ihre Buchhaltung zuverlässig zu organisieren, damit Sie sich stärker auf Ihr Unternehmen konzentrieren können.",
+    "sub": "Ihr Unternehmen wächst – und mit ihm der administrative Aufwand? Wir unterstützen GmbHs, KMU und Start-ups im Kanton Bern.",
+    "points": ["Finanzbuchhaltung und MWST", "Lohnadministration", "Jahresabschluss", "Mehr Zeit für Ihr Unternehmen"],
     "blocksTitle": "Wenn das Unternehmen wächst, wächst auch die Buchhaltung",
     "blocks": [
       {
@@ -1572,7 +1584,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Bern region",
     "title": "Accounting for SMEs and start-ups in Bern",
     "titleAccent": "Personal and digital.",
-    "sub": "Is your business growing, along with its administrative workload? StartSaldo supports GmbHs, SMEs and start-ups in the canton of Bern with financial accounting, payroll, VAT and annual accounts. We help organise reliable accounts so you can focus more on your business.",
+    "sub": "Is your business growing, along with its administrative workload? We support GmbHs, SMEs and start-ups in the canton of Bern.",
+    "points": ["Financial accounting and VAT", "Payroll", "Annual accounts", "More time to focus on your business"],
     "blocksTitle": "As your business grows, so does your accounting",
     "blocks": [
       {
@@ -1659,7 +1672,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Region Basel",
     "title": "Treuhand für KMU und Start-ups in Basel",
     "titleAccent": "Buchhaltung und MWST.",
-    "sub": "Sie führen eine GmbH, ein KMU oder ein Start-up in Basel-Stadt oder Basel-Landschaft und möchten Ihre Buchhaltung professionell organisieren? StartSaldo unterstützt Unternehmen bei der Finanzbuchhaltung, MWST, Lohnadministration und beim Jahresabschluss. Auch bei Geschäftsfällen mit ausländischen Kunden oder Lieferanten ist eine nachvollziehbare Buchhaltung besonders wichtig.",
+    "sub": "Professionell organisierte Buchhaltung für GmbHs, KMU und Start-ups in Basel-Stadt und Basel-Landschaft.",
+    "points": ["Finanzbuchhaltung und MWST", "Lohnadministration", "Jahresabschluss", "Nachvollziehbare Buchhaltung bei ausländischen Kunden und Lieferanten"],
     "blocksTitle": "Buchhaltung für Unternehmen mit Auslandgeschäften",
     "blocks": [
       {
@@ -1759,7 +1773,8 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Basel region",
     "title": "Accounting for SMEs and start-ups in Basel",
     "titleAccent": "Bookkeeping and VAT.",
-    "sub": "Do you run a GmbH, SME or start-up in Basel-Stadt or Basel-Landschaft and want to organise your accounting professionally? StartSaldo supports businesses with financial accounting, VAT, payroll and annual accounts. Traceable accounting is particularly important for transactions with foreign customers or suppliers.",
+    "sub": "Professionally organised accounting for GmbHs, SMEs and start-ups in Basel-Stadt and Basel-Landschaft.",
+    "points": ["Financial accounting and VAT", "Payroll", "Annual accounts", "Traceable accounting for transactions with foreign customers and suppliers"],
     "blocksTitle": "Accounting for businesses with international transactions",
     "blocks": [
       {

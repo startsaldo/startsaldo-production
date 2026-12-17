@@ -7,11 +7,8 @@ export const gmbhCopy: Record<Lang, ServiceCopy> = {
     "menu": "Buchhaltung für GmbH",
     "title": "Buchhaltung und Treuhand für Ihre GmbH in der Schweiz",
     "titleAccent": "",
-    "sub": "Ob frisch gegründet, im Wachstum oder bereits seit mehreren Jahren am Markt – eine GmbH bringt verschiedene buchhalterische, steuerliche und administrative Pflichten mit sich.",
-    "intro": [
-      "StartSaldo unterstützt Sie bei der laufenden Finanzbuchhaltung, der Lohnadministration, der Mehrwertsteuer, dem Jahresabschluss und der Steuererklärung Ihrer GmbH.",
-      "Dabei entscheiden Sie, welche Aufgaben Sie selbst erledigen möchten und welche wir für Sie übernehmen."
-    ],
+    "sub": "Für GmbHs in jeder Phase – frisch gegründet, im Wachstum oder seit Jahren am Markt.",
+    "points": ["Finanzbuchhaltung und MWST", "Lohnadministration", "Jahresabschluss und Steuererklärung", "Sie entscheiden, was Sie selbst erledigen"],
     "sections": [
       {
         "title": "Eine eigene GmbH bringt neue Aufgaben mit sich",
@@ -407,11 +404,8 @@ export const gmbhCopy: Record<Lang, ServiceCopy> = {
     "menu": "GmbH accounting",
     "title": "Accounting Services for Swiss Limited Liability Companies (GmbH)",
     "titleAccent": "",
-    "sub": "Whether you have recently established a Swiss GmbH, are growing your business or have been operating for several years, running a limited liability company comes with specific accounting, tax and administrative obligations.",
-    "intro": [
-      "StartSaldo supports your company with financial accounting, payroll, VAT returns, annual financial statements and corporate tax returns.",
-      "Together, we determine which tasks you would like to manage internally and which ones we can take care of."
-    ],
+    "sub": "For Swiss GmbHs at every stage – newly established, growing or operating for years.",
+    "points": ["Financial accounting and VAT", "Payroll", "Annual financial statements and corporate tax returns", "You decide which tasks you manage yourself"],
     "sections": [
       {
         "title": "Running a Swiss GmbH comes with additional responsibilities",

@@ -67,6 +67,11 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
           </h1>
           <p className="hero-reveal hero-reveal-2 mx-auto mt-6 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{p.sub}</p>
           {p.intro?.map(paragraph => <p key={paragraph} className="hero-reveal hero-reveal-2 mx-auto mt-4 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{paragraph}</p>)}
+          {p.points && (
+            <ul className="hero-reveal hero-reveal-2 mx-auto mt-6 flex w-fit max-w-[560px] flex-col gap-2.5 text-left text-base leading-6 text-band-foreground/75 md:text-[17px]">
+              {p.points.map((point) => <li key={point} className="flex items-start gap-2.5"><Check aria-hidden="true" className="guide-check mt-1 size-4 shrink-0" /><span className="min-w-0">{point}</span></li>)}
+            </ul>
+          )}
           <div className="hero-reveal hero-reveal-3 mt-9 flex justify-center">
             <Button asChild className="h-auto min-h-11 bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
               <Link to={terminTo}>{lang === "de" ? "Kostenloses Erstgespräch" : "Free initial consultation"}<ArrowRight className="size-4" /></Link>
