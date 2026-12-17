@@ -474,7 +474,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     points: ["Von den ersten administrativen Schritten bis zur laufenden Buchhaltung", "Persönlich und digital", "In der gesamten Deutschschweiz"],
       blocksTitle: "Was wir für Sie übernehmen",
       blocks: [
-        { title: "Gründung einer Einzelfirma", items: ["Unterstützung bei der Wahl der Rechtsform", "Anmeldung als selbstständig erwerbende Person", "Vorbereitung des Handelsregistereintrags", "Abklärung der MWST-Pflicht", "Einrichtung der Buchhaltung"] },
+        { title: "Gründung einer Einzelfirma", items: ["Anmeldung als selbstständig erwerbende Person", "Vorbereitung des Handelsregistereintrags", "Abklärung der MWST-Pflicht", "Einrichtung der Buchhaltung"] },
         { title: "Gründung einer GmbH", items: ["Vorbereitung der Gründungsunterlagen", "Koordination mit dem Notariat", "Organisation der Gründung mittels Vollmacht nach Absprache", "Begleitung bis zum Handelsregistereintrag", "Erstellung der Eröffnungsbilanz und Einrichtung der Buchhaltung"] },
         { title: "Sozialversicherungen und erste Mitarbeitende", items: ["Anmeldung bei der Ausgleichskasse", "Abklärung von BVG, UVG und KTG", "Einrichtung der Lohnbuchhaltung", "Erstellung der Lohnabrechnungen"] },
         { title: "Laufende Betreuung", items: ["Finanzbuchhaltung", "Lohnbuchhaltung", "MWST-Abrechnungen", "Jahresabschluss", "Steuererklärungen"] },
@@ -512,7 +512,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         ],
       },
       process: [
-        ["Erstgespräch", "Wir besprechen Ihre Geschäftsidee, die passende Rechtsform und die notwendigen Gründungsschritte."],
+        ["Erstgespräch", "Wir besprechen Ihre Geschäftsidee, die von Ihnen gewählte Rechtsform und die notwendigen Gründungsschritte."],
         ["Vorbereitung", "Wir bereiten die erforderlichen Unterlagen vor und koordinieren die administrativen Schritte."],
         ["Firmengründung", "Wir begleiten Sie bei der Gründung, den notwendigen Anmeldungen und gegebenenfalls beim Handelsregistereintrag."],
         ["Laufende Betreuung", "Auch nach der Gründung unterstützen wir Sie gerne bei Ihrer Buchhaltung, den Sozialversicherungen und den Steuern."],
@@ -546,7 +546,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     points: ["From the first administrative steps to ongoing accounting", "Personal and digital", "Throughout German-speaking Switzerland"],
       blocksTitle: "What we take care of for you",
       blocks: [
-        { title: "Sole proprietorship formation", items: ["Support in choosing the right legal structure", "Registration as a self-employed person", "Preparation of Commercial Register applications", "Assessment of VAT liability", "Accounting setup"] },
+        { title: "Sole proprietorship formation", items: ["Registration as a self-employed person", "Preparation of Commercial Register applications", "Assessment of VAT liability", "Accounting setup"] },
         { title: "GmbH formation", items: ["Preparation of formation documents", "Coordination with the notary", "Organisation of company formation by power of attorney, where agreed", "Support throughout Commercial Register registration", "Preparation of the opening balance sheet and accounting setup"] },
         { title: "Social insurance and first employees", items: ["Registration with the social security compensation office", "Clarification of occupational pension, accident insurance and daily sickness benefit insurance requirements", "Payroll setup", "Preparation of payslips"] },
         { title: "Ongoing support", items: ["Financial accounting", "Payroll accounting", "VAT returns", "Annual financial statements", "Tax returns"] },
@@ -584,7 +584,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         ],
       },
       process: [
-        ["Initial consultation", "We discuss your business idea, the appropriate legal structure and the steps required to establish your company."],
+        ["Initial consultation", "We discuss your business idea, the legal structure you have chosen and the steps required to establish your company."],
         ["Preparation", "We prepare the necessary documents and coordinate the administrative steps."],
         ["Business formation", "We support you throughout the formation process, the required registrations and, where applicable, Commercial Register registration."],
         ["Ongoing support", "Once your business is established, we are happy to continue supporting you with accounting, social insurance and taxes."],

@@ -133,3 +133,10 @@ it("hero subtitles stay short and long intros are bullet points", () => {
     }
   }
 });
+
+it("leaves the choice of legal form to the client on the formation page", () => {
+  const text = JSON.stringify(services.startups);
+  for (const removed of ["Unterstützung bei der Wahl der Rechtsform", "die passende Rechtsform", "Support in choosing the right legal structure", "the appropriate legal structure"]) assert.ok(!text.includes(removed), removed);
+  assert.ok(text.includes("die von Ihnen gewählte Rechtsform"));
+  assert.ok(text.includes("the legal structure you have chosen"));
+});

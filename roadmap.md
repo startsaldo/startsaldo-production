@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] Fünf Ratgeber DE/EN angepasst: automatische Jahresausgabe der Jahresend-Checkliste (ab 1. Dezember), steueroptimierende Buchungen, Verrechnung bei StartSaldo, Rechtsformwahl beim Kunden, MWST-Rechenbeispiel; Computer/Handy geprüft.
-- [ ] Gründungsseite: «Unterstützung bei der Wahl der Rechtsform» anpassen oder belassen – wartet auf Antwort der Betreiberin.
+- [x] Gründungsseite DE/EN: Rechtsformwahl liegt beim Kunden; Leistungspunkt entfernt, Erstgespräch-Text angepasst.
 - [ ] Angepasste Ratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.
 
 - [x] Ratgeberübersicht DE/EN: persönliche Vorstellung von Audelia, Sarah und Daniel mit Porträts und Fachbereichen sowie Kontaktbereich unter den zehn Artikeln; Computer/Handy, Kontaktlinks und 25 Ratgeber-Tests geprüft.
