@@ -17,9 +17,9 @@ Die gemeinsamen Textquellen wurden auf Aussagen, Zahlen, Bedingungen, Listen, Ta
 
 Die übrigen bestehenden Sprachpaare benötigten keine inhaltliche Änderung. Unterschiede im natürlichen Ausdruck und Absatzaufbau bleiben bestehen.
 
-## Offene Ausnahme
+## Bestätigte Ausnahme
 
-«Treuhänder-Kosten für GmbHs» (/ratgeber/treuhaender-kosten-gmbh-schweiz) existiert weiterhin nur auf Deutsch. Die frühere Vorgabe verlangte eine freigegebene englische Fassung. Eine Frage zur Übersetzung wurde gestellt; bis zur Antwort bleibt der Artikel unverändert. Deshalb fehlen die entsprechenden englischen FAQ-Ratgeberlinks auf Zürich und Aargau weiterhin. Im englischen Artikel «Doing your own bookkeeping or outsourcing it?» ist der Verweis auf den deutschen Kostenratgeber ausdrücklich als deutsch bezeichnet.
+«Treuhänder-Kosten für GmbHs» (/ratgeber/treuhaender-kosten-gmbh-schweiz) existiert weiterhin nur auf Deutsch. Die Betreiberin hat ausdrücklich bestätigt, dass der Artikel nur auf Deutsch bleiben soll. Diese bewusste Ausnahme ist abgeschlossen; keine englische Übersetzung wird ergänzt. Deshalb fehlen die entsprechenden englischen FAQ-Ratgeberlinks auf Zürich und Aargau weiterhin. Im englischen Artikel «Doing your own bookkeeping or outsourcing it?» ist der Verweis auf den deutschen Kostenratgeber ausdrücklich als deutsch bezeichnet.
 
 ## Prüfung
 
