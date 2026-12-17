@@ -510,6 +510,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       personText: "Gerade am Anfang gibt es viele Fragen. Wir nehmen uns Zeit und sorgen dafür, dass Ihre Buchhaltung von Beginn an stimmt.",
       faqTitle: "Häufige Fragen zur Firmengründung",
       faq: [
+        ["Was kostet eine Firmengründung in der Schweiz?", "Die Beträge dienen der Orientierung und verstehen sich exklusive unseres Honorars für die Gründungsbegleitung, welches nach Aufwand verrechnet wird.\n\nEine detaillierte Kostenübersicht finden Sie in unseren Ratgebern Einzelfirma gründen in der Schweiz und GmbH gründen in der Schweiz."],
         ["Ab wann gelte ich als selbstständig erwerbend?", "Ob Sie als selbstständig erwerbende Person anerkannt werden, entscheidet die zuständige AHV-Ausgleichskasse. Massgebend sind unter anderem das eigene wirtschaftliche Risiko, das Auftreten im eigenen Namen und die Organisation Ihrer Tätigkeit."],
         ["Muss ich für eine GmbH-Gründung persönlich beim Notariat erscheinen?", "Eine GmbH-Gründung kann nach Absprache mit dem Notariat mittels Vollmacht organisiert werden. Bestimmte Dokumente müssen Sie dennoch persönlich unterzeichnen und erforderliche Unterschriften amtlich beglaubigen lassen."],
         ["Wo kann ich meine Unterschrift beglaubigen lassen?", "Je nach Kanton ist eine amtliche Unterschriftenbeglaubigung bei der Gemeindeverwaltung, einem Gemeindeammannamt, einem Notariat oder direkt beim Handelsregisteramt möglich."],
@@ -518,6 +519,9 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         ["Kann ich auch nur die Gründung durch StartSaldo begleiten lassen?", "Ja. Sie entscheiden, ob Sie lediglich Unterstützung bei der Gründung benötigen oder uns auch mit der anschliessenden Buchhaltung beauftragen möchten."],
       ],
       endTitle: "Sie planen Ihre Firmengründung?",
+      faqDetails: {
+        "Was kostet eine Firmengründung in der Schweiz?": { items: ["Einzelfirma ohne Handelsregistereintrag: CHF 0 im einfachen Standardfall", "Einzelfirma mit Handelsregistereintrag: ca. CHF 150", "GmbH: ca. CHF 1'200–2'100, zuzüglich CHF 20'000 Stammkapital"] },
+      },
       endSub: "Gerne besprechen wir Ihre Fragen und unterstützen Sie bei der Gründung Ihrer Einzelfirma oder GmbH.",
       metaTitle: "GmbH und Einzelfirma gründen in der Schweiz | StartSaldo",
       metaDesc: "Firmengründung in der Schweiz: Wir begleiten Sie bei der Gründung Ihrer Einzelfirma oder GmbH – von den Unterlagen bis zur Buchhaltung. Erstgespräch buchen.",
@@ -577,6 +581,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       personText: "There are many questions at the beginning. We take our time and make sure your accounting is right from the start.",
       faqTitle: "Frequently asked questions about business formation",
       faq: [
+        ["How much does it cost to set up a business in Switzerland?", "These amounts are indicative and exclude our business formation support fees, which are based on the actual time required.\n\nFor a detailed breakdown of costs, please refer to our guides Setting Up a Sole Proprietorship in Switzerland and Setting Up a GmbH in Switzerland."],
         ["When am I considered self-employed in Switzerland?", "The responsible social security compensation office determines whether your business activity qualifies as self-employment. Relevant factors include bearing your own financial risk, operating in your own name and how you organise your business activities."],
         ["Do I need to appear in person before a notary to establish a GmbH?", "A GmbH can be established by power of attorney, subject to agreement with the notary. However, certain documents must still be signed personally, and the required signatures must be officially certified."],
         ["Where can I have my signature officially certified?", "Depending on the canton, signatures can be officially certified at a municipal administration office, an authorised municipal certification office, a notary's office or directly at the Commercial Register office."],
@@ -585,6 +590,9 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         ["Can I use StartSaldo for business formation only?", "Yes. You can decide whether you need support solely with setting up your business or would also like us to take care of your ongoing accounting."],
       ],
       endTitle: "Planning to start your own business?",
+      faqDetails: {
+        "How much does it cost to set up a business in Switzerland?": { items: ["Sole proprietorship without Commercial Register entry: CHF 0 in a straightforward case", "Sole proprietorship with Commercial Register entry: approx. CHF 150", "GmbH: approx. CHF 1,200–2,100, plus CHF 20,000 in share capital"] },
+      },
       endSub: "Whether you are establishing a sole proprietorship or a GmbH, we are happy to answer your questions and support you with the next steps.",
       metaTitle: "Set Up a GmbH or Sole Proprietorship in Switzerland | StartSaldo",
       metaDesc: "Business formation in Switzerland: we support you in setting up your sole proprietorship or GmbH – from the documents to ongoing accounting. Book a free call.",

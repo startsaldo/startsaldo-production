@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] Kostenfrage zur Firmengründung DE/EN mit freigegebenen Richtbeträgen und Honorarhinweis ergänzt; bestehende SEO-Angaben unverändert.
+- [ ] Zwei neue Gründungsratgeber DE/EN fachlich prüfen und einbauen – wartet auf Bestätigung, ob die bereits angehängten Vorlagen final sind; danach die genannten Ratgeber in der Kostenfrage verlinken.
+- [ ] Kostenfrage auf Vercel veröffentlichen – externer Deployment-Workflow.
+
 - [x] Einzelfirmen-Seiten DE/EN aus gelieferten Texten, Block «Für wen wir da sind» auf der Startseite, Meta-Beschreibungen mit «Einzelfirmen, GmbHs und Start-ups» und einheitliche Gestaltung nach Ratgeber-Vorbild (GmbH, Einzelfirma, Leistungs-/Regionsseiten, Über uns).
 - [x] Alle Häkchen der Website auf Wunsch der Betreiberin braun (#A42C29) wie im Ratgeber.
 - [ ] Einzelfirmen-Seiten und Designangleichung auf Vercel veröffentlichen – externer Deployment-Workflow.
