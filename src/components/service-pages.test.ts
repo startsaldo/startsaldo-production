@@ -94,4 +94,17 @@ describe("QR rewrite does not shadow site pages", () => {
     assert.equal(rewrite.test("/abcdefghij123456"), true);
     assert.equal(rewrite.test("/AbC_-fghij123456"), true);
   });
+
+  it("mirrors the German formation address in English and keeps the former one out of the sitemap", async () => {
+    assert.equal(servicePaths.startups.de, "/gruendung-startups");
+    assert.equal(servicePaths.startups.en, "/en/formation-startups");
+    const { getRouter } = await import("@/router");
+    const { siteSitemapEntries } = await import("@/lib/sitemap-content");
+    const { createMemoryHistory } = await import("@tanstack/react-router");
+    const router = getRouter();
+    router.update({ history: createMemoryHistory({ initialEntries: ["/"] }), context: router.options.context });
+    const paths = siteSitemapEntries(router).map((entry) => entry.path);
+    assert.ok(paths.includes("/en/formation-startups"));
+    assert.equal(paths.includes("/en/startups"), false);
+  });
 });

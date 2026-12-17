@@ -70,7 +70,7 @@ function ContentLink({ href, children, lang }: { href: string; children: ReactNo
   const path = href.replace("https://www.startsaldo.ch", "");
   const service = serviceOrder.find((sv) => servicePaths[sv].de === path);
   if (service) return <Link to={servicePaths[service][lang]} className={contentLinkClass}>{children}</Link>;
-  if (path === "/termin") return <Link to={lang === "de" ? "/termin" : "/en/termin"} className={contentLinkClass}>{children}</Link>;
+  if (path === "/termin") return <Link to={lang === "de" ? "/termin" : "/en/appointment"} className={contentLinkClass}>{children}</Link>;
   const guide = path.match(/^\/ratgeber\/([^/]+)$/);
   if (guide?.[1]) {
     const slug = guide[1];
@@ -170,7 +170,7 @@ export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: Artic
           );
         }
         return (
-          <Link key={i} to={lang === "de" ? block.to : "/en/termin"} className="inline-flex items-center gap-2 font-semibold text-primary underline-offset-4 hover:underline">
+          <Link key={i} to={lang === "de" ? block.to : "/en/appointment"} className="inline-flex items-center gap-2 font-semibold text-primary underline-offset-4 hover:underline">
             {block.label}<ArrowRight className="size-4 shrink-0" />
           </Link>
         );
@@ -230,7 +230,7 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
         <Reveal className="section-shell max-w-[720px] text-center">
           <h2 className="heading-lg">{c.q}</h2>
           <Button asChild className="mt-8 h-auto min-h-11 bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
-            <Link to={lang === "de" ? "/termin" : "/en/termin"}>{a.cta ?? c.cta}<ArrowRight className="size-4" /></Link>
+            <Link to={lang === "de" ? "/termin" : "/en/appointment"}>{a.cta ?? c.cta}<ArrowRight className="size-4" /></Link>
           </Button>
         </Reveal>
       </section>

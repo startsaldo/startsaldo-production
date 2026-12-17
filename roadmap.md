@@ -112,3 +112,8 @@
 
 - [x] Gründungsseite DE/EN nach geliefertem Text neu aufgebaut (Checkliste, vier Leistungsblöcke, Kostentabelle, vier Schritte, sechs Fragen, vier Ratgeber-Links); Einblenden beim Scrollen auf Ratgeber-Artikeln, Impressum und Datenschutz ergänzt. Computer/Handy geprüft, 66 Tests.
 - [ ] Gründungsseite auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Englische Gründungsadresse an Deutsch angeglichen: /en/formation-startups; /en/startups leitet dauerhaft weiter und steht nicht mehr in der Sitemap.
+- [x] Englische Terminseite auf /en/appointment umgestellt; /en/termin leitet dauerhaft weiter.
+- [x] Sieben englische Ratgeber auf englische Adressen umgestellt; alte Adressen leiten dauerhaft weiter. 69 Tests, 69 Sitemap-URLs.
+- [ ] Neue englische Adressen (Gründung, Termin, Ratgeber) auf Vercel veröffentlichen – externer Deployment-Workflow.

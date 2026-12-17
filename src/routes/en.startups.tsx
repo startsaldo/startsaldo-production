@@ -1,9 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { ServicePage } from "@/components/service-page";
-import { serviceHead, servicePaths } from "@/components/service-pages";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
+/** Former English address of the formation page; kept as a permanent redirect for existing links. */
 export const Route = createFileRoute("/en/startups")({
-  staticData: { sitemap: true, sitemapAlternates: { de: servicePaths["startups"].de, en: servicePaths["startups"].en } },
-  head: () => serviceHead("startups", "en"),
-  component: () => <ServicePage lang="en" slug="startups" />,
+  staticData: { sitemap: false },
+  beforeLoad: () => {
+    throw redirect({ to: "/en/formation-startups", statusCode: 301 });
+  },
 });

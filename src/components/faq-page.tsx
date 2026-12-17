@@ -39,7 +39,7 @@ export function FaqPage({ lang }: { lang: Lang }) {
           </div>
         </section>
       ))}
-      <section className="section-pad bg-band-surface text-band-foreground"><div className="section-shell max-w-[900px] text-center"><Reveal><h2 className="heading-lg">{t.ctaTitle}</h2><p className="mx-auto mt-6 max-w-[650px] leading-7 text-band-foreground/75">{t.cta}</p><Button asChild className="mt-8 h-auto min-h-11 max-w-full whitespace-normal bg-band-accent px-5 py-3 text-band-surface hover:bg-band-hover"><Link to={lang === "de" ? "/termin" : "/en/termin"}>{t.button}<ArrowRight aria-hidden="true" className="size-4 shrink-0" /></Link></Button></Reveal></div></section>
+      <section className="section-pad bg-band-surface text-band-foreground"><div className="section-shell max-w-[900px] text-center"><Reveal><h2 className="heading-lg">{t.ctaTitle}</h2><p className="mx-auto mt-6 max-w-[650px] leading-7 text-band-foreground/75">{t.cta}</p><Button asChild className="mt-8 h-auto min-h-11 max-w-full whitespace-normal bg-band-accent px-5 py-3 text-band-surface hover:bg-band-hover"><Link to={lang === "de" ? "/termin" : "/en/appointment"}>{t.button}<ArrowRight aria-hidden="true" className="size-4 shrink-0" /></Link></Button></Reveal></div></section>
       <SiteFooter lang={lang} />
     </main>
   );

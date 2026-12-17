@@ -49,8 +49,10 @@ import { Route as EnAccountingStGallenRouteImport } from './routes/en.accounting
 import { Route as EnAccountingZugRouteImport } from './routes/en.accounting-zug'
 import { Route as EnAccountingZurichRouteImport } from './routes/en.accounting-zurich'
 import { Route as EnAnnualAccountsRouteImport } from './routes/en.annual-accounts'
+import { Route as EnAppointmentRouteImport } from './routes/en.appointment'
 import { Route as EnCryptoRouteImport } from './routes/en.crypto'
 import { Route as EnFaqRouteImport } from './routes/en.faq'
+import { Route as EnFormationStartupsRouteImport } from './routes/en.formation-startups'
 import { Route as EnGmbhAccountingRouteImport } from './routes/en.gmbh-accounting'
 import { Route as EnLegalNoticeRouteImport } from './routes/en.legal-notice'
 import { Route as EnPayrollRouteImport } from './routes/en.payroll'
@@ -266,6 +268,11 @@ const EnAnnualAccountsRoute = EnAnnualAccountsRouteImport.update({
   path: '/annual-accounts',
   getParentRoute: () => EnRoute,
 } as any)
+const EnAppointmentRoute = EnAppointmentRouteImport.update({
+  id: '/appointment',
+  path: '/appointment',
+  getParentRoute: () => EnRoute,
+} as any)
 const EnCryptoRoute = EnCryptoRouteImport.update({
   id: '/crypto',
   path: '/crypto',
@@ -274,6 +281,11 @@ const EnCryptoRoute = EnCryptoRouteImport.update({
 const EnFaqRoute = EnFaqRouteImport.update({
   id: '/faq',
   path: '/faq',
+  getParentRoute: () => EnRoute,
+} as any)
+const EnFormationStartupsRoute = EnFormationStartupsRouteImport.update({
+  id: '/formation-startups',
+  path: '/formation-startups',
   getParentRoute: () => EnRoute,
 } as any)
 const EnGmbhAccountingRoute = EnGmbhAccountingRouteImport.update({
@@ -383,8 +395,10 @@ export interface FileRoutesByFullPath {
   '/en/accounting-zug': typeof EnAccountingZugRoute
   '/en/accounting-zurich': typeof EnAccountingZurichRoute
   '/en/annual-accounts': typeof EnAnnualAccountsRoute
+  '/en/appointment': typeof EnAppointmentRoute
   '/en/crypto': typeof EnCryptoRoute
   '/en/faq': typeof EnFaqRoute
+  '/en/formation-startups': typeof EnFormationStartupsRoute
   '/en/gmbh-accounting': typeof EnGmbhAccountingRoute
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
@@ -439,8 +453,10 @@ export interface FileRoutesByTo {
   '/en/accounting-zug': typeof EnAccountingZugRoute
   '/en/accounting-zurich': typeof EnAccountingZurichRoute
   '/en/annual-accounts': typeof EnAnnualAccountsRoute
+  '/en/appointment': typeof EnAppointmentRoute
   '/en/crypto': typeof EnCryptoRoute
   '/en/faq': typeof EnFaqRoute
+  '/en/formation-startups': typeof EnFormationStartupsRoute
   '/en/gmbh-accounting': typeof EnGmbhAccountingRoute
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
@@ -497,8 +513,10 @@ export interface FileRoutesById {
   '/en/accounting-zug': typeof EnAccountingZugRoute
   '/en/accounting-zurich': typeof EnAccountingZurichRoute
   '/en/annual-accounts': typeof EnAnnualAccountsRoute
+  '/en/appointment': typeof EnAppointmentRoute
   '/en/crypto': typeof EnCryptoRoute
   '/en/faq': typeof EnFaqRoute
+  '/en/formation-startups': typeof EnFormationStartupsRoute
   '/en/gmbh-accounting': typeof EnGmbhAccountingRoute
   '/en/legal-notice': typeof EnLegalNoticeRoute
   '/en/payroll': typeof EnPayrollRoute
@@ -556,8 +574,10 @@ export interface FileRouteTypes {
     | '/en/accounting-zug'
     | '/en/accounting-zurich'
     | '/en/annual-accounts'
+    | '/en/appointment'
     | '/en/crypto'
     | '/en/faq'
+    | '/en/formation-startups'
     | '/en/gmbh-accounting'
     | '/en/legal-notice'
     | '/en/payroll'
@@ -612,8 +632,10 @@ export interface FileRouteTypes {
     | '/en/accounting-zug'
     | '/en/accounting-zurich'
     | '/en/annual-accounts'
+    | '/en/appointment'
     | '/en/crypto'
     | '/en/faq'
+    | '/en/formation-startups'
     | '/en/gmbh-accounting'
     | '/en/legal-notice'
     | '/en/payroll'
@@ -669,8 +691,10 @@ export interface FileRouteTypes {
     | '/en/accounting-zug'
     | '/en/accounting-zurich'
     | '/en/annual-accounts'
+    | '/en/appointment'
     | '/en/crypto'
     | '/en/faq'
+    | '/en/formation-startups'
     | '/en/gmbh-accounting'
     | '/en/legal-notice'
     | '/en/payroll'
@@ -1001,6 +1025,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnAnnualAccountsRouteImport
       parentRoute: typeof EnRoute
     }
+    '/en/appointment': {
+      id: '/en/appointment'
+      path: '/appointment'
+      fullPath: '/en/appointment'
+      preLoaderRoute: typeof EnAppointmentRouteImport
+      parentRoute: typeof EnRoute
+    }
     '/en/crypto': {
       id: '/en/crypto'
       path: '/crypto'
@@ -1013,6 +1044,13 @@ declare module '@tanstack/react-router' {
       path: '/faq'
       fullPath: '/en/faq'
       preLoaderRoute: typeof EnFaqRouteImport
+      parentRoute: typeof EnRoute
+    }
+    '/en/formation-startups': {
+      id: '/en/formation-startups'
+      path: '/formation-startups'
+      fullPath: '/en/formation-startups'
+      preLoaderRoute: typeof EnFormationStartupsRouteImport
       parentRoute: typeof EnRoute
     }
     '/en/gmbh-accounting': {
@@ -1122,8 +1160,10 @@ interface EnRouteChildren {
   EnAccountingZugRoute: typeof EnAccountingZugRoute
   EnAccountingZurichRoute: typeof EnAccountingZurichRoute
   EnAnnualAccountsRoute: typeof EnAnnualAccountsRoute
+  EnAppointmentRoute: typeof EnAppointmentRoute
   EnCryptoRoute: typeof EnCryptoRoute
   EnFaqRoute: typeof EnFaqRoute
+  EnFormationStartupsRoute: typeof EnFormationStartupsRoute
   EnGmbhAccountingRoute: typeof EnGmbhAccountingRoute
   EnLegalNoticeRoute: typeof EnLegalNoticeRoute
   EnPayrollRoute: typeof EnPayrollRoute
@@ -1151,8 +1191,10 @@ const EnRouteChildren: EnRouteChildren = {
   EnAccountingZugRoute: EnAccountingZugRoute,
   EnAccountingZurichRoute: EnAccountingZurichRoute,
   EnAnnualAccountsRoute: EnAnnualAccountsRoute,
+  EnAppointmentRoute: EnAppointmentRoute,
   EnCryptoRoute: EnCryptoRoute,
   EnFaqRoute: EnFaqRoute,
+  EnFormationStartupsRoute: EnFormationStartupsRoute,
   EnGmbhAccountingRoute: EnGmbhAccountingRoute,
   EnLegalNoticeRoute: EnLegalNoticeRoute,
   EnPayrollRoute: EnPayrollRoute,

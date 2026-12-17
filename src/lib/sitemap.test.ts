@@ -22,7 +22,8 @@ describe("Automatic sitemap", () => {
       assert.ok(paths.includes(pair.de));
       assert.ok(paths.includes(pair.en));
     }
-    for (const path of ["/", "/en", "/ueber-uns", "/en/about-us", "/faq", "/en/faq", "/termin", "/en/termin", "/ratgeber", "/en/guides", "/impressum", "/datenschutz", "/en/legal-notice", "/en/privacy"]) assert.ok(paths.includes(path), path);
+    for (const path of ["/", "/en", "/ueber-uns", "/en/about-us", "/faq", "/en/faq", "/termin", "/en/appointment", "/ratgeber", "/en/guides", "/impressum", "/datenschutz", "/en/legal-notice", "/en/privacy"]) assert.ok(paths.includes(path), path);
+    for (const former of ["/en/termin", "/en/startups"]) assert.equal(paths.includes(former), false, former);
     assert.ok(paths.every((path) => !path.includes("$") && !path.startsWith("/api/") && path !== "/sitemap.xml" && (path === "/" || !path.endsWith("/"))));
   });
 
@@ -55,9 +56,9 @@ describe("Automatic sitemap", () => {
     assert.equal((xml.match(/<loc>/g) ?? []).length, 69);
   });
 
-  it("uses the supplied English paths for the new formation guides", () => {
+  it("gives every English guide an English address of its own", () => {
     const list = entries();
-    for (const [de, en] of [["gmbh-gruenden-schweiz", "setting-up-gmbh-switzerland"], ["einzelfirma-gruenden-schweiz", "setting-up-sole-proprietorship-switzerland"]]) {
+    for (const [de, en] of [["gmbh-gruenden-schweiz", "setting-up-gmbh-switzerland"], ["einzelfirma-gruenden-schweiz", "setting-up-sole-proprietorship-switzerland"], ["lohnbuchhaltung-auslagern-kleinunternehmen", "payroll-outsourcing-small-businesses"], ["treuhaender-wechseln-schweiz", "changing-accounting-firm-switzerland"], ["jahresende-2026-checkliste-kmu", "year-end-2026-checklist-smes"], ["buchhaltung-selber-machen-oder-auslagern", "bookkeeping-in-house-or-outsourced"], ["gmbh-oder-einzelfirma", "gmbh-or-sole-proprietorship"], ["mwst-pflicht-schweiz", "vat-obligation-switzerland"], ["aufbewahrungspflicht-geschaeftsunterlagen", "retention-period-business-records"]]) {
       const german = list.find((entry) => entry.path === `/ratgeber/${de}`);
       const english = list.find((entry) => entry.path === `/en/guides/${en}`);
       assert.ok(german);

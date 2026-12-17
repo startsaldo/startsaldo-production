@@ -46,7 +46,7 @@ const people: Record<Person, { name: string; email: string; photo: string; role:
 
 export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
   const p = services[slug][lang];
-  const terminTo = lang === "de" ? "/termin" : "/en/termin";
+  const terminTo = lang === "de" ? "/termin" : "/en/appointment";
   const homeTo = lang === "de" ? "/" : "/en";
   const single = p.people.length === 1;
   const contactTitle = lang === "de" ? (single ? "Ihre Ansprechpartnerin" : "Ihre Ansprechpartnerinnen") : single ? "Your contact person" : "Your contact persons";

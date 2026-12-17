@@ -17,7 +17,7 @@ export function BookingPage({ lang }: { lang: Lang }) {
   const logoUrl = lightMode ? startsaldoLogoLightUrl : startsaldoLogoDarkUrl;
   const themeLabel = lightMode ? t.darkMode : t.lightMode;
   const homeTo = lang === "de" ? "/" : "/en";
-  const otherTerminTo = lang === "de" ? "/en/termin" : "/termin";
+  const otherTerminTo = lang === "de" ? "/en/appointment" : "/termin";
   const other = lang === "de" ? "en" : "de";
   const router = useRouter();
   const canGoBack = useCanGoBack();

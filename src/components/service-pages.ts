@@ -52,7 +52,7 @@ export const servicePaths = {
   steuern: { de: "/steuern", en: "/en/tax" },
   jahresabschluss: { de: "/jahresabschluss", en: "/en/annual-accounts" },
   krypto: { de: "/krypto", en: "/en/crypto" },
-  startups: { de: "/gruendung-startups", en: "/en/startups" },
+  startups: { de: "/gruendung-startups", en: "/en/formation-startups" },
   schwyz: { de: "/buchhaltung-schwyz", en: "/en/accounting-schwyz" },
   zug: { de: "/buchhaltung-zug", en: "/en/accounting-zug" },
   hoefe: { de: "/buchhaltung-ausserschwyz", en: "/en/accounting-ausserschwyz" },

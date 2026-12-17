@@ -1280,6 +1280,7 @@ export const articles: Article[] = [
 },
   {
     slug: "lohnbuchhaltung-auslagern-kleinunternehmen",
+    enSlug: "payroll-outsourcing-small-businesses",
     title: "Lohnbuchhaltung auslagern: Wann lohnt es sich für Schweizer Kleinunternehmen?",
     desc: "Bereits mit dem ersten Mitarbeitenden kommen auf ein Unternehmen verschiedene administrative Aufgaben zu. Wann lohnt es sich, die Lohnbuchhaltung selbst zu führen, und wann ist eine externe Betreuung sinnvoll?",
     seoTitle: "Lohnbuchhaltung auslagern für Kleinunternehmen | StartSaldo",
@@ -1551,6 +1552,7 @@ export const articles: Article[] = [
   },
   {
     slug: "treuhaender-wechseln-schweiz",
+    enSlug: "changing-accounting-firm-switzerland",
     title: "Treuhänder wechseln in der Schweiz: So gelingt der Wechsel",
     desc: "Ein neuer Treuhandpartner, eine persönliche Betreuung und eine gut organisierte Buchhaltung – worauf Schweizer KMU und Start-ups bei einem Treuhänderwechsel achten sollten.",
     seoTitle: "Treuhänder wechseln in der Schweiz: Ablauf | StartSaldo",
@@ -1763,6 +1765,7 @@ export const articles: Article[] = [
   },
   {
     slug: "jahresende-2026-checkliste-kmu",
+    enSlug: "year-end-2026-checklist-smes",
     title: "Jahresende 2026: 7 Dinge, die Schweizer KMU jetzt prüfen sollten",
     desc: "Die praktische Jahresend-Checkliste für Schweizer KMU und Start-ups: Belege, Buchungen, Abgrenzungen, Lohn, MWST und Steuern rechtzeitig vorbereiten.",
     seoTitle: "Jahresende 2026: Checkliste für Schweizer KMU | StartSaldo",
@@ -2125,6 +2128,7 @@ export const articles: Article[] = [
   },
   {
     slug: "buchhaltung-selber-machen-oder-auslagern",
+    enSlug: "bookkeeping-in-house-or-outsourced",
     title: "Buchhaltung selber machen oder auslagern? Entscheidungshilfe für Schweizer KMU",
     desc: "Selber führen, teilweise oder vollständig auslagern? Eine Entscheidungshilfe für Schweizer KMU und Start-ups mit Vergleich und fünf Leitfragen.",
     seoTitle: "Buchhaltung selber machen oder auslagern? | StartSaldo",
@@ -2447,6 +2451,7 @@ export const articles: Article[] = [
   },
   {
     slug: "gmbh-oder-einzelfirma",
+    enSlug: "gmbh-or-sole-proprietorship",
     title: "GmbH oder Einzelfirma: Was passt zu Ihrem Start?",
     desc: "Haftung, Kapital, Buchführung und Handelsregister im Vergleich – die wichtigsten Unterschiede für KMU und Start-ups in der Schweiz.",
     category: "Gründung",
@@ -2617,6 +2622,7 @@ export const articles: Article[] = [
   },
   {
     slug: "mwst-pflicht-schweiz",
+    enSlug: "vat-obligation-switzerland",
     title: "Ab wann muss mein Unternehmen MWST abrechnen?",
     desc: "Umsatzgrenze, freiwillige Unterstellung und Abrechnungsmethoden: so klären KMU und Start-ups ihre Mehrwertsteuerpflicht in der Schweiz.",
     category: "Steuern & MWST",
@@ -2807,6 +2813,7 @@ export const articles: Article[] = [
   },
   {
     slug: "aufbewahrungspflicht-geschaeftsunterlagen",
+    enSlug: "retention-period-business-records",
     title: "Wie lange müssen Geschäftsunterlagen aufbewahrt werden?",
     desc: "Zehn Jahre Aufbewahrungspflicht, elektronische Belege und was das für KMU und Start-ups bedeutet – ein Überblick für die Schweiz.",
     category: "Buchhaltung",

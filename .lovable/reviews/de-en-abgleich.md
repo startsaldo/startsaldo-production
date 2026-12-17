@@ -8,7 +8,7 @@ Die gemeinsamen Textquellen wurden auf Aussagen, Zahlen, Bedingungen, Listen, Ta
 
 ## Gezielte Korrekturen
 
-- Gründung & Start-ups ins Leistungen-Dropdown und mobile Leistungen-Menü aufgenommen: /gruendung-startups, Englisch /en/startups.
+- Gründung & Start-ups ins Leistungen-Dropdown und mobile Leistungen-Menü aufgenommen: /gruendung-startups, Englisch /en/formation-startups (bis 17.12.2026 /en/startups, leitet weiter).
 - St. Gallen: leere deutsche Aufgabenkarte entfernt, die Titel und Hinweis der bereits in beiden Sprachen vorhandenen Aufgabentabelle wiederholte. Tabelle und ihre Informationen bleiben erhalten.
 - Lohnbuchhaltung: englische FAQ nennt jetzt wie Deutsch sowohl Anmeldungen als auch Abmeldungen.
 - MWST: englische Leistungsaufzählung nennt explizit die Vorsteuer entsprechend der deutschen Aufzählung.

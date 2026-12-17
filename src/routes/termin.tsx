@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BookingPage } from "@/components/booking-page";
 
 export const Route = createFileRoute("/termin")({
-  staticData: { sitemap: true, sitemapAlternates: { "de": "/termin", "en": "/en/termin" } },
+  staticData: { sitemap: true, sitemapAlternates: { "de": "/termin", "en": "/en/appointment" } },
   head: () => ({
     meta: [
       { title: "Kostenloses Erstgespräch buchen | StartSaldo" },
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/termin")({
     ],
     links: [
       { rel: "canonical", href: "https://www.startsaldo.ch/termin" },
-      { rel: "alternate", hrefLang: "en", href: "https://www.startsaldo.ch/en/termin" },
+      { rel: "alternate", hrefLang: "en", href: "https://www.startsaldo.ch/en/appointment" },
     ],
   }),
   component: () => <BookingPage lang="de" />,

@@ -1,4 +1,4 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 import { RatgeberArticle } from "@/components/ratgeber-page";
 import { articleBySlug, localize } from "@/components/ratgeber";
 import { SITE } from "@/components/service-pages";
@@ -7,7 +7,10 @@ export const Route = createFileRoute("/en/guides/$slug")({
   staticData: { sitemap: true },
   loader: ({ params }) => {
     const a = articleBySlug(params.slug, "en");
-    if (!a || localize(a, "en").slug !== params.slug) throw notFound();
+    if (!a) throw notFound();
+    // Former German-language addresses of English guides redirect permanently to the English address.
+    const slug = localize(a, "en").slug;
+    if (slug !== params.slug) throw redirect({ to: "/en/guides/$slug", params: { slug }, statusCode: 301 });
     return a;
   },
   head: ({ loaderData: raw, params }) => {

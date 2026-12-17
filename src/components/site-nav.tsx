@@ -88,7 +88,7 @@ export function SiteHeader({ lang, slug, altTo }: { lang: Lang; slug?: ServiceSl
           <MainNavLinks lang={lang} subpage className="whitespace-nowrap font-medium text-band-foreground transition-colors hover:text-band-accent" />
           <GuideNavLink lang={lang} className="whitespace-nowrap font-medium text-band-foreground transition-colors hover:text-band-accent" />
         </nav>
-        <Button asChild className="hidden bg-band-accent text-band-surface hover:bg-band-hover min-[860px]:inline-flex"><Link to={lang === "de" ? "/termin" : "/en/termin"}>{t.cta}</Link></Button>
+        <Button asChild className="hidden bg-band-accent text-band-surface hover:bg-band-hover min-[860px]:inline-flex"><Link to={lang === "de" ? "/termin" : "/en/appointment"}>{t.cta}</Link></Button>
         {langLink("ml-1 hidden rounded-button border border-band-foreground/35 px-3 py-2 text-sm font-semibold text-band-foreground transition-colors hover:text-band-accent min-[860px]:inline-flex")}
         <Button variant="ghost" size="icon" onClick={toggleTheme} aria-label={themeLabel} title={themeLabel} aria-pressed={lightMode} className="shrink-0 text-band-foreground hover:bg-band-foreground/10 hover:text-band-foreground">{lightMode ? <Moon /> : <Sun />}</Button>
         <button aria-label={open ? t.menuClose : t.menuOpen} aria-expanded={open} className="grid size-10 shrink-0 place-items-center rounded-button border border-band-foreground/35 bg-transparent text-band-foreground min-[860px]:hidden" onClick={() => setOpen(!open)}>{open ? <X className="size-5" /> : <Menu className="size-5" />}</button>
