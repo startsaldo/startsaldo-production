@@ -123,3 +123,6 @@
 - [x] Startseite (Audelia-Satz entfernt), Über uns (Audelias Text, Erstgespräch ohne Zeitangabe).
 - [x] Google-Titel und Beschreibungen von Startseite und Über uns auf die ganze Schweiz umgestellt.
 - [ ] Titel- und Textänderungen vom 17.12. auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Englische Fassung des Kostenratgebers eingebaut (/en/guides/accounting-costs-gmbh-switzerland), bei Zürich und Aargau verlinkt; 70 Sitemap-URLs.
+- [ ] Englischen Kostenratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.

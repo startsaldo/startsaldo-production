@@ -2324,7 +2324,7 @@ export const articles: Article[] = [
               ],
             },
             { type: "paragraph", text: "If you lack time or expertise, it is worth considering external support. If you do not want to outsource every task, partial outsourcing may be the right solution." },
-            { type: "paragraph", text: "Costs should also be considered. Our [German guide to external accounting costs for a GmbH](/ratgeber/treuhaender-kosten-gmbh-schweiz) provides guidance." },
+            { type: "paragraph", text: "Costs should also be considered. Our [guide to accounting costs for a GmbH](/ratgeber/treuhaender-kosten-gmbh-schweiz) provides guidance." },
           ],
         },
         {
@@ -2351,6 +2351,7 @@ export const articles: Article[] = [
   },
   {
     slug: "treuhaender-kosten-gmbh-schweiz",
+    enSlug: "accounting-costs-gmbh-switzerland",
     title: "Was kostet ein Treuhänder für eine GmbH in der Schweiz?",
     desc: "Was kostet ein Treuhänder für eine GmbH? Schweizer Richtpreise und die wichtigsten Faktoren für einen fairen Kostenvergleich.",
     seoTitle: "Treuhänder-Kosten für GmbHs in der Schweiz – StartSaldo",
@@ -2448,6 +2449,104 @@ export const articles: Article[] = [
         ],
       },
     ],
+    en: {
+      title: "How much does an accountant cost for a GmbH in Switzerland?",
+      desc: "Typical Swiss accounting fees and the key factors to consider when comparing accounting and fiduciary services.",
+      seoTitle: "Accounting Costs for a Swiss GmbH | StartSaldo",
+      metaDescription: "How much does an accountant cost for a GmbH in Switzerland? Discover typical accounting fees, cost factors and how to compare accounting services.",
+      category: "Accounting",
+      cta: "Book a free initial consultation",
+      defaultNote: false,
+      lead: [
+        "According to a pricing survey by Gryps, **annual accounting costs for a small Swiss GmbH (limited liability company) range from CHF 1,500 to CHF 3,800**, with an average of CHF 2,400 in the example surveyed. Actual costs depend on the number of business transactions and the services required.",
+      ],
+      sections: [
+        {
+          h: "Accounting costs for a Swiss GmbH at a glance",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "A survey of more than 70 fiduciary service providers in German-speaking Switzerland, updated by Gryps in May 2026, provides the following indicative prices:" },
+            {
+              type: "table",
+              label: "Indicative accounting costs for a GmbH",
+              headers: ["Service", "Indicative cost"],
+              rows: [
+                ["Small GmbH: accounting, annual financial statements and selected additional services", "CHF 1,500–3,800 per year"],
+                ["Average cost in the example surveyed", "CHF 2,400 per year"],
+                ["One-off set-up", "CHF 300–500"],
+                ["Basic bookkeeping", "From approx. CHF 80 per hour"],
+                ["More complex accounting and advisory services", "Approx. CHF 120–250 per hour"],
+              ],
+            },
+            { type: "paragraph", text: "The example is based on a GmbH with two employees and approximately 10–20 accounting documents per month. It includes ongoing bookkeeping, annual financial statements, the corporate tax return and VAT returns." },
+            { type: "paragraph", text: "It is not entirely clear whether comprehensive payroll administration is included." },
+            { type: "paragraph", text: "**Important:** These are indicative market prices published by a third party, not StartSaldo’s own rates." },
+          ],
+        },
+        {
+          h: "Factors that influence accounting costs",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "**Number and type of transactions**" },
+            { type: "paragraph", text: "The more invoices, bank transactions and other business transactions need to be processed, the greater the accounting workload generally becomes." },
+            { type: "paragraph", text: "**Scope of services**" },
+            { type: "paragraph", text: "Does your accountant prepare only the annual financial statements, or also manage ongoing bookkeeping, VAT returns and tax returns? The agreed scope of services significantly affects the overall cost." },
+            { type: "paragraph", text: "**Payroll accounting**" },
+            { type: "paragraph", text: "Companies with employees require additional services, including payslips, social security declarations and other administrative tasks." },
+            { type: "paragraph", text: "**Organisation of documents**" },
+            { type: "paragraph", text: "Complete and well-organised accounting records can reduce queries and additional work." },
+            { type: "paragraph", text: "International transactions or cryptocurrency transactions may require additional accounting effort." },
+          ],
+        },
+        {
+          h: "Fixed fees and hourly rates",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "**Fixed fees** make recurring costs easier to plan. However, it is important to understand exactly which services are included." },
+            { type: "paragraph", text: "**Hourly billing** offers greater flexibility, as you pay for the time actually spent on your accounting, but it can make budgeting more difficult." },
+            { type: "paragraph", text: "Both pricing models can be suitable depending on your company’s requirements. Some fiduciary service providers combine fixed fees for standard services with hourly rates for additional work." },
+          ],
+        },
+        {
+          h: "Checklist: How to compare accounting quotes",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Before choosing an accounting provider, clarify the following:" },
+            {
+              type: "list",
+              items: [
+                "Is ongoing bookkeeping included?",
+                "Are annual financial statements and corporate tax returns included?",
+                "Are VAT returns and payroll accounting charged separately?",
+                "Are there any set-up or data migration fees?",
+                "How is additional work billed?",
+              ],
+            },
+            { type: "paragraph", text: "**Our recommendation:** Compare the expected total annual costs rather than just the monthly fee." },
+            { type: "paragraph", text: "If you are considering managing your own bookkeeping, read our guide: [Doing your own bookkeeping or outsourcing it?](/ratgeber/buchhaltung-selber-machen-oder-auslagern)" },
+          ],
+        },
+        {
+          h: "Accounting services with StartSaldo",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "StartSaldo supports Swiss SMEs, GmbHs and start-ups with financial accounting, VAT, payroll administration and annual financial statements." },
+            { type: "paragraph", text: "We combine personal support with digitally organised collaboration. You can outsource individual accounting tasks or arrange more comprehensive support, depending on your company’s needs." },
+            { type: "paragraph", text: "**Would you like to discuss the expected accounting costs and the right scope of services for your GmbH?**" },
+            { type: "cta", label: "Book a free initial consultation", to: "/termin" },
+          ],
+        },
+        {
+          h: "Sources and last updated",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "[Gryps – Fiduciary service costs in Switzerland (German)](https://www.gryps.ch/produkte/treuhaender-21/kosten-treuhaender/), updated on 21 May 2026." },
+            { type: "paragraph", text: "[SECO SME Portal – Outsourcing or managing your own accounting (German)](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
+            { type: "paragraph", text: "*Last updated: November 2026. The prices provided are indicative market figures and do not represent StartSaldo’s own rates.*" },
+          ],
+        },
+      ],
+    },
   },
   {
     slug: "gmbh-oder-einzelfirma",

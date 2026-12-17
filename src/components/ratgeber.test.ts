@@ -24,9 +24,9 @@ const contents: { slug: string; lang: "de" | "en"; content: ArticleContent }[] =
 ]);
 
 describe("Einheitlicher Aufbau aller Ratgeber", () => {
-  it("enthält zehn deutsche und neun englische Fassungen", () => {
+  it("enthält zehn deutsche und zehn englische Fassungen", () => {
     assert.equal(articlesForLang("de").length, 10);
-    assert.equal(articlesForLang("en").length, 9);
+    assert.equal(articlesForLang("en").length, 10);
   });
 
   it("beginnt jede Fassung mit genau einer Kurzfassung", () => {
@@ -201,10 +201,12 @@ describe("Treuhandkosten-Artikel", () => {
     assert.equal(priceArticle.sections.some((section) => section.h.includes("?")), false);
   });
 
-  it("erscheint nur auf Deutsch, solange keine englische Freigabe vorliegt", () => {
-    assert.equal(articlesForLang("de").some((a) => a.slug === priceSlug), true);
-    assert.equal(articlesForLang("en").some((a) => a.slug === priceSlug), false);
-    assert.equal(articleBySlug(priceSlug, "en"), undefined);
+  it("erscheint mit der freigegebenen englischen Fassung und denselben Richtwerten", () => {
+    const en = articleBySlug("accounting-costs-gmbh-switzerland", "en");
+    assert.equal(en?.slug, priceSlug);
+    const table = en?.en?.sections.flatMap((section) => section.blocks ?? []).find((block) => block.type === "table");
+    assert.ok(table && table.type === "table");
+    assert.deepEqual(table.rows.map((row) => row[1]), ["CHF 1,500–3,800 per year", "CHF 2,400 per year", "CHF 300–500", "From approx. CHF 80 per hour", "Approx. CHF 120–250 per hour"]);
   });
 });
 

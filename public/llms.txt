@@ -54,7 +54,7 @@ We are a small, personal team: Audelia Babbev-Pittet (financial accountant), Sar
 - [Treuhänder wechseln in der Schweiz](https://www.startsaldo.ch/ratgeber/treuhaender-wechseln-schweiz): Checklist, legal basis and five steps for a smooth transition to a new accounting firm. [English](https://www.startsaldo.ch/en/guides/changing-accounting-firm-switzerland).
 - [Jahresende 2026: Checkliste für KMU](https://www.startsaldo.ch/ratgeber/jahresende-2026-checkliste-kmu): Seven year-end checks covering receipts, bookkeeping, payroll, VAT and taxes. [English](https://www.startsaldo.ch/en/guides/year-end-2026-checklist-smes).
 - [Buchhaltung selber machen oder auslagern](https://www.startsaldo.ch/ratgeber/buchhaltung-selber-machen-oder-auslagern): A comparison of doing your own bookkeeping, partial outsourcing and full outsourcing for Swiss SMEs. [English](https://www.startsaldo.ch/en/guides/bookkeeping-in-house-or-outsourced).
-- [Treuhänder-Kosten für eine GmbH](https://www.startsaldo.ch/ratgeber/treuhaender-kosten-gmbh-schweiz): Swiss guide prices and factors for comparing accounting costs.
+- [Treuhänder-Kosten für eine GmbH](https://www.startsaldo.ch/ratgeber/treuhaender-kosten-gmbh-schweiz): Swiss guide prices and factors for comparing accounting costs. [English](https://www.startsaldo.ch/en/guides/accounting-costs-gmbh-switzerland).
 - [GmbH oder Einzelfirma](https://www.startsaldo.ch/ratgeber/gmbh-oder-einzelfirma): Liability, capital, bookkeeping and tax compared.
 - [MWST-Pflicht Schweiz](https://www.startsaldo.ch/ratgeber/mwst-pflicht-schweiz): When Swiss VAT registration is required.
 - [Aufbewahrungspflicht](https://www.startsaldo.ch/ratgeber/aufbewahrungspflicht-geschaeftsunterlagen): Ten-year retention of business records.

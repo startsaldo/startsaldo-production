@@ -31,3 +31,6 @@ Die übrigen bestehenden Sprachpaare benötigten keine inhaltliche Änderung. Un
 - Korrigierte englische Lohn-FAQ geöffnet und geänderten Lohn-Ratgeber geprüft.
 
 Dies ist ein Abgleich der vorhandenen Sprachfassungen in der lokalen Vorschau, keine neue fachrechtliche Prüfung aller Angaben und keine Bestätigung des aktuellen Vercel-Deployments.
+## Nachtrag 17. Dezember 2026
+
+Die Betreiberin hat eine englische Fassung des Kostenratgebers geliefert: /en/guides/accounting-costs-gmbh-switzerland. Die oben genannte Ausnahme entfällt; Zürich und Aargau verlinken den Ratgeber nun auch auf Englisch. Englische Adressen wurden an die deutschen angeglichen (Gründung, Termin, alle Ratgeber); alte Adressen leiten dauerhaft weiter.

@@ -16,7 +16,7 @@ function entries() {
 describe("Automatic sitemap", () => {
   it("includes all public pages once with canonical paths and excludes endpoints", () => {
     const paths = entries().map((entry) => entry.path);
-    assert.equal(paths.length, 69);
+    assert.equal(paths.length, 70);
     assert.equal(new Set(paths).size, paths.length);
     for (const pair of Object.values(servicePaths)) {
       assert.ok(paths.includes(pair.de));
@@ -35,7 +35,6 @@ describe("Automatic sitemap", () => {
       const paths = entries().map((entry) => entry.path);
       assert.ok(paths.includes("/ratgeber/automatic-sitemap-test"));
       assert.ok(paths.includes("/en/guides/automatic-sitemap-test"));
-      assert.equal(paths.includes("/en/guides/treuhaender-kosten-gmbh-schweiz"), false);
     } finally { articles.pop(); }
   });
 
@@ -53,12 +52,12 @@ describe("Automatic sitemap", () => {
     const xml = sitemapXML(SITE, list);
     assert.equal(xml.includes("<lastmod>"), false);
     assert.equal(xml.includes("lovable.app"), false);
-    assert.equal((xml.match(/<loc>/g) ?? []).length, 69);
+    assert.equal((xml.match(/<loc>/g) ?? []).length, 70);
   });
 
   it("gives every English guide an English address of its own", () => {
     const list = entries();
-    for (const [de, en] of [["gmbh-gruenden-schweiz", "setting-up-gmbh-switzerland"], ["einzelfirma-gruenden-schweiz", "setting-up-sole-proprietorship-switzerland"], ["lohnbuchhaltung-auslagern-kleinunternehmen", "payroll-outsourcing-small-businesses"], ["treuhaender-wechseln-schweiz", "changing-accounting-firm-switzerland"], ["jahresende-2026-checkliste-kmu", "year-end-2026-checklist-smes"], ["buchhaltung-selber-machen-oder-auslagern", "bookkeeping-in-house-or-outsourced"], ["gmbh-oder-einzelfirma", "gmbh-or-sole-proprietorship"], ["mwst-pflicht-schweiz", "vat-obligation-switzerland"], ["aufbewahrungspflicht-geschaeftsunterlagen", "retention-period-business-records"]]) {
+    for (const [de, en] of [["gmbh-gruenden-schweiz", "setting-up-gmbh-switzerland"], ["einzelfirma-gruenden-schweiz", "setting-up-sole-proprietorship-switzerland"], ["lohnbuchhaltung-auslagern-kleinunternehmen", "payroll-outsourcing-small-businesses"], ["treuhaender-wechseln-schweiz", "changing-accounting-firm-switzerland"], ["jahresende-2026-checkliste-kmu", "year-end-2026-checklist-smes"], ["buchhaltung-selber-machen-oder-auslagern", "bookkeeping-in-house-or-outsourced"], ["gmbh-oder-einzelfirma", "gmbh-or-sole-proprietorship"], ["mwst-pflicht-schweiz", "vat-obligation-switzerland"], ["aufbewahrungspflicht-geschaeftsunterlagen", "retention-period-business-records"], ["treuhaender-kosten-gmbh-schweiz", "accounting-costs-gmbh-switzerland"]]) {
       const german = list.find((entry) => entry.path === `/ratgeber/${de}`);
       const english = list.find((entry) => entry.path === `/en/guides/${en}`);
       assert.ok(german);

@@ -881,9 +881,14 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       [
         "What does an accountant cost for a GmbH in Zurich?",
-        "Costs depend mainly on your transactions and the scope of services. We discuss your needs in a free, no-obligation initial consultation."
+        "Costs depend mainly on your transactions and the scope of services. Our guide to accounting costs for a GmbH offers an initial orientation."
       ]
     ],
+    "faqGuide": {
+      "question": "What does an accountant cost for a GmbH in Zurich?",
+      "slug": "treuhaender-kosten-gmbh-schweiz",
+      "label": "Guide to accounting costs for a GmbH"
+    },
     "endTitle": "Organise the accounting for your Zurich GmbH",
     "endSub": "Looking for personal accounting support combined with digital processes? Let us discuss which tasks StartSaldo can take over for your GmbH.",
     "metaTitle": "Accountant in Zurich for GmbHs, SMEs and Start-ups | StartSaldo",
@@ -1276,6 +1281,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         "Costs depend on the scope of accounting and the services you need. We discuss your needs in a free initial consultation."
       ]
     ],
+    "faqGuide": {
+      "question": "What does an accountant cost for my GmbH?",
+      "slug": "treuhaender-kosten-gmbh-schweiz",
+      "label": "Guide to accounting costs for a GmbH"
+    },
     "endTitle": "Organise your accounting with personal support",
     "endSub": "Would you like to reduce your administrative workload? We would be happy to discuss which tasks StartSaldo can take over for your business.",
     "metaTitle": "Accountant in Aargau | StartSaldo",
