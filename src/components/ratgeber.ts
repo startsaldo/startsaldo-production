@@ -2183,6 +2183,7 @@ export const articles: Article[] = [
               "Wiederholt Unsicherheiten oder Rückfragen auftreten.",
             ],
           },
+          { type: "paragraph", text: "**Oft unterschätzt:** Fachgerecht vorgenommene Abschlussbuchungen – etwa zulässige Abschreibungen, Abgrenzungen, Wertberichtigungen oder sachlich begründete Rückstellungen – können die Steuerbelastung im gesetzlichen Rahmen senken. Wer solche Buchungen mangels Fachwissen nicht vornimmt, zahlt unter Umständen mehr Steuern als nötig. Diese Einsparung kann einen Teil der externen Kosten ausgleichen." },
           { type: "paragraph", text: "Ein Treuhänder kann interne Kapazitäten entlasten und fachliche Aufgaben übernehmen. Dafür benötigt er vollständige Unterlagen und eine klare Absprache über die Verantwortlichkeiten." },
         ],
       },
@@ -2234,7 +2235,7 @@ export const articles: Article[] = [
         blocks: [
           { type: "paragraph", text: "[SECO KMU-Portal – Buchhaltung auslagern oder selbst führen?](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
           { type: "paragraph", text: "[SECO KMU-Portal – Buchhaltungspflicht für Handelsgesellschaften](https://www.kmu.admin.ch/de/buchhaltungspflicht-fuer-handelsgesellschaften)" },
-          { type: "paragraph", text: "*Stand: November 2026. Dieser Ratgeber bietet allgemeine Informationen und ersetzt keine individuelle Buchhaltungs- oder Steuerberatung.*" },
+          { type: "paragraph", text: "*Stand: Dezember 2026. Dieser Ratgeber bietet allgemeine Informationen und ersetzt keine individuelle Buchhaltungs- oder Steuerberatung.*" },
         ],
       },
     ],
@@ -2292,6 +2293,7 @@ export const articles: Article[] = [
                 "Uncertainties or questions arise repeatedly.",
               ],
             },
+            { type: "paragraph", text: "**Often underestimated:** Properly prepared closing entries – such as permissible depreciation, accruals, impairment adjustments or factually justified provisions – can reduce the tax burden within the legal framework. Anyone who does not make these entries for lack of expertise may pay more tax than necessary. This saving can offset part of the external costs." },
             { type: "paragraph", text: "An external accountant can ease internal capacity constraints and take over specialist tasks. This requires complete documents and a clear agreement on responsibilities." },
           ],
         },
@@ -2343,7 +2345,7 @@ export const articles: Article[] = [
           blocks: [
             { type: "paragraph", text: "[SECO SME Portal – outsource bookkeeping or do it yourself? (German)](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
             { type: "paragraph", text: "[SECO SME Portal – bookkeeping obligations for commercial companies (German)](https://www.kmu.admin.ch/de/buchhaltungspflicht-fuer-handelsgesellschaften)" },
-            { type: "paragraph", text: "*Last updated: November 2026. This guide provides general information and does not replace individual accounting or tax advice.*" },
+            { type: "paragraph", text: "*Last updated: December 2026. This guide provides general information and does not replace individual accounting or tax advice.*" },
           ],
         },
       ],
@@ -2430,6 +2432,15 @@ export const articles: Article[] = [
         ],
       },
       {
+        h: "Wie werden Buchhaltungsdienstleistungen bei StartSaldo verrechnet?",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Je nach Mandat rechnen wir nach dem tatsächlichen Stundenaufwand ab oder erstellen Ihnen ein individuelles Angebot." },
+          { type: "paragraph", text: "Für die von uns verwendete Buchhaltungssoftware fallen keine zusätzlichen Lizenzkosten an. Unsere Mandate werden auf unbestimmte Zeit abgeschlossen und können jederzeit gekündigt werden." },
+          { type: "paragraph", text: "In einem kostenlosen Erstgespräch klären wir gemeinsam, welche Aufgaben Sie selbst übernehmen möchten und welche Dienstleistungen Sie benötigen." },
+        ],
+      },
+      {
         h: "Buchhaltungsbetreuung mit StartSaldo",
         p: [],
         blocks: [
@@ -2445,7 +2456,7 @@ export const articles: Article[] = [
         blocks: [
           { type: "paragraph", text: "[Gryps – Treuhand-Preise in der Schweiz](https://www.gryps.ch/produkte/treuhaender-21/kosten-treuhaender/), aktualisiert am 21. Mai 2026." },
           { type: "paragraph", text: "[SECO KMU-Portal – Buchhaltung auslagern oder selbst führen?](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
-          { type: "paragraph", text: "*Stand: November 2026. Die Preisangaben sind unverbindliche Richtwerte und keine StartSaldo-Tarife.*" },
+          { type: "paragraph", text: "*Stand: Dezember 2026. Die Preisangaben sind unverbindliche Richtwerte und keine StartSaldo-Tarife.*" },
         ],
       },
     ],
@@ -2527,6 +2538,15 @@ export const articles: Article[] = [
           ],
         },
         {
+          h: "How does StartSaldo charge for accounting services?",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "Depending on the engagement, we bill according to the actual hours worked or prepare an individual quote for you." },
+            { type: "paragraph", text: "There are no additional licence costs for the accounting software we use. Our engagements run for an indefinite period and can be terminated at any time." },
+            { type: "paragraph", text: "In a free initial consultation, we clarify together which tasks you would like to handle yourself and which services you need." },
+          ],
+        },
+        {
           h: "Accounting services with StartSaldo",
           p: [],
           blocks: [
@@ -2542,7 +2562,7 @@ export const articles: Article[] = [
           blocks: [
             { type: "paragraph", text: "[Gryps – Fiduciary service costs in Switzerland (German)](https://www.gryps.ch/produkte/treuhaender-21/kosten-treuhaender/), updated on 21 May 2026." },
             { type: "paragraph", text: "[SECO SME Portal – Outsourcing or managing your own accounting (German)](https://www.kmu.admin.ch/de/buchhaltung-auslagern-oder-selbst-fuehren)" },
-            { type: "paragraph", text: "*Last updated: November 2026. The prices provided are indicative market figures and do not represent StartSaldo’s own rates.*" },
+            { type: "paragraph", text: "*Last updated: December 2026. The prices provided are indicative market figures and do not represent StartSaldo’s own rates.*" },
           ],
         },
       ],
@@ -2618,8 +2638,8 @@ export const articles: Article[] = [
         h: "Unterstützung durch StartSaldo",
         p: [],
         blocks: [
-          { type: "paragraph", text: "StartSaldo begleitet Schweizer KMU und Start-ups bei der Wahl der passenden Rechtsform, der [GmbH-Gründung](/gruendung-startups) und der anschliessenden Buchhaltung." },
-          { type: "paragraph", text: "**Sie möchten Ihre Möglichkeiten besprechen?**" },
+          { type: "paragraph", text: "Welche Rechtsform zu Ihrem Vorhaben passt, entscheiden Sie selbst. StartSaldo begleitet Schweizer KMU und Start-ups anschliessend bei der [Gründung der GmbH oder Einzelfirma](/gruendung-startups) und bei der laufenden Buchhaltung." },
+          { type: "paragraph", text: "**Sie haben sich entschieden und möchten die Gründung besprechen?**" },
           { type: "cta", label: "Kostenloses Erstgespräch vereinbaren", to: "/termin" },
         ],
       },
@@ -2630,7 +2650,7 @@ export const articles: Article[] = [
           { type: "paragraph", text: "[SECO KMU-Portal – Einzelunternehmen](https://www.kmu.admin.ch/de/rechtsform-einzelunternehmen)" },
           { type: "paragraph", text: "[SECO KMU-Portal – GmbH](https://www.kmu.admin.ch/de/rechtsform-gesellschaft-mit-beschraenkter-haftung-gmbh)" },
           { type: "paragraph", text: "[SECO KMU-Portal – Buchhaltungspflicht](https://www.kmu.admin.ch/de/buchhaltungspflicht-fuer-handelsgesellschaften)" },
-          { type: "paragraph", text: "*Stand: November 2026. Dieser Artikel dient der allgemeinen Information und ersetzt keine individuelle Beratung.*" },
+          { type: "paragraph", text: "*Stand: Dezember 2026. Dieser Artikel dient der allgemeinen Information und ersetzt keine individuelle Beratung.*" },
         ],
       },
     ],
@@ -2701,8 +2721,8 @@ export const articles: Article[] = [
           h: "Support from StartSaldo",
           p: [],
           blocks: [
-            { type: "paragraph", text: "StartSaldo supports Swiss SMEs and start-ups in choosing the right legal form, [forming a GmbH](/gruendung-startups) and organising their subsequent bookkeeping." },
-            { type: "paragraph", text: "**Would you like to discuss your options?**" },
+            { type: "paragraph", text: "You decide which legal form suits your project. StartSaldo then supports Swiss SMEs and start-ups in [forming the GmbH or sole proprietorship](/gruendung-startups) and with ongoing bookkeeping." },
+            { type: "paragraph", text: "**Have you made your decision and would like to discuss the formation?**" },
             { type: "cta", label: "Book a free initial consultation", to: "/termin" },
           ],
         },
@@ -2713,7 +2733,7 @@ export const articles: Article[] = [
             { type: "paragraph", text: "[SECO SME Portal – sole proprietorship (German)](https://www.kmu.admin.ch/de/rechtsform-einzelunternehmen)" },
             { type: "paragraph", text: "[SECO SME Portal – GmbH (German)](https://www.kmu.admin.ch/de/rechtsform-gesellschaft-mit-beschraenkter-haftung-gmbh)" },
             { type: "paragraph", text: "[SECO SME Portal – bookkeeping obligations (German)](https://www.kmu.admin.ch/de/buchhaltungspflicht-fuer-handelsgesellschaften)" },
-            { type: "paragraph", text: "*Last updated: November 2026. This article provides general information and does not replace individual advice.*" },
+            { type: "paragraph", text: "*Last updated: December 2026. This article provides general information and does not replace individual advice.*" },
           ],
         },
       ],
@@ -2739,6 +2759,27 @@ export const articles: Article[] = [
           { type: "paragraph", text: "Für die Beurteilung der MWST-Pflicht zählt nicht ausschliesslich der Umsatz in der Schweiz." },
           { type: "paragraph", text: "Auch Leistungen im Ausland können für die Umsatzgrenze relevant sein. Bestimmte von der MWST ausgenommene Leistungen werden dagegen nicht berücksichtigt." },
           { type: "paragraph", text: "**Wichtig:** Nicht jeder Umsatz zählt automatisch zur massgebenden Grenze. Die Art der erbrachten Leistungen muss berücksichtigt werden." },
+        ],
+      },
+      {
+        h: "Rechenbeispiel: So entsteht der massgebende Umsatz",
+        p: [],
+        blocks: [
+          { type: "paragraph", text: "Die fiktive Muster Design GmbH mit Sitz in der Schweiz erzielt in einem Jahr folgende Umsätze:" },
+          {
+            type: "table",
+            label: "Rechenbeispiel zum massgebenden Umsatz",
+            headers: ["Umsatz", "Betrag", "Zählt zur Umsatzgrenze?"],
+            rows: [
+              ["Gestaltungsleistungen für Kunden in der Schweiz", "CHF 70'000", "Ja"],
+              ["Gestaltungsleistungen für Unternehmen in Deutschland", "CHF 40'000", "Ja – auch Leistungen im Ausland zählen"],
+              ["Vermietung einer Wohnung (von der Steuer ausgenommen)", "CHF 15'000", "Nein"],
+              ["Massgebender Umsatz", "CHF 110'000", "Umsatzgrenze erreicht"],
+            ],
+          },
+          { type: "paragraph", text: "Mit Schweizer Kunden erzielt das Unternehmen nur CHF 70'000. Trotzdem ist die Umsatzgrenze erreicht: Massgebend sind CHF 70'000 + CHF 40'000 = CHF 110'000. Die von der Steuer ausgenommenen Mieteinnahmen bleiben unberücksichtigt." },
+          { type: "paragraph", text: "**Gegenbeispiel:** Erzielt dasselbe Unternehmen CHF 60'000 in der Schweiz und CHF 25'000 im Ausland, beträgt der massgebende Umsatz CHF 85'000. Es ist von der Steuerpflicht befreit, kann sich aber freiwillig anmelden." },
+          { type: "paragraph", text: "**Wichtig:** Dass ein Umsatz zur Umsatzgrenze zählt, bedeutet nicht automatisch, dass darauf Schweizer MWST geschuldet ist. Wie Leistungen an ausländische Kunden abgerechnet werden, hängt von der Art der Leistung und vom Ort der Leistungserbringung ab." },
         ],
       },
       {
@@ -2799,7 +2840,7 @@ export const articles: Article[] = [
         h: "Unterstützung durch StartSaldo",
         p: [],
         blocks: [
-          { type: "paragraph", text: "StartSaldo unterstützt Schweizer KMU und Start-ups bei der Prüfung der MWST-Pflicht, der Anmeldung und den laufenden [MWST-Abrechnungen](/mwst)." },
+          { type: "paragraph", text: "Dieser Ratgeber erklärt die Grundlagen der MWST-Pflicht. Wenn Sie die Abklärung, die Anmeldung oder die laufenden Abrechnungen abgeben möchten, finden Sie Leistungsumfang und Ablauf der Zusammenarbeit auf unserer Seite [MWST-Abrechnung](/mwst)." },
           { type: "paragraph", text: "**Sie möchten Ihre Mehrwertsteuersituation klären?**" },
           { type: "cta", label: "Kostenloses Erstgespräch vereinbaren", to: "/termin" },
         ],
@@ -2811,7 +2852,7 @@ export const articles: Article[] = [
           { type: "paragraph", text: "[ESTV – MWST-Steuerpflicht](https://www.estv.admin.ch/de/mwst-steuerpflicht)" },
           { type: "paragraph", text: "[ESTV – MWST-Anmeldung](https://www.estv.admin.ch/de/mwst-anmelden)" },
           { type: "paragraph", text: "[ESTV – Saldosteuersatzmethode](https://www.estv.admin.ch/de/mwst-saldosteuersaetze-pauschalsteuersaetze)" },
-          { type: "paragraph", text: "*Stand: November 2026. Dieser Artikel dient der allgemeinen Information und ersetzt keine individuelle Steuerberatung.*" },
+          { type: "paragraph", text: "*Stand: Dezember 2026. Dieser Artikel dient der allgemeinen Information und ersetzt keine individuelle Steuerberatung.*" },
         ],
       },
     ],
@@ -2832,6 +2873,27 @@ export const articles: Article[] = [
             { type: "paragraph", text: "Turnover in Switzerland is not the only factor used to assess VAT liability." },
             { type: "paragraph", text: "Supplies made abroad may also be relevant to the turnover threshold. Certain supplies exempt from VAT, on the other hand, are not included." },
             { type: "paragraph", text: "**Important:** Not all turnover automatically counts towards the relevant threshold. The type of supplies made must be taken into account." },
+          ],
+        },
+        {
+          h: "Worked example: how the relevant turnover is determined",
+          p: [],
+          blocks: [
+            { type: "paragraph", text: "The fictitious Muster Design GmbH, based in Switzerland, generates the following turnover in one year:" },
+            {
+              type: "table",
+              label: "Worked example of the relevant turnover",
+              headers: ["Turnover", "Amount", "Counts towards the threshold?"],
+              rows: [
+                ["Design services for clients in Switzerland", "CHF 70,000", "Yes"],
+                ["Design services for companies in Germany", "CHF 40,000", "Yes – supplies made abroad also count"],
+                ["Letting of a flat (exempt from tax)", "CHF 15,000", "No"],
+                ["Relevant turnover", "CHF 110,000", "Threshold reached"],
+              ],
+            },
+            { type: "paragraph", text: "The company generates only CHF 70,000 with Swiss clients. The threshold is nevertheless reached: the relevant turnover is CHF 70,000 + CHF 40,000 = CHF 110,000. The rental income exempt from tax is not taken into account." },
+            { type: "paragraph", text: "**Counter-example:** If the same company generates CHF 60,000 in Switzerland and CHF 25,000 abroad, the relevant turnover is CHF 85,000. It is exempt from VAT liability but may register voluntarily." },
+            { type: "paragraph", text: "**Important:** The fact that turnover counts towards the threshold does not automatically mean that Swiss VAT is due on it. How supplies to foreign clients are reported depends on the type of supply and the place of supply." },
           ],
         },
         {
@@ -2892,7 +2954,7 @@ export const articles: Article[] = [
           h: "Support from StartSaldo",
           p: [],
           blocks: [
-            { type: "paragraph", text: "StartSaldo supports Swiss SMEs and start-ups in assessing VAT liability, registering and preparing ongoing [VAT returns](/mwst)." },
+            { type: "paragraph", text: "This guide explains the basics of VAT liability. If you would like to hand over the assessment, registration or ongoing returns, you will find the scope of services and how we work together on our [VAT returns](/mwst) page." },
             { type: "paragraph", text: "**Would you like to clarify your VAT situation?**" },
             { type: "cta", label: "Book a free initial consultation", to: "/termin" },
           ],
@@ -2904,7 +2966,7 @@ export const articles: Article[] = [
             { type: "paragraph", text: "[FTA – VAT liability (German)](https://www.estv.admin.ch/de/mwst-steuerpflicht)" },
             { type: "paragraph", text: "[FTA – VAT registration (German)](https://www.estv.admin.ch/de/mwst-anmelden)" },
             { type: "paragraph", text: "[FTA – net tax rate method (German)](https://www.estv.admin.ch/de/mwst-saldosteuersaetze-pauschalsteuersaetze)" },
-            { type: "paragraph", text: "*Last updated: November 2026. This article provides general information and does not replace individual tax advice.*" },
+            { type: "paragraph", text: "*Last updated: December 2026. This article provides general information and does not replace individual tax advice.*" },
           ],
         },
       ],
@@ -3110,7 +3172,51 @@ export const articles: Article[] = [
 ];
 
 export type GuideLang = "de" | "en";
-export const articlesForLang = (lang: GuideLang) => articles.filter((a) => lang === "de" || a.en);
+
+/** The year-end checklist is written once (2026) and re-issued every year with the years moved on. */
+const YEAR_END_FIRST = 2026;
+export const yearEndSlug = (year: number) => `jahresende-${year}-checkliste-kmu`;
+/** Edition year of a year-end checklist, read from its German slug. */
+export const yearEndYear = (slug: string) => {
+  const year = slug.match(/^jahresende-(\d{4})-checkliste-kmu$/)?.[1];
+  return year ? Number(year) : undefined;
+};
+/** A new edition appears on 1 December; until then the previous year's edition stays current. */
+export const yearEndEdition = (now: Date = new Date()) => Math.max(YEAR_END_FIRST, now.getMonth() === 11 ? now.getFullYear() : now.getFullYear() - 1);
+
+const editions = new Map<number, Article>();
+const yearEndArticle = (year: number): Article | undefined => {
+  const template = articles.find((a) => a.slug === yearEndSlug(YEAR_END_FIRST));
+  if (!template || year === YEAR_END_FIRST) return template;
+  const cached = editions.get(year);
+  if (cached) return cached;
+  const moved = JSON.stringify(template).replace(/\b(2026|2027)\b/g, (y) => String(Number(y) - YEAR_END_FIRST + year));
+  const edition = { ...(JSON.parse(moved) as Article), date: `${year}-12-01` };
+  editions.set(year, edition);
+  return edition;
+};
+
+/** All published articles; newer year-end editions sit directly before the older ones. */
+export const allArticles = (now: Date = new Date()): Article[] => articles.flatMap((a) => {
+  if (a.slug !== yearEndSlug(YEAR_END_FIRST)) return [a];
+  const list: Article[] = [];
+  for (let year = yearEndEdition(now); year >= YEAR_END_FIRST; year--) {
+    const edition = yearEndArticle(year);
+    if (edition) list.push(edition);
+  }
+  return list;
+});
+/** Maps a stored reference to the year-end checklist onto the edition that is current today. */
+export const currentEditionSlug = (slug: string, now: Date = new Date()) => yearEndYear(slug) ? yearEndSlug(yearEndEdition(now)) : slug;
+/** The current year-end edition when the given article is an older one. */
+export const newerEdition = (a: Article, now: Date = new Date()) => {
+  const year = yearEndYear(a.slug);
+  return year && year < yearEndEdition(now) ? yearEndArticle(yearEndEdition(now)) : undefined;
+};
+
+export const articlesForLang = (lang: GuideLang, now: Date = new Date()) => allArticles(now).filter((a) => lang === "de" || a.en);
+/** Articles for the overview: older year-end editions stay reachable but are not listed. */
+export const overviewArticles = (lang: GuideLang, now: Date = new Date()) => articlesForLang(lang, now).filter((a) => !newerEdition(a, now));
 export const localize = (a: Article, lang: GuideLang) => {
   const content = lang === "en" && a.en ? a.en : a;
   return {
@@ -3127,4 +3233,4 @@ export const localize = (a: Article, lang: GuideLang) => {
     defaultNote: content.defaultNote,
   };
 };
-export const articleBySlug = (slug: string, lang: GuideLang = "de") => articles.find((a) => (a.slug === slug || (lang === "en" && a.enSlug === slug)) && (lang === "de" || a.en));
+export const articleBySlug = (slug: string, lang: GuideLang = "de", now: Date = new Date()) => allArticles(now).find((a) => (a.slug === slug || (lang === "en" && a.enSlug === slug)) && (lang === "de" || a.en));

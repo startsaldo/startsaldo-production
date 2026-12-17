@@ -4,7 +4,7 @@ import type { Lang } from "@/components/home-copy";
 import { Reveal } from "@/components/reveal";
 import { audeliaYears, servicePaths, services, type Person, type ServiceSlug } from "@/components/service-pages";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
-import { articleBySlug, localize } from "@/components/ratgeber";
+import { articleBySlug, currentEditionSlug, localize } from "@/components/ratgeber";
 import { ArticleBlocks } from "@/components/ratgeber-page";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -240,11 +240,11 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
             <p className="font-semibold text-band-foreground">{lang === "de" ? "Passend dazu im Ratgeber:" : "Related guides:"}</p>
             <ul className="mt-2 space-y-1.5">
               {relatedGuides[slug].map((g) => {
-                const a = articleBySlug(g, lang);
+                const a = articleBySlug(currentEditionSlug(g), lang);
                 if (!a) return null;
                 const l = localize(a, lang);
                 return <li key={g}>{lang === "de"
-                  ? <Link to="/ratgeber/$slug" params={{ slug: g }} className="underline-offset-4 hover:text-band-accent hover:underline">{l.title}</Link>
+                  ? <Link to="/ratgeber/$slug" params={{ slug: a.slug }} className="underline-offset-4 hover:text-band-accent hover:underline">{l.title}</Link>
                   : <Link to="/en/guides/$slug" params={{ slug: l.slug }} className="underline-offset-4 hover:text-band-accent hover:underline">{l.title}</Link>}</li>;
               })}
             </ul>

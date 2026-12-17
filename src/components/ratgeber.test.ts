@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { articleBySlug, articles, articlesForLang, localize, type ArticleContent } from "@/components/ratgeber";
+import { articleBySlug, articles, articlesForLang, currentEditionSlug, localize, newerEdition, overviewArticles, yearEndEdition, type ArticleContent } from "@/components/ratgeber";
 
 const priceSlug = "treuhaender-kosten-gmbh-schweiz";
 const priceArticle = articleBySlug(priceSlug);
@@ -197,8 +197,15 @@ describe("Treuhandkosten-Artikel", () => {
     assert.deepEqual(table.rows[1], ["Durchschnitt im untersuchten Beispiel", "CHF 2'400 pro Jahr"]);
   });
 
-  it("enthält keine separaten Frage-Zwischentitel ausserhalb eines FAQ-Bereichs", () => {
-    assert.equal(priceArticle.sections.some((section) => section.h.includes("?")), false);
+  it("führt als einzigen Frage-Zwischentitel die Verrechnung bei StartSaldo", () => {
+    assert.deepEqual(priceArticle.sections.filter((section) => section.h.includes("?")).map((section) => section.h), ["Wie werden Buchhaltungsdienstleistungen bei StartSaldo verrechnet?"]);
+  });
+
+  it("nennt Stundenaufwand oder Angebot, keine Lizenzkosten und jederzeitige Kündigung in beiden Sprachen", () => {
+    const de = JSON.stringify(priceArticle.sections.find((section) => section.h.includes("verrechnet")));
+    for (const text of ["tatsächlichen Stundenaufwand", "individuelles Angebot", "keine zusätzlichen Lizenzkosten", "auf unbestimmte Zeit", "jederzeit gekündigt", "kostenlosen Erstgespräch"]) assert.ok(de.includes(text), text);
+    const en = JSON.stringify(priceArticle.en?.sections.find((section) => section.h === "How does StartSaldo charge for accounting services?"));
+    for (const text of ["actual hours worked", "individual quote", "no additional licence costs", "indefinite period", "terminated at any time", "free initial consultation"]) assert.ok(en.includes(text), text);
   });
 
   it("erscheint mit der freigegebenen englischen Fassung und denselben Richtwerten", () => {
@@ -238,5 +245,70 @@ describe("Ratgeber Lohnbuchhaltung auslagern", () => {
   });
   it("hält die Arbeitgeberverantwortung fest", () => {
     assert.ok(JSON.stringify(payroll?.sections).includes("entbindet den Arbeitgeber nicht von seiner Verantwortung"));
+  });
+});
+
+describe("Jährliche Ausgabe der Jahresend-Checkliste", () => {
+  const dec2027 = new Date(2027, 11, 1);
+
+  it("wechselt am 1. Dezember auf die Ausgabe des laufenden Jahres", () => {
+    assert.equal(yearEndEdition(new Date(2026, 11, 17)), 2026);
+    assert.equal(yearEndEdition(new Date(2027, 10, 30)), 2026);
+    assert.equal(yearEndEdition(dec2027), 2027);
+    assert.equal(yearEndEdition(new Date(2028, 5, 1)), 2027);
+  });
+
+  it("ergänzt die neue Ausgabe mit fortgeschriebenen Jahren und behält die frühere", () => {
+    assert.equal(articlesForLang("de", dec2027).length, 11);
+    const next = articleBySlug("jahresende-2027-checkliste-kmu", "de", dec2027);
+    assert.ok(next);
+    assert.equal(next.title, "Jahresende 2027: 7 Dinge, die Schweizer KMU jetzt prüfen sollten");
+    assert.equal(next.date, "2027-12-01");
+    assert.ok(JSON.stringify(next.sections).includes("30. Januar 2028"));
+    assert.ok(!JSON.stringify(next).includes("2026"));
+    assert.equal(articleBySlug("year-end-2027-checklist-smes", "en", dec2027), next);
+    assert.ok(JSON.stringify(next.en?.sections).includes("30 January 2028"));
+    assert.ok(articleBySlug(yearEndSlug, "de", dec2027));
+    assert.equal(articleBySlug("jahresende-2027-checkliste-kmu", "de", new Date(2027, 10, 30)), undefined);
+  });
+
+  it("listet nur die aktuelle Ausgabe und verweist von der früheren darauf", () => {
+    const listed = overviewArticles("de", dec2027).map((article) => article.slug);
+    assert.equal(listed.length, 10);
+    assert.ok(listed.includes("jahresende-2027-checkliste-kmu"));
+    assert.ok(!listed.includes(yearEndSlug));
+    assert.equal(newerEdition(yearEndArticle, dec2027)?.slug, "jahresende-2027-checkliste-kmu");
+    assert.equal(newerEdition(yearEndArticle, new Date(2026, 11, 17)), undefined);
+    assert.equal(currentEditionSlug(yearEndSlug, dec2027), "jahresende-2027-checkliste-kmu");
+    assert.equal(currentEditionSlug(priceSlug, dec2027), priceSlug);
+  });
+});
+
+describe("Inhaltliche Vorgaben der Betreiberin", () => {
+  it("erwähnt steueroptimierende Buchungen im Auslagerungs-Ratgeber in beiden Sprachen", () => {
+    assert.ok(JSON.stringify(outsourcingArticle.sections).includes("mehr Steuern als nötig"));
+    assert.ok(JSON.stringify(outsourcingArticle.en?.sections).includes("more tax than necessary"));
+  });
+
+  it("überlässt die Wahl der Rechtsform dem Kunden", () => {
+    const article = articleBySlug("gmbh-oder-einzelfirma");
+    assert.ok(article);
+    const text = JSON.stringify(article);
+    assert.ok(text.includes("entscheiden Sie selbst"));
+    assert.ok(text.includes("You decide which legal form"));
+    assert.ok(!text.includes("bei der Wahl der passenden Rechtsform"));
+    assert.ok(!text.includes("in choosing the right legal form"));
+  });
+
+  it("rechnet im MWST-Ratgeber In- und Auslandumsatz zusammen und lässt ausgenommene Umsätze weg", () => {
+    const article = articleBySlug("mwst-pflicht-schweiz");
+    assert.ok(article);
+    for (const [content, amounts] of [[article, ["CHF 70'000", "CHF 40'000", "CHF 15'000", "CHF 110'000"]], [article.en, ["CHF 70,000", "CHF 40,000", "CHF 15,000", "CHF 110,000"]]] as const) {
+      const table = content?.sections.flatMap((section) => section.blocks ?? []).find((block) => block.type === "table");
+      assert.ok(table && table.type === "table");
+      assert.deepEqual(table.rows.map((row) => row[1]), amounts);
+      const value = (text: string) => Number(text.replace(/\D/g, ""));
+      assert.equal(value(amounts[0]) + value(amounts[1]), value(amounts[3]));
+    }
   });
 });

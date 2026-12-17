@@ -6,7 +6,7 @@ import { Reveal } from "@/components/reveal";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
-import { articleBySlug, articlesForLang, localize, type Article, type ArticleBlock, type GuideLang } from "@/components/ratgeber";
+import { articleBySlug, newerEdition, overviewArticles, localize, yearEndSlug, yearEndYear, type Article, type ArticleBlock, type GuideLang } from "@/components/ratgeber";
 import { softHyphenate } from "@/lib/hyphenate";
 import audeliaPhoto from "@/assets/audelia-photo.webp";
 import sarahPhoto from "@/assets/sarah-photo.webp";
@@ -95,7 +95,7 @@ export function RatgeberIndex({ lang }: { lang: GuideLang }) {
       </section>
       <section aria-label={ic.articles} className="section-pad bg-sage-soft">
         <div className="section-shell grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {articlesForLang(lang).map((raw, i) => {
+          {overviewArticles(lang).map((raw, i) => {
             const a = localize(raw, lang);
             const cls = "flex h-full flex-col rounded-[20px] bg-card p-6 transition-colors hover:bg-sage md:rounded-[24px] md:p-8";
             const inner = (<>
@@ -267,6 +267,9 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
   const c = t[lang];
   const a = localize(article, lang);
   const date = new Date(a.date).toLocaleDateString(c.locale, { day: "numeric", month: "long", year: "numeric" });
+  const newer = newerEdition(article);
+  const newerLocal = newer ? localize(newer, lang) : undefined;
+  const related = relatedServices[yearEndYear(article.slug) ? yearEndSlug(2026) : article.slug] ?? [];
   const altTo = lang === "de" ? (article.en ? `/en/guides/${localize(article, "en").slug}` : "/en/guides") : `/ratgeber/${article.slug}`;
   return (
     <main className="bg-background text-foreground">
@@ -284,6 +287,14 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
       </section>
       <article className="section-pad bg-card">
         <div className="section-shell max-w-[720px] space-y-10">
+          {newerLocal && (
+            <p className="rounded-[20px] bg-sage-soft p-5 text-[15px] leading-6 text-foreground/85 md:rounded-[24px] md:p-6">
+              {lang === "de" ? "Dies ist eine frühere Ausgabe. Zur aktuellen Checkliste: " : "This is an earlier edition. Go to the current checklist: "}
+              {lang === "de"
+                ? <Link to="/ratgeber/$slug" params={{ slug: newerLocal.slug }} className={contentLinkClass}>{newerLocal.title}</Link>
+                : <Link to="/en/guides/$slug" params={{ slug: newerLocal.slug }} className={contentLinkClass}>{newerLocal.title}</Link>}
+            </p>
+          )}
           <Reveal><section aria-labelledby="article-summary" className="rounded-[20px] border border-border bg-sage-soft p-5 md:rounded-[24px] md:p-7">
             <h2 id="article-summary" className="text-xs font-semibold uppercase tracking-wide text-primary">{c.summary}</h2>
             <div className="mt-3 space-y-4">{a.lead.map((p) => <p key={p} className="text-[16px] leading-7 text-foreground/85 md:text-[17px]"><InlineText text={p} lang={lang} /></p>)}</div>
@@ -300,11 +311,11 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
             );
           })}
           {a.defaultNote !== false && <Reveal><p className="text-sm text-muted-foreground">{c.note}</p></Reveal>}
-          {(relatedServices[article.slug] ?? []).length > 0 && (
+          {related.length > 0 && (
             <Reveal><nav aria-label={lang === "de" ? "Passende Leistungen" : "Related services"} className="border-t border-border pt-6 text-[15px]">
               <p className="font-semibold">{lang === "de" ? "Passende Leistungen von StartSaldo:" : "Related StartSaldo services:"}</p>
               <ul className="mt-2 space-y-1.5">
-                {(relatedServices[article.slug] ?? []).map((sv) => <li key={sv}><Link to={servicePaths[sv][lang]} className="text-primary underline-offset-4 hover:underline">{services[sv][lang].menu}</Link></li>)}
+                {related.map((sv) => <li key={sv}><Link to={servicePaths[sv][lang]} className="text-primary underline-offset-4 hover:underline">{services[sv][lang].menu}</Link></li>)}
               </ul>
             </nav></Reveal>
           )}
