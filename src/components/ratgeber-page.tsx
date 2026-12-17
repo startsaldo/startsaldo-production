@@ -6,7 +6,8 @@ import { Reveal } from "@/components/reveal";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
-import { articleBySlug, newerEdition, overviewArticles, localize, yearEndSlug, yearEndYear, type Article, type ArticleBlock, type GuideLang } from "@/components/ratgeber";
+import { aboutPaths } from "@/components/about-copy";
+import { articleAuthor, articleBySlug, guideAuthors, newerEdition, overviewArticles, localize, yearEndSlug, yearEndYear, type Article, type ArticleBlock, type GuideLang } from "@/components/ratgeber";
 import { softHyphenate } from "@/lib/hyphenate";
 import audeliaPhoto from "@/assets/audelia-photo.webp";
 import sarahPhoto from "@/assets/sarah-photo.webp";
@@ -263,6 +264,8 @@ export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: Artic
   );
 }
 
+const authorPhotos = { audelia: audeliaPhoto, sarah: sarahPhoto, daniel: danielPhoto };
+
 export function RatgeberArticle({ article, lang }: { article: Article; lang: GuideLang }) {
   const c = t[lang];
   const a = localize(article, lang);
@@ -270,6 +273,8 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
   const newer = newerEdition(article);
   const newerLocal = newer ? localize(newer, lang) : undefined;
   const related = relatedServices[yearEndYear(article.slug) ? yearEndSlug(2026) : article.slug] ?? [];
+  const authorId = articleAuthor(article);
+  const author = guideAuthors[authorId];
   const altTo = lang === "de" ? (article.en ? `/en/guides/${localize(article, "en").slug}` : "/en/guides") : `/ratgeber/${article.slug}`;
   return (
     <main className="bg-background text-foreground">
@@ -311,6 +316,17 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
             );
           })}
           {a.defaultNote !== false && <Reveal><p className="text-sm text-muted-foreground">{c.note}</p></Reveal>}
+          <Reveal><aside aria-labelledby="article-author" className="grid grid-cols-[72px_minmax(0,1fr)] gap-x-4 gap-y-3 rounded-[20px] bg-sage-soft p-5 sm:grid-cols-[104px_minmax(0,1fr)] sm:gap-x-6 md:rounded-[24px] md:p-7">
+            <img src={authorPhotos[authorId]} alt={author.fullName} width={1145} height={1374} loading="lazy" decoding="async" className="aspect-square w-full self-start rounded-[12px] object-cover object-top md:rounded-[16px]" />
+            <div className="min-w-0 self-center sm:self-start">
+              <p className="text-xs font-semibold uppercase tracking-wide text-primary">{author[lang].label}</p>
+              <h2 id="article-author" className="mt-1.5 text-[18px] font-semibold leading-snug md:text-[20px]">{author.name} – {author[lang].field}</h2>
+            </div>
+            <div className="col-span-2 sm:col-span-1 sm:col-start-2">
+              <p className="text-[15px] leading-6 text-foreground/85">{author[lang].text}</p>
+              <Link to={aboutPaths[lang]} hash={authorId} className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline">{author[lang].more}<ArrowRight aria-hidden="true" className="size-4 shrink-0" /></Link>
+            </div>
+          </aside></Reveal>
           {related.length > 0 && (
             <Reveal><nav aria-label={lang === "de" ? "Passende Leistungen" : "Related services"} className="border-t border-border pt-6 text-[15px]">
               <p className="font-semibold">{lang === "de" ? "Passende Leistungen von StartSaldo:" : "Related StartSaldo services:"}</p>

@@ -29,7 +29,37 @@ export type Article = ArticleContent & {
   enSlug?: string;
   date: string;
   en?: ArticleContent;
+  /** Overrides the author derived from the category. */
+  author?: GuideAuthorId;
 };
+
+export type GuideAuthorId = "audelia" | "sarah" | "daniel";
+
+/** Author profiles shown below each article; texts supplied by the owner. */
+export const guideAuthors: Record<GuideAuthorId, { name: string; fullName: string; de: { label: string; field: string; text: string; more: string }; en: { label: string; field: string; text: string; more: string } }> = {
+  audelia: {
+    name: "Audelia",
+    fullName: "Audelia Babbev-Pittet",
+    de: { label: "Autorin", field: "Finanzbuchhaltung & Firmengründungen", text: "Audelia hat Freude daran, Ordnung in Zahlen zu bringen und Unternehmerinnen und Unternehmer bei ihren buchhalterischen Fragen persönlich zu begleiten.", more: "Mehr über Audelia" },
+    en: { label: "Author", field: "Financial Accounting & Company Formation", text: "Audelia enjoys bringing order to numbers and personally supporting business owners with their accounting questions.", more: "Learn more about Audelia" },
+  },
+  sarah: {
+    name: "Sarah",
+    fullName: "Sarah Mogel",
+    de: { label: "Autorin", field: "Lohnbuchhaltung & Sozialversicherungen", text: "Sarah bringt Berufserfahrung seit 2002 mit und gibt ihr Fachwissen rund um Löhne, Sozialversicherungen und Vorsorge gerne weiter.", more: "Mehr über Sarah" },
+    en: { label: "Author", field: "Payroll & Social Security", text: "With professional experience dating back to 2002, Sarah enjoys sharing her knowledge of payroll, social security and pension provision.", more: "Learn more about Sarah" },
+  },
+  daniel: {
+    name: "Daniel",
+    fullName: "Daniel Babbev",
+    de: { label: "Autor", field: "Digitalisierung & Kryptowährungen", text: "Daniel begeistert sich für Technologien, digitale Lösungen und Kryptowährungen. Als Unternehmer kennt er auch die Herausforderungen der Selbstständigkeit.", more: "Mehr über Daniel" },
+    en: { label: "Author", field: "Digitalisation & Cryptocurrencies", text: "Daniel is passionate about technology, digital solutions and cryptocurrencies. As an entrepreneur himself, he understands the challenges of running a business.", more: "Learn more about Daniel" },
+  },
+};
+
+/** Payroll guides are Sarah's, crypto guides Daniel's, everything else Audelia's. */
+export const articleAuthor = (a: Pick<Article, "category" | "author">): GuideAuthorId =>
+  a.author ?? (/krypto|crypto/i.test(a.category) ? "daniel" : /lohn|payroll/i.test(a.category) ? "sarah" : "audelia");
 
 export const articles: Article[] = [
 {

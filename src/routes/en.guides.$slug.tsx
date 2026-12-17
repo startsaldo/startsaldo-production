@@ -1,6 +1,7 @@
 import { createFileRoute, notFound, redirect } from "@tanstack/react-router";
 import { RatgeberArticle } from "@/components/ratgeber-page";
-import { articleBySlug, localize } from "@/components/ratgeber";
+import { aboutPaths } from "@/components/about-copy";
+import { articleAuthor, articleBySlug, guideAuthors, localize } from "@/components/ratgeber";
 import { SITE } from "@/components/service-pages";
 
 export const Route = createFileRoute("/en/guides/$slug")({
@@ -36,7 +37,7 @@ export const Route = createFileRoute("/en/guides/$slug")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
-            { "@type": "Article", headline: a.title, description: a.desc, datePublished: a.date, dateModified: a.date, inLanguage: "en", mainEntityOfPage: url, author: { "@type": "Organization", name: "StartSaldo", url: SITE + "/" }, publisher: { "@type": "Organization", name: "StartSaldo", url: SITE + "/" } },
+            { "@type": "Article", headline: a.title, description: a.desc, datePublished: a.date, dateModified: a.date, inLanguage: "en", mainEntityOfPage: url, author: { "@type": "Person", name: guideAuthors[articleAuthor(raw)].fullName, url: SITE + aboutPaths.en }, publisher: { "@type": "Organization", name: "StartSaldo", url: SITE + "/" } },
             { "@type": "BreadcrumbList", itemListElement: [
               { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/en" },
               { "@type": "ListItem", position: 2, name: "Guides", item: SITE + "/en/guides" },

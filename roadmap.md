@@ -147,3 +147,6 @@
 
 - [x] Themenkästen Luzern, Aargau und Basel DE/EN: kurze Erklärungen und Aufgaben-Aufzählungen; Fachinhalte, Quellen und SEO-Angaben erhalten. Alle sechs Seiten am Computer und auf dem Handy geprüft; 74 Tests bestehen.
 - [ ] Überarbeitete Themenkästen auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Autorenprofil unter jedem Ratgeber DE/EN (Audelia; Lohn: Sarah; Krypto: Daniel) mit Link zur Person auf «Über uns»; Übersichtskarten auf Wunsch unverändert.
+- [ ] Autorenprofile auf Vercel veröffentlichen – externer Deployment-Workflow.

@@ -10,9 +10,9 @@ import sarahPhoto from "@/assets/sarah-photo.webp";
 import danielPhoto from "@/assets/daniel-photo.webp";
 
 const portraits = [
-  { name: "Audelia Babbev-Pittet", photo: audeliaPhoto, email: "audelia@startsaldo.ch" },
-  { name: "Sarah Mogel", photo: sarahPhoto, email: "sarah@startsaldo.ch" },
-  { name: "Daniel Babbev", photo: danielPhoto, email: "daniel@startsaldo.ch" },
+  { id: "audelia", name: "Audelia Babbev-Pittet", photo: audeliaPhoto, email: "audelia@startsaldo.ch" },
+  { id: "sarah", name: "Sarah Mogel", photo: sarahPhoto, email: "sarah@startsaldo.ch" },
+  { id: "daniel", name: "Daniel Babbev", photo: danielPhoto, email: "daniel@startsaldo.ch" },
 ];
 
 export function AboutPage({ lang }: { lang: Lang }) {
@@ -40,7 +40,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
             {portraits.map((person, i) => {
               const bio = t.people[i];
               if (!bio) return null;
-              return <Reveal key={person.name} delay={i * 80}><article className="overflow-hidden rounded-[20px] bg-card md:rounded-[24px]">
+              return <Reveal key={person.name} delay={i * 80}><article id={person.id} className="scroll-mt-20 overflow-hidden rounded-[20px] bg-card min-[860px]:scroll-mt-[94px] md:rounded-[24px]">
                 <img src={person.photo} alt={person.name} loading="lazy" decoding="async" className="aspect-square w-full object-cover object-top" />
                 <div className="p-6 md:p-8"><h3 className="text-[25px] font-semibold">{person.name}</h3><p className="mt-2 font-semibold text-primary">{bio.role}</p>
                   <div className="mt-5 space-y-4 leading-7 text-muted-foreground">

@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { articleBySlug, articles, articlesForLang, currentEditionSlug, localize, newerEdition, overviewArticles, yearEndEdition, type ArticleContent } from "@/components/ratgeber";
+import { allArticles, articleAuthor, articleBySlug, articles, articlesForLang, currentEditionSlug, localize, newerEdition, overviewArticles, yearEndEdition, type ArticleContent } from "@/components/ratgeber";
 
 const priceSlug = "treuhaender-kosten-gmbh-schweiz";
 const priceArticle = articleBySlug(priceSlug);
@@ -310,5 +310,14 @@ describe("Inhaltliche Vorgaben der Betreiberin", () => {
       const value = (text: string) => Number(text.replace(/\D/g, ""));
       assert.equal(value(amounts[0]) + value(amounts[1]), value(amounts[3]));
     }
+  });
+
+  it("nennt Audelia als Autorin, ausser Sarah bei Lohn und Daniel bei Krypto", () => {
+    for (const article of allArticles()) {
+      assert.equal(articleAuthor(article), article.slug === "lohnbuchhaltung-auslagern-kleinunternehmen" ? "sarah" : "audelia", article.slug);
+    }
+    assert.equal(articleAuthor({ category: "Krypto-Buchhaltung" }), "daniel");
+    assert.equal(articleAuthor({ category: "Lohnbuchhaltung" }), "sarah");
+    assert.equal(articleAuthor({ category: "Steuern & MWST" }), "audelia");
   });
 });
