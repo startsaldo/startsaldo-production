@@ -35,7 +35,7 @@ export type ServiceCopy = {
   faqTitle: string;
   faq: [string, string][];
   faqGuide?: { question: string; slug: string; label: string };
-  faqDetails?: Record<string, { table?: { headers: [string, string]; rows: [string, string][] }; items?: string[]; guides?: { slug: string; label: string }[] }>;
+  faqDetails?: Record<string, { table?: { headers: [string, string]; rows: [string, string][] }; items?: string[]; guides?: { slug: string; label: string }[]; serviceLinks?: { slug: ServiceSlug; label: string }[] }>;
   faqSources?: { label: string; href: string }[];
   endTitle: string;
   endSub: string;
@@ -118,7 +118,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Sie haben eine feste Ansprechpartnerin, die Ihre Zahlen kennt, Fragen verständlich beantwortet und den Austausch von Belegen so einfach wie möglich macht.",
+      personText: "Audelia ist Sachbearbeiterin Rechnungswesen und bringt {audeliaYears} Jahre Erfahrung im Finanz- und Kryptosektor mit. Sie haben eine feste Ansprechpartnerin, die Ihre Zahlen kennt, Fragen verständlich beantwortet und den Austausch von Belegen so einfach wie möglich macht.",
       faqTitle: "Häufige Fragen zur Finanzbuchhaltung",
       faq: [
         ["Wie übermittle ich meine Belege?", "Verschlüsselt über Proton – wir richten Ihnen den Zugang im Erstgespräch ein."],
@@ -143,7 +143,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "You have one fixed contact person who knows your figures, answers questions clearly and makes exchanging receipts as easy as possible.",
+      personText: "Audelia is a trained accounting clerk with {audeliaYears} years of experience in finance and crypto. You have one fixed contact person who knows your figures, answers questions clearly and makes exchanging receipts as easy as possible.",
       faqTitle: "Frequently asked questions on accounting",
       faq: [
         ["How do I send my receipts?", "Encrypted via Proton – we set up your access in the initial meeting."],
@@ -164,6 +164,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       faq: payrollCopy.de.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
       faqGuide: { question: "Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", slug: "lohnbuchhaltung-auslagern-kleinunternehmen", label: "Ratgeber: Lohnbuchhaltung auslagern" },
+      faqDetails: { "Übernehmen Sie auch die Finanzbuchhaltung?": { serviceLinks: [{ slug: "finanzbuchhaltung", label: "Mehr zur Finanzbuchhaltung" }] } },
       metaTitle: "Lohnbuchhaltung für Schweizer KMU & Kleinbetriebe | StartSaldo",
       metaDesc: "Externe Lohnbuchhaltung für Kleinunternehmen, KMU und Start-ups: Lohnabrechnung, Sozialversicherungen, Quellensteuer und Lohnausweise. Persönlich betreut.",
     },
@@ -175,6 +176,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       faq: payrollCopy.en.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
       faqGuide: { question: "Is payroll outsourcing worthwhile for small businesses?", slug: "lohnbuchhaltung-auslagern-kleinunternehmen", label: "Guide: Payroll outsourcing in Switzerland" },
+      faqDetails: { "Do you also do financial accounting?": { serviceLinks: [{ slug: "finanzbuchhaltung", label: "More about financial accounting" }] } },
       metaTitle: "Swiss payroll outsourcing for SMEs and start-ups | StartSaldo",
       metaDesc: "Outsource your Swiss payroll: monthly payslips, social insurance, withholding tax and salary certificates for SMEs and start-ups. Handled personally.",
     },
@@ -194,7 +196,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Bei MWST-Fragen müssen Sie nicht lange suchen: Ihre Ansprechpartnerin kennt Ihre Buchhaltung und sorgt dafür, dass die Abrechnung stimmt.",
+      personText: "Audelia ist Sachbearbeiterin Rechnungswesen mit {audeliaYears} Jahren Erfahrung im Finanzsektor. Bei MWST-Fragen müssen Sie nicht lange suchen: Ihre Ansprechpartnerin kennt Ihre Buchhaltung und sorgt dafür, dass die Abrechnung stimmt.",
       faqTitle: "Häufige Fragen zur MWST",
       faq: [
         ["Wann wird ein Unternehmen mehrwertsteuerpflichtig?", "Schweizer Unternehmen werden grundsätzlich ab einem massgebenden weltweiten Jahresumsatz von CHF 100'000 mehrwertsteuerpflichtig.\n\nDabei zählen nicht nur steuerbare Umsätze in der Schweiz, sondern auch steuerbefreite Leistungen wie Warenexporte sowie Auslandumsätze, die bei einer Erbringung in der Schweiz steuerbar wären.\n\nVon der Steuer ausgenommene Leistungen sowie Nicht-Entgelte, beispielsweise Spenden oder Subventionen, werden bei der Berechnung der Umsatzgrenze grundsätzlich nicht berücksichtigt."],
@@ -226,7 +228,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "You don't have to search long for answers on VAT: your contact person knows your accounts and makes sure the return is correct.",
+      personText: "Audelia is a trained accounting clerk with {audeliaYears} years of experience in the financial sector. You don't have to search long for answers on VAT: your contact person knows your accounts and makes sure the return is correct.",
       faqTitle: "Frequently asked questions on VAT",
       faq: [
         ["When does a company become liable for VAT?", "Swiss companies generally become liable for VAT once their relevant worldwide annual turnover reaches CHF 100,000.\n\nThis includes not only taxable turnover in Switzerland, but also tax-exempt supplies such as exports of goods and turnover abroad that would be taxable if the supplies were made in Switzerland.\n\nSupplies excluded from VAT and amounts received that are not consideration for a supply, such as donations or subsidies, are generally not included when calculating the turnover threshold."],
@@ -259,13 +261,14 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Weil wir Ihre Buchhaltung kennen, wird die Steuererklärung kein Extraprojekt. Sie erhalten eine klare Liste, was wir von Ihnen brauchen – den Rest erledigen wir.",
+      personText: "Audelia ist Sachbearbeiterin Rechnungswesen mit {audeliaYears} Jahren Erfahrung im Finanzbereich. Weil wir Ihre Buchhaltung kennen, wird die Steuererklärung kein Extraprojekt. Sie erhalten eine klare Liste, was wir von Ihnen brauchen – den Rest erledigen wir.",
       faqTitle: "Häufige Fragen zur Steuererklärung",
       faq: [
         ["Welche Unterlagen brauchen Sie?", "Das hängt von Ihrer Situation ab. Sie erhalten von uns eine übersichtliche Liste."],
         ["Was, wenn die Frist knapp wird?", "Wir kümmern uns bei Bedarf um eine Fristerstreckung bei der Steuerbehörde."],
         ["Machen Sie die Steuererklärung auch ohne Buchhaltung?", "Sprechen Sie uns darauf an – wir klären im Erstgespräch, was in Ihrem Fall möglich ist."],
         ["Was gilt für Einzelunternehmen?", "Ein Einzelunternehmen ist keine eigene steuerpflichtige Person: Das Geschäftsergebnis fliesst in Ihre persönliche Steuererklärung ein. Wir bereiten die geschäftlichen Zahlen dafür vollständig auf."],
+        ["Erstellen Sie auch private Steuererklärungen?", "Ja, für Inhaber von Einzelfirmen erstellen wir die Steuererklärung einschliesslich der privaten Angaben, da das Geschäftsergebnis direkt in die persönliche Steuererklärung einfliesst."],
       ],
       endTitle: "Die nächste Steuererklärung abgeben?",
       endSub: "Wir besprechen in einem kostenlosen und unverbindlichen Gespräch, was Sie brauchen.",
@@ -285,13 +288,14 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "Because we know your accounts, the tax return is not an extra project. You get a clear list of what we need from you – we do the rest.",
+      personText: "Audelia is a trained accounting clerk with {audeliaYears} years of experience in finance. Because we know your accounts, the tax return is not an extra project. You get a clear list of what we need from you – we do the rest.",
       faqTitle: "Frequently asked questions on taxes",
       faq: [
         ["Which documents do you need?", "That depends on your situation. We give you a clear list."],
         ["What if the deadline is close?", "If needed, we request a deadline extension from the tax office."],
         ["Do you do tax returns without accounting?", "Just ask us – in the initial meeting we clarify what is possible in your case."],
         ["What applies to sole proprietorships?", "A sole proprietorship is not a separate taxable entity: the business result flows into your personal tax return. We prepare the business figures for it in full."],
+        ["Do you also prepare personal tax returns?", "Yes, for sole proprietors we prepare the tax return including personal details, as the business result flows directly into the personal tax return."],
       ],
       endTitle: "Hand over your next tax return?",
       endSub: "Let's discuss what you need in a free, no-obligation conversation.",
@@ -313,7 +317,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Wir erklären Ihnen Ihren Abschluss in verständlichen Worten – damit Sie wissen, wo Ihr Unternehmen steht.",
+      personText: "Audelia (Sachbearbeiterin Rechnungswesen, seit 2015 im Finanzsektor) und Sarah (seit August 2002 in der Lohn- und Finanzbuchhaltung) erklären Ihnen Ihren Abschluss in verständlichen Worten – damit Sie wissen, wo Ihr Unternehmen steht.",
       faqTitle: "Häufige Fragen zum Jahresabschluss",
       faq: [
         ["Bis wann muss der Jahresabschluss fertig sein?", "Die Jahresrechnung einer GmbH oder AG muss innert sechs Monaten nach Geschäftsjahresende der General- bzw. Gesellschafterversammlung vorgelegt werden. Wir planen die Arbeiten rechtzeitig mit Ihnen."],
@@ -338,7 +342,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "We explain your annual accounts in plain words – so you know where your business stands.",
+      personText: "Audelia (accounting clerk, in the financial sector since 2015) and Sarah (in payroll and financial accounting since August 2002) explain your annual accounts in plain words – so you know where your business stands.",
       faqTitle: "Frequently asked questions on annual accounts",
       faq: [
         ["When must the annual accounts be ready?", "The accounts of a GmbH or AG must be presented to the general meeting (AG) or shareholders' meeting (GmbH) within six months of the financial year end. We plan the work with you in good time."],
@@ -512,7 +516,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         ["Laufende Betreuung", "Auch nach der Gründung unterstützen wir Sie gerne bei Ihrer Buchhaltung, den Sozialversicherungen und den Steuern."],
       ],
       people: ["audelia"],
-      personText: "Gerade am Anfang gibt es viele Fragen. Wir nehmen uns Zeit und sorgen dafür, dass Ihre Buchhaltung von Beginn an stimmt.",
+      personText: "Gerade am Anfang gibt es viele Fragen. Mit Audelias Erfahrung im Finanzsektor seit 2015 und Sarahs Berufserfahrung in der Lohn- und Finanzbuchhaltung seit August 2002 sorgen wir dafür, dass Ihre Buchhaltung von Beginn an stimmt.",
       faqTitle: "Häufige Fragen zur Firmengründung",
       faq: [
         ["Was kostet eine Firmengründung in der Schweiz?", "Die Beträge dienen der Orientierung und verstehen sich exklusive unseres Honorars für die Gründungsbegleitung, welches nach Aufwand verrechnet wird.\n\nEine detaillierte Kostenübersicht finden Sie in unseren Ratgebern Einzelfirma gründen in der Schweiz und GmbH gründen in der Schweiz."],
@@ -583,7 +587,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         ["Ongoing support", "Once your business is established, we are happy to continue supporting you with accounting, social insurance and taxes."],
       ],
       people: ["audelia"],
-      personText: "There are many questions at the beginning. We take our time and make sure your accounting is right from the start.",
+      personText: "There are many questions at the beginning. With Audelia’s experience in the financial sector since 2015 and Sarah’s experience in payroll and financial accounting since August 2002, we make sure your accounting is right from the start.",
       faqTitle: "Frequently asked questions about business formation",
       faq: [
         ["How much does it cost to set up a business in Switzerland?", "These amounts are indicative and exclude our business formation support fees, which are based on the actual time required.\n\nFor a detailed breakdown of costs, please refer to our guides Setting Up a Sole Proprietorship in Switzerland and Setting Up a GmbH in Switzerland."],

@@ -1,19 +1,19 @@
 export const payrollCopy = {
   de: {
     title: "Lohnbuchhaltung für Schweizer KMU und Start-ups",
-    titleAccent: "Pünktlich, korrekt und persönlich.",
-    sub: "Externe Lohnbuchhaltung für Kleinunternehmen und wachsende Teams – von der monatlichen Lohnabrechnung bis zum Lohnausweis Ende Jahr.",
+    titleAccent: "Einfach, pünktlich und zuverlässig.",
+    sub: "Externe Lohnbuchhaltung – für eine Person oder mehrere Mitarbeiter, von der monatlichen Lohnabrechnung bis zum Lohnausweis Ende Jahr.",
     cta: "Kostenloses Erstgespräch",
     ctaContact: "Kontakt aufnehmen",
     blocksTitle: "Externe Lohnbuchhaltung: Was wir für Sie übernehmen",
     blocks: [
       {
-        title: "Monatliche Lohnabrechnung",
+        title: "Löhne und Personaladministration",
         items: ["Monats- und Stundenlöhne", "Zulagen, Spesen und Zuschläge", "Quellensteuer-Abrechnung", "Zahlungsdatei für Ihr E-Banking"],
       },
       {
         title: "Ein- und Austritte von Mitarbeitenden",
-        items: ["An- und Abmeldungen bei der zuständigen Ausgleichskasse", "Pensionskasse (BVG), Unfall- (UVG) und Krankentaggeldversicherung (KTG)", "Quellensteuer-Mutationen", "Arbeitgeberbescheinigungen"],
+        items: ["An- und Abmeldungen bei der zuständigen Ausgleichskasse", "Pensionskasse (BVG), Unfall- (UVG) und Krankentaggeldversicherung (KTG)", "Quellensteuer-Mutationen", "Arbeitgeberbescheinigungen", "Zwischen- und Arbeitszeugnisse"],
       },
       {
         title: "Sozialversicherungen",
@@ -34,7 +34,7 @@ export const payrollCopy = {
     personTitle: "Ihre Ansprechpartnerin",
     personName: "Sarah Mogel",
     personRole: "Gründerin & Spezialistin für Payroll und Sozialversicherungen",
-    personText: "Bei uns landen Sie nicht in einer Warteschlange. Sie haben eine feste Ansprechpartnerin, die Ihren Betrieb kennt und Ihre Fragen zu Löhnen und Sozialversicherungen verständlich beantwortet.",
+    personText: "Sarah arbeitet seit August 2002 in der Lohn- und Finanzbuchhaltung und verfügt über die Aus- und Weiterbildungen als Sachbearbeiterin Rechnungswesen, Payroll-Spezialistin, Fachfrau Vorsorge sowie Fachfrau Finanz- und Rechnungswesen. Bei uns landen Sie nicht in einer Warteschlange – Sie haben eine feste Ansprechpartnerin, die Ihren Betrieb kennt und Ihre Fragen zu Löhnen und Sozialversicherungen verständlich beantwortet.",
     faqTitle: "Häufige Fragen zur Lohnbuchhaltung",
     faq: [
       ["Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", "Ja. Die Auslagerung kann sich bereits ab dem ersten Mitarbeitenden lohnen. Gerade bei wenigen Mitarbeitenden ist der Aufwand für Sozialversicherungen, Quellensteuer und Lohnausweise im Verhältnis gross. Wir nehmen Ihnen diese Arbeit ab."],
@@ -48,19 +48,19 @@ export const payrollCopy = {
   },
   en: {
     title: "Payroll for Swiss SMEs and start-ups",
-    titleAccent: "On time, accurate and personal.",
-    sub: "Payroll outsourcing for small businesses and growing teams in Switzerland – from the monthly payslip to the annual salary certificate.",
+    titleAccent: "Simple, punctual and reliable.",
+    sub: "External payroll accounting – for one person or multiple employees, from monthly payslips to annual salary certificates.",
     cta: "Free initial consultation",
     ctaContact: "Get in touch",
     blocksTitle: "Payroll outsourcing: what we take care of",
     blocks: [
       {
-        title: "Monthly payroll",
+        title: "Payroll and HR administration",
         items: ["Monthly and hourly wages", "Allowances, expenses and supplements", "Withholding tax", "Payment file for your e-banking"],
       },
       {
         title: "Employees joining and leaving",
-        items: ["Registrations and deregistrations with the relevant compensation fund", "Pension fund (BVG), accident (UVG) and daily sickness insurance (KTG)", "Withholding tax changes", "Employer certificates"],
+        items: ["Registrations and deregistrations with the relevant compensation fund", "Pension fund (BVG), accident (UVG) and daily sickness insurance (KTG)", "Withholding tax changes", "Employer certificates", "Interim and final employment references"],
       },
       {
         title: "Social insurance",
@@ -81,7 +81,7 @@ export const payrollCopy = {
     personTitle: "Your contact person",
     personName: "Sarah Mogel",
     personRole: "Founder & specialist for payroll and social insurance",
-    personText: "With us you never end up in a queue. You have one fixed contact person who knows your business and answers your questions on payroll and social insurance clearly.",
+    personText: "Sarah has worked in payroll and financial accounting since August 2002 and holds qualifications as an accounting clerk (Sachbearbeiterin Rechnungswesen), payroll specialist (Payroll-Spezialistin), pension specialist (Fachfrau Vorsorge) and specialist in finance and accounting (Fachfrau Finanz- und Rechnungswesen). With us you never end up in a queue – you have one fixed contact person who knows your business and answers your questions on payroll and social insurance clearly.",
     faqTitle: "Frequently asked questions on payroll",
     faq: [
       ["Is payroll outsourcing worthwhile for small businesses?", "Yes. Outsourcing can make sense even when you have only one employee. Especially with few employees, the effort for social insurance, withholding tax and salary certificates is relatively high. We take this work off your hands."],

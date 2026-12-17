@@ -35,6 +35,15 @@ export const faqCategories: FaqCategory[] = [
       { id: "persoenlich-treffen",
         de: { q: "Kann ich Sie auch persönlich treffen?", a: ["Unsere Zusammenarbeit erfolgt vollständig digital. Besprechungen finden ausschliesslich online per Videocall oder telefonisch statt."] },
         en: { q: "Can I also meet you in person?", a: ["We work together entirely digitally. Meetings take place exclusively online by video call or by phone."] } },
+      { id: "sprachen",
+        de: { q: "In welchen Sprachen ist die Betreuung möglich?", a: ["Wir betreuen unsere Kunden sowohl auf Deutsch als auch auf Englisch."] },
+        en: { q: "In which languages are your services available?", a: ["We support our clients in both German and English."] } },
+      { id: "einmalige-auftraege",
+        de: { q: "Übernehmen Sie auch einmalige Aufträge?", a: ["Ja. Neben laufenden Mandaten übernehmen wir auch einmalige Aufträge, beispielsweise die Aufarbeitung rückständiger oder unvollständiger Buchhaltungen."] },
+        en: { q: "Do you also accept one-off assignments?", a: ["Yes. In addition to ongoing engagements, we also undertake one-off assignments, such as bringing overdue or incomplete accounts up to date."] } },
+      { id: "ohne-mitarbeitende",
+        de: { q: "Unterstützen Sie auch Unternehmen ohne Mitarbeitende?", a: ["Ja. Wir betreuen auch Selbstständige, Einzelfirmen und GmbHs ohne Mitarbeitende. Der Leistungsumfang richtet sich nach Ihren individuellen Bedürfnissen."] },
+        en: { q: "Do you also support businesses without employees?", a: ["Yes. We also support self-employed individuals, sole proprietorships and limited liability companies (GmbHs) without employees. Our services are tailored to your individual needs."] } },
     ],
   },
   {
@@ -69,14 +78,17 @@ export const faqCategories: FaqCategory[] = [
         de: { q: "Welche Aufgaben muss ich weiterhin selbst erledigen?", a: ["Die Aufgabenteilung richtet sich nach Ihren Wünschen. Gemeinsam legen wir fest, welche Arbeiten wir übernehmen und welche Aufgaben bei Ihnen verbleiben."] },
         en: { q: "Which tasks do I still have to do myself?", a: ["The division of tasks is based on your wishes. Together we define which work we take on and which tasks remain with you."] } },
       { id: "software",
-        de: { q: "Welche Buchhaltungssoftware verwenden Sie?", a: ["Wir arbeiten mit einer flexiblen Buchhaltungssoftware. Sie ermöglicht uns, die Buchhaltung und Auswertungen an die individuellen Bedürfnisse unserer Kunden anzupassen."] },
-        en: { q: "Which accounting software do you use?", a: ["We use flexible accounting software. It enables us to tailor the accounting and reports to our clients’ individual needs."] } },
+        de: { q: "Benötige ich eine eigene Buchhaltungssoftware?", a: ["Nein. Wir führen Ihre Buchhaltung mit unserer eigenen Buchhaltungssoftware, die wir an die Anforderungen Ihres Unternehmens anpassen können. Für die von uns verwendete Software entstehen Ihnen keine zusätzlichen Lizenzkosten. Die benötigten Auswertungen und Buchhaltungsunterlagen stellen wir Ihnen im vereinbarten Umfang zur Verfügung."] },
+        en: { q: "Do I need my own accounting software?", a: ["No. We keep your accounts using our own accounting software, which we can tailor to your company’s requirements. You incur no additional licence costs for the software we use. We provide the required reports and accounting documents to the agreed extent."] } },
+      { id: "belege-haeufigkeit",
+        de: { q: "Wie oft muss ich meine Belege einreichen?", a: ["Idealerweise reichen Sie Ihre Belege einmal pro Monat ein. So bleibt Ihre Buchhaltung aktuell und offene Fragen können zeitnah geklärt werden."] },
+        en: { q: "How often do I need to submit my accounting documents?", a: ["Ideally, you should submit your documents once a month. This helps keep your accounts up to date and allows any outstanding questions to be resolved promptly."] } },
       { id: "auswertungen",
         de: { q: "Welche Auswertungen erhalte ich von StartSaldo?", a: ["In der Regel stellen wir Ihnen jährlich die Bilanz, Erfolgsrechnung sowie eine Übersicht der offenen Posten zur Verfügung, sofern diese entsprechend geführt werden.", "Auf Wunsch erstellen wir auch Auswertungen per Monatsende. Bitte teilen Sie uns dies mindestens eine Woche vor dem jeweiligen Monatsende mit. Zusätzliche Auswertungen werden nach Stundenaufwand verrechnet."] },
         en: { q: "Which reports do I receive from StartSaldo?", a: ["As a rule, we provide you once a year with the balance sheet, the income statement and an overview of open items, provided these are kept accordingly.", "On request, we also prepare month-end reports. Please let us know at least one week before the relevant month-end. Additional reports are charged by the hour."] } },
       { id: "zugriff-zahlen",
-        de: { q: "Habe ich jederzeit Zugriff auf meine Buchhaltungszahlen?", a: ["Gerne stellen wir Ihnen auf Anfrage aktuelle Auswertungen wie die Bilanz, Erfolgsrechnung oder eine Übersicht der offenen Posten zur Verfügung. Voraussetzung dafür ist, dass die Buchhaltung auf dem aktuellen Stand ist."] },
-        en: { q: "Do I have access to my accounting figures at any time?", a: ["On request, we are happy to provide current reports such as the balance sheet, the income statement or an overview of open items. This requires the accounting to be up to date."] } },
+        de: { q: "Habe ich jederzeit Zugriff auf meine Buchhaltungszahlen?", a: ["Gerne stellen wir Ihnen auf Anfrage aktuelle Auswertungen wie die Bilanz, Erfolgsrechnung oder eine Übersicht der offenen Posten zur Verfügung."] },
+        en: { q: "Do I have access to my accounting figures at any time?", a: ["On request, we are happy to provide current reports such as the balance sheet, the income statement or an overview of open items."] } },
     ],
   },
   {
@@ -92,12 +104,15 @@ export const faqCategories: FaqCategory[] = [
       { id: "zugriff-unterlagen",
         de: { q: "Wer hat Zugriff auf meine Buchhaltungsunterlagen?", a: ["Der Zugriff auf Ihre Buchhaltungsunterlagen ist auf Audelia und Sarah beschränkt. Ihre Daten und Unterlagen werden vertraulich behandelt."] },
         en: { q: "Who has access to my accounting documents?", a: ["Access to your accounting documents is limited to Audelia and Sarah. Your data and documents are treated confidentially."] } },
+      { id: "proton-konto",
+        de: { q: "Muss ich selbst über ein Proton-Konto verfügen?", a: ["Nein. Für die Zusammenarbeit mit StartSaldo benötigen Sie kein eigenes Proton-Konto."] },
+        en: { q: "Do I need my own Proton account?", a: ["No. You do not need your own Proton account to work with StartSaldo."] } },
     ],
   },
 ];
 
 /** The questions shown on the home pages, in this order. */
-export const homeFaqIds = ["kosten-buchhaltung", "wechsel-unter-dem-jahr", "teilauslagerung", "rueckstand", "speicherort"];
+export const homeFaqIds = ["kosten-buchhaltung", "wechsel-unter-dem-jahr", "teilauslagerung", "rueckstand", "vertragslaufzeit"];
 
 export const allFaqItems = () => faqCategories.flatMap((c) => c.items);
 

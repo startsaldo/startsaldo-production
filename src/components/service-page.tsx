@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, Check, Mail } from "lucide-react";
 import type { Lang } from "@/components/home-copy";
 import { Reveal } from "@/components/reveal";
-import { audeliaYears, services, type Person, type ServiceSlug } from "@/components/service-pages";
+import { audeliaYears, servicePaths, services, type Person, type ServiceSlug } from "@/components/service-pages";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { articleBySlug, localize } from "@/components/ratgeber";
 import { ArticleBlocks } from "@/components/ratgeber-page";
@@ -12,6 +12,7 @@ import sarahPhoto from "@/assets/sarah-photo.webp";
 import audeliaPhoto from "@/assets/audelia-photo.webp";
 import danielPhoto from "@/assets/daniel-photo.webp";
 import { GmbhSections } from "@/components/gmbh-sections";
+import { softHyphenate } from "@/lib/hyphenate";
 
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
 const guidePathSlug = (slug: string, lang: Lang) => {
@@ -61,8 +62,8 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
       <section className="section-pad bg-band-surface text-band-foreground">
         <div className="section-shell max-w-[900px] text-center">
           <h1 className="hero-reveal hero-reveal-1 heading-xl">
-            {p.title}
-            <span className="block text-band-accent">{p.titleAccent}</span>
+            {softHyphenate(p.title)}
+            <span className="block text-band-accent">{softHyphenate(p.titleAccent)}</span>
           </h1>
           <p className="hero-reveal hero-reveal-2 mx-auto mt-6 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{p.sub}</p>
           {p.intro?.map(paragraph => <p key={paragraph} className="hero-reveal hero-reveal-2 mx-auto mt-4 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{paragraph}</p>)}
@@ -87,7 +88,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                   <Reveal delay={i * 60}>
                     <div className="flex h-full items-start gap-4 rounded-[16px] bg-card p-5">
                       <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-md border border-primary/30"><Check className="guide-check size-3.5" strokeWidth={2} /></span>
-                      <span className="text-[15px] leading-6">{item}</span>
+                      <span className="text-[15px] leading-6">{softHyphenate(item)}</span>
                     </div>
                   </Reveal>
                 </li>
@@ -103,8 +104,8 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
           <div className={`mt-10 grid items-stretch gap-5 md:mt-14 md:gap-6 ${blockCols}`}>
             {p.blocks.map((b, i) => (
               <Reveal key={b.title} delay={i * 80} className="h-full min-w-0">
-                <article className="h-full min-w-0 rounded-[20px] bg-sage-soft p-6 md:rounded-[24px] md:p-10">
-                  <h3 className="break-words text-[26px] font-semibold md:text-[30px]">{b.title}</h3>
+                <article className={`h-full min-w-0 rounded-[20px] bg-sage-soft p-6 md:rounded-[24px] ${p.blocks.length === 3 ? "md:p-7 xl:p-10" : "md:p-10"}`}>
+                  <h3 className={`break-words font-semibold ${p.blocks.length === 3 ? "text-[24px] sm:text-[26px] lg:text-[22px] xl:text-[26px]" : "text-[24px] sm:text-[26px] md:text-[30px]"}`}>{softHyphenate(b.title)}</h3>
                   {b.description && <p className="mt-4 text-[15px] leading-7 text-muted-foreground">{b.description}</p>}
                   <div className="my-6 border-t border-border md:my-7" />
                   <ul className="space-y-3.5">
@@ -187,7 +188,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
 
       <section className={`section-pad ${p.sections ? "bg-card" : "bg-sage-soft"}`}>
         <div className="section-shell grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
-          <Reveal><h2 className="heading-lg text-center">{p.faqTitle}</h2></Reveal>
+          <Reveal><h2 className="heading-lg text-center lg:text-[2.125rem] xl:text-[2.5rem]">{softHyphenate(p.faqTitle)}</h2></Reveal>
           <Reveal delay={120} className="min-w-0">
             <Accordion type="single" collapsible>
               {p.faq.map(([q, a]) => {
@@ -205,6 +206,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                     </div>)}
                     {p.faqGuide?.question === q && <Link to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: guidePathSlug(p.faqGuide.slug, lang) }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
                     {details?.guides?.map((guide) => <Link key={guide.slug} to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: guidePathSlug(guide.slug, lang) }} className="mt-3 block font-medium text-primary underline underline-offset-4">{guide.label}</Link>)}
+                    {details?.serviceLinks?.map((item) => <Link key={item.slug} to={servicePaths[item.slug][lang]} className="mt-3 block font-medium text-primary underline underline-offset-4">{item.label}</Link>)}
                   </AccordionContent>
                 </AccordionItem>
               ); })}

@@ -6,6 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/reveal";
+import { softHyphenate } from "@/lib/hyphenate";
 
 export function FaqPage({ lang }: { lang: Lang }) {
   const t = faqCopy[lang];
@@ -25,7 +26,7 @@ export function FaqPage({ lang }: { lang: Lang }) {
       {faqCategories.map((c, i) => (
         <section key={c.id} id={c.id} className={`section-pad scroll-mt-16 min-[860px]:scroll-mt-[78px] ${i % 2 === 0 ? "bg-card" : "bg-sage-soft"}`}>
           <div className="section-shell grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-12">
-            <Reveal><h2 className="heading-lg">{c.title[lang]}</h2></Reveal>
+            <Reveal><h2 className="heading-lg lg:text-[2.125rem] xl:text-[2.5rem]">{softHyphenate(c.title[lang])}</h2></Reveal>
             <Reveal delay={100}>
               <Accordion type="single" collapsible>
                 {c.items.map((item) => (

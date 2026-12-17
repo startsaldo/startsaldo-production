@@ -140,7 +140,7 @@ export const einzelfirmaCopy: Record<Lang, ServiceCopy> = {
     processTitle: "",
     process: [],
     people: ["audelia"],
-    personText: "Mit Audelia haben Sie eine feste Ansprechpartnerin für Ihre buchhalterischen und administrativen Anliegen.",
+    personText: "Audelia ist Sachbearbeiterin Rechnungswesen und bringt {audeliaYears} Jahre Erfahrung im Finanzbereich mit. Mit ihr haben Sie eine feste Ansprechpartnerin für Ihre buchhalterischen und administrativen Anliegen.",
     faqTitle: "Häufige Fragen zur Buchhaltung einer Einzelfirma",
     faq: [
       ["Brauche ich auch im Nebenerwerb eine Buchhaltung?", "Auch bei einer nebenberuflich geführten Einzelfirma müssen die geschäftlichen Einnahmen, Ausgaben und die Vermögenslage nachvollziehbar dokumentiert werden. Die Anforderungen richten sich nach den gesetzlichen Vorgaben und der konkreten Tätigkeit."],
@@ -297,7 +297,7 @@ export const einzelfirmaCopy: Record<Lang, ServiceCopy> = {
     processTitle: "",
     process: [],
     people: ["audelia"],
-    personText: "Audelia is your dedicated point of contact for accounting and administrative enquiries.",
+    personText: "Audelia is a trained accounting clerk with {audeliaYears} years of experience in finance. She is your dedicated point of contact for accounting and administrative enquiries.",
     faqTitle: "Frequently asked questions",
     faq: [
       ["Do I need to keep accounts if I am only self-employed part-time?", "Yes. Even if you operate a sole proprietorship alongside regular employment, your business income, expenses and financial position must be properly documented in accordance with the applicable requirements."],

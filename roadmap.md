@@ -126,3 +126,13 @@
 
 - [x] Englische Fassung des Kostenratgebers eingebaut (/en/guides/accounting-costs-gmbh-switzerland), bei Zürich und Aargau verlinkt; 70 Sitemap-URLs.
 - [ ] Englischen Kostenratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Worttrennung auf der gesamten Website geprüft und korrigiert (nur wenn nötig und korrekt mit Bindestrich an Wortfugen; Spaltenbreiten/Schriftgrössen auf Desktop/Tablet angepasst).
+- [ ] Korrigierte Worttrennung auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Lohnbuchhaltung DE/EN angepasst (Titel-Akzent, Untertitel, «Löhne und Personaladministration», Zwischen-/Arbeitszeugnisse, Sarahs Erfahrung & Weiterbildungen, Fibu-Link im FAQ).
+- [x] Startseite (Sarahs Text, Audelias Erfahrung, FAQ-Wechsel auf Mindestvertragslaufzeit) und Erfahrung auf den Unterseiten ergänzt.
+- [x] Über uns DE/EN: Krypto-Kompetenz erklärt und Daniels Angaben (Gründer & General Manager, Events, Krypto & IT) mit der Startseite angeglichen.
+- [x] FAQ DE/EN: Auswertungsantwort gekürzt, Software-Frage angepasst, fünf neue Fragen ergänzt (neu 25 Fragen).
+- [x] Regionale Empfehlungen aus den Ratgeber-Verlinkungen entfernt; Steuer-Seite um Frage zu privaten Steuererklärungen (Einzelfirmen) ergänzt.
+- [ ] Text-, Team- und FAQ-Änderungen vom 17.12. auf Vercel veröffentlichen – externer Deployment-Workflow.

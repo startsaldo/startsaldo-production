@@ -7,6 +7,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { articleBySlug, articlesForLang, localize, type Article, type ArticleBlock, type GuideLang } from "@/components/ratgeber";
+import { softHyphenate } from "@/lib/hyphenate";
 
 const t = {
   de: { h: "Ratgeber", acc: "für KMU und Start-ups", sub: "Klare Antworten auf häufige Fragen zu Gründung, Buchhaltung, Lohn und MWST in der Schweiz.", more: "Weiterlesen", back: "← Ratgeber", note: "Dieser Beitrag gibt einen allgemeinen Überblick und ersetzt keine individuelle Beratung.", q: "Fragen zu Ihrer Situation?", cta: "Kostenloses Erstgespräch", summary: "Kurz gesagt", locale: "de-CH" },
@@ -58,10 +59,10 @@ const relatedServices: Record<string, ServiceSlug[]> = {
   "treuhaender-wechseln-schweiz": ["finanzbuchhaltung", "lohnbuchhaltung", "jahresabschluss", "mwst", "steuern"],
   "jahresende-2026-checkliste-kmu": ["finanzbuchhaltung", "jahresabschluss", "lohnbuchhaltung", "mwst", "steuern"],
   "buchhaltung-selber-machen-oder-auslagern": ["finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "startups"],
-  "treuhaender-kosten-gmbh-schweiz": ["gmbh", "finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung", "zuerich", "luzern", "aargau"],
-  "gmbh-oder-einzelfirma": ["gmbh", "einzelfirma", "startups", "steuern", "bern"],
-  "mwst-pflicht-schweiz": ["mwst", "finanzbuchhaltung", "einzelfirma", "basel"],
-  "aufbewahrungspflicht-geschaeftsunterlagen": ["finanzbuchhaltung", "jahresabschluss", "st-gallen"],
+  "treuhaender-kosten-gmbh-schweiz": ["gmbh", "finanzbuchhaltung", "jahresabschluss", "mwst", "lohnbuchhaltung"],
+  "gmbh-oder-einzelfirma": ["gmbh", "einzelfirma", "startups", "steuern"],
+  "mwst-pflicht-schweiz": ["mwst", "finanzbuchhaltung", "einzelfirma"],
+  "aufbewahrungspflicht-geschaeftsunterlagen": ["finanzbuchhaltung", "jahresabschluss"],
 };
 
 const contentLinkClass = "warm-link font-medium text-primary underline decoration-primary/30 underline-offset-4";
@@ -114,23 +115,23 @@ export function ArticleBlocks({ blocks, lang, compact = false }: { blocks: Artic
                     {row.map((cell, cellIndex) => (
                       <div key={cellIndex} className={stacked ? "space-y-1.5" : "grid grid-cols-[92px_minmax(0,1fr)] gap-3"}>
                         <dt className="font-semibold text-primary">{block.headers[cellIndex]}</dt>
-                        <dd className={`min-w-0 break-words ${twoColumns && cellIndex > 0 ? "font-semibold text-foreground" : "text-foreground/85"}`}>{cell}</dd>
+                        <dd className={`min-w-0 break-words ${twoColumns && cellIndex > 0 ? "font-semibold text-foreground" : "text-foreground/85"}`}>{softHyphenate(cell)}</dd>
                       </div>
                     ))}
                   </dl>
                 ))}
               </div>
               <table aria-label={block.label} className="hidden w-full table-fixed border-collapse text-left text-[13px] leading-6 sm:table sm:text-[14px]">
-                <colgroup>{block.headers.map((header, index) => <col key={header} className={index === 0 ? (twoColumns ? "w-[58%]" : "w-[24%]") : undefined} />)}</colgroup>
+                <colgroup>{block.headers.map((header, index) => <col key={header} className={index === 0 ? (twoColumns ? "w-[58%]" : "w-[28%]") : undefined} />)}</colgroup>
                 <thead className="bg-sage-soft text-primary">
-                  <tr>{block.headers.map((header) => <th key={header} scope="col" className={`${cellPadding} break-words font-semibold`}>{header}</th>)}</tr>
+                  <tr>{block.headers.map((header) => <th key={header} scope="col" className={`${cellPadding} break-words font-semibold`}>{softHyphenate(header)}</th>)}</tr>
                 </thead>
                 <tbody className="divide-y divide-border">
                   {block.rows.map((row, rowIndex) => (
                     <tr key={row[0] ?? rowIndex}>
                       {row.map((cell, cellIndex) => cellIndex === 0
-                        ? <th key={cellIndex} scope="row" className={`${cellPadding} hyphens-auto break-words font-normal text-foreground/85`}>{cell}</th>
-                        : <td key={cellIndex} className={`${cellPadding} break-words ${twoColumns ? "font-semibold text-foreground" : "text-foreground/85"}`}>{cell}</td>)}
+                        ? <th key={cellIndex} scope="row" className={`${cellPadding} break-words font-normal text-foreground/85`}>{softHyphenate(cell)}</th>
+                        : <td key={cellIndex} className={`${cellPadding} break-words ${twoColumns ? "font-semibold text-foreground" : "text-foreground/85"}`}>{softHyphenate(cell)}</td>)}
                     </tr>
                   ))}
                 </tbody>
@@ -194,7 +195,7 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
             <span className="uppercase tracking-wide text-band-accent">{a.category}</span>
             <time dateTime={a.date} className="guide-date rounded-md px-2.5 py-1.5">{date}</time>
           </div>
-          <h1 className="hero-reveal hero-reveal-1 mt-3 heading-lg">{a.title}</h1>
+          <h1 className="hero-reveal hero-reveal-1 mt-3 heading-lg">{softHyphenate(a.title)}</h1>
           <p className="hero-reveal hero-reveal-2 mt-5 text-base leading-7 text-band-foreground/75 md:text-[18px]">{a.desc}</p>
         </div>
       </section>
@@ -229,7 +230,7 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
       <section className="section-pad bg-sage-soft">
         <Reveal className="section-shell max-w-[720px] text-center">
           <h2 className="heading-lg">{c.q}</h2>
-          <Button asChild className="mt-8 h-auto min-h-11 bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
+          <Button asChild className="mt-8 h-auto min-h-11 max-w-full whitespace-normal bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
             <Link to={lang === "de" ? "/termin" : "/en/appointment"}>{a.cta ?? c.cta}<ArrowRight className="size-4" /></Link>
           </Button>
         </Reveal>
