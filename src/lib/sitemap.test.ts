@@ -16,7 +16,7 @@ function entries() {
 describe("Automatic sitemap", () => {
   it("includes all public pages once with canonical paths and excludes endpoints", () => {
     const paths = entries().map((entry) => entry.path);
-    assert.equal(paths.length, 65);
+    assert.equal(paths.length, 69);
     assert.equal(new Set(paths).size, paths.length);
     for (const pair of Object.values(servicePaths)) {
       assert.ok(paths.includes(pair.de));
@@ -29,7 +29,7 @@ describe("Automatic sitemap", () => {
   it("adds new local guides automatically and includes English only when available", () => {
     const original = articles[0];
     assert.ok(original);
-    articles.push({ ...original, slug: "automatic-sitemap-test" });
+    articles.push({ ...original, slug: "automatic-sitemap-test", enSlug: "automatic-sitemap-test" });
     try {
       const paths = entries().map((entry) => entry.path);
       assert.ok(paths.includes("/ratgeber/automatic-sitemap-test"));
@@ -52,7 +52,20 @@ describe("Automatic sitemap", () => {
     const xml = sitemapXML(SITE, list);
     assert.equal(xml.includes("<lastmod>"), false);
     assert.equal(xml.includes("lovable.app"), false);
-    assert.equal((xml.match(/<loc>/g) ?? []).length, 65);
+    assert.equal((xml.match(/<loc>/g) ?? []).length, 69);
+  });
+
+  it("uses the supplied English paths for the new formation guides", () => {
+    const list = entries();
+    for (const [de, en] of [["gmbh-gruenden-schweiz", "setting-up-gmbh-switzerland"], ["einzelfirma-gruenden-schweiz", "setting-up-sole-proprietorship-switzerland"]]) {
+      const german = list.find((entry) => entry.path === `/ratgeber/${de}`);
+      const english = list.find((entry) => entry.path === `/en/guides/${en}`);
+      assert.ok(german);
+      assert.ok(english);
+      assert.equal(german.alternates?.["en"], english.path);
+      assert.equal(english.alternates?.["de"], german.path);
+      assert.equal(list.some((entry) => entry.path === `/en/guides/${de}`), false);
+    }
   });
 
   it("discovers newly added static routes but respects ancestor exclusions", () => {

@@ -52,6 +52,8 @@ export function RatgeberIndex({ lang }: { lang: GuideLang }) {
 
 /** Service pages linked from each article (internal linking for search). */
 const relatedServices: Record<string, ServiceSlug[]> = {
+  "gmbh-gruenden-schweiz": ["startups", "gmbh", "finanzbuchhaltung", "lohnbuchhaltung"],
+  "einzelfirma-gruenden-schweiz": ["startups", "einzelfirma", "finanzbuchhaltung", "steuern"],
   "lohnbuchhaltung-auslagern-kleinunternehmen": ["lohnbuchhaltung", "finanzbuchhaltung"],
   "treuhaender-wechseln-schweiz": ["finanzbuchhaltung", "lohnbuchhaltung", "jahresabschluss", "mwst", "steuern"],
   "jahresende-2026-checkliste-kmu": ["finanzbuchhaltung", "jahresabschluss", "lohnbuchhaltung", "mwst", "steuern"],
@@ -72,8 +74,9 @@ function ContentLink({ href, children, lang }: { href: string; children: ReactNo
   const guide = path.match(/^\/ratgeber\/([^/]+)$/);
   if (guide?.[1]) {
     const slug = guide[1];
-    return lang === "en" && articleBySlug(slug, "en")
-      ? <Link to="/en/guides/$slug" params={{ slug }} className={contentLinkClass}>{children}</Link>
+    const article = articleBySlug(slug);
+    return lang === "en" && article?.en
+      ? <Link to="/en/guides/$slug" params={{ slug: localize(article, "en").slug }} className={contentLinkClass}>{children}</Link>
       : <Link to="/ratgeber/$slug" params={{ slug }} className={contentLinkClass}>{children}</Link>;
   }
   return <a href={href} target="_blank" rel="noopener noreferrer" className={contentLinkClass}>{children}</a>;
@@ -180,7 +183,7 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
   const c = t[lang];
   const a = localize(article, lang);
   const date = new Date(a.date).toLocaleDateString(c.locale, { day: "numeric", month: "long", year: "numeric" });
-  const altTo = lang === "de" ? (article.en ? `/en/guides/${a.slug}` : "/en/guides") : `/ratgeber/${a.slug}`;
+  const altTo = lang === "de" ? (article.en ? `/en/guides/${localize(article, "en").slug}` : "/en/guides") : `/ratgeber/${article.slug}`;
   return (
     <main className="bg-background text-foreground">
       <SiteHeader lang={lang} altTo={altTo} />
@@ -213,11 +216,11 @@ export function RatgeberArticle({ article, lang }: { article: Article; lang: Gui
             );
           })}
           {a.defaultNote !== false && <Reveal><p className="text-sm text-muted-foreground">{c.note}</p></Reveal>}
-          {(relatedServices[a.slug] ?? []).length > 0 && (
+          {(relatedServices[article.slug] ?? []).length > 0 && (
             <Reveal><nav aria-label={lang === "de" ? "Passende Leistungen" : "Related services"} className="border-t border-border pt-6 text-[15px]">
               <p className="font-semibold">{lang === "de" ? "Passende Leistungen von StartSaldo:" : "Related StartSaldo services:"}</p>
               <ul className="mt-2 space-y-1.5">
-                {(relatedServices[a.slug] ?? []).map((sv) => <li key={sv}><Link to={servicePaths[sv][lang]} className="text-primary underline-offset-4 hover:underline">{services[sv][lang].menu}</Link></li>)}
+                {(relatedServices[article.slug] ?? []).map((sv) => <li key={sv}><Link to={servicePaths[sv][lang]} className="text-primary underline-offset-4 hover:underline">{services[sv][lang].menu}</Link></li>)}
               </ul>
             </nav></Reveal>
           )}

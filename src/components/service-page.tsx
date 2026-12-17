@@ -13,16 +13,21 @@ import audeliaPhoto from "@/assets/audelia-photo.webp";
 import { GmbhSections } from "@/components/gmbh-sections";
 
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
+const guidePathSlug = (slug: string, lang: Lang) => {
+  const article = articleBySlug(slug, lang);
+  return article ? localize(article, lang).slug : slug;
+};
+
 const relatedGuides: Record<ServiceSlug, string[]> = {
-  gmbh: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "treuhaender-wechseln-schweiz"],
-  einzelfirma: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "buchhaltung-selber-machen-oder-auslagern"],
+  gmbh: ["gmbh-gruenden-schweiz", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "treuhaender-wechseln-schweiz"],
+  einzelfirma: ["einzelfirma-gruenden-schweiz", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "buchhaltung-selber-machen-oder-auslagern"],
   finanzbuchhaltung: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz", "aufbewahrungspflicht-geschaeftsunterlagen", "mwst-pflicht-schweiz"],
   lohnbuchhaltung: ["lohnbuchhaltung-auslagern-kleinunternehmen", "treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   mwst: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "mwst-pflicht-schweiz"],
   steuern: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "gmbh-oder-einzelfirma", "aufbewahrungspflicht-geschaeftsunterlagen"],
   jahresabschluss: ["treuhaender-wechseln-schweiz", "jahresende-2026-checkliste-kmu", "buchhaltung-selber-machen-oder-auslagern", "aufbewahrungspflicht-geschaeftsunterlagen"],
   krypto: ["aufbewahrungspflicht-geschaeftsunterlagen"],
-  startups: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz"],
+  startups: ["gmbh-gruenden-schweiz", "einzelfirma-gruenden-schweiz", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz", "buchhaltung-selber-machen-oder-auslagern", "treuhaender-kosten-gmbh-schweiz"],
   schwyz: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
   zug: ["gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
   zuerich: ["treuhaender-kosten-gmbh-schweiz", "gmbh-oder-einzelfirma", "mwst-pflicht-schweiz"],
@@ -196,7 +201,8 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                       <p>{paragraph}</p>
                       {i === 0 && details?.table && <div className="mb-5"><ArticleBlocks lang={lang} blocks={[{ type: "table", label: q, headers: details.table.headers, rows: details.table.rows }]} /></div>}
                     </div>)}
-                    {p.faqGuide?.question === q && <Link to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: p.faqGuide.slug }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
+                    {p.faqGuide?.question === q && <Link to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: guidePathSlug(p.faqGuide.slug, lang) }} className="mt-3 block font-medium text-primary underline underline-offset-4">{p.faqGuide.label}</Link>}
+                    {details?.guides?.map((guide) => <Link key={guide.slug} to={lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug"} params={{ slug: guidePathSlug(guide.slug, lang) }} className="mt-3 block font-medium text-primary underline underline-offset-4">{guide.label}</Link>)}
                   </AccordionContent>
                 </AccordionItem>
               ); })}
@@ -230,7 +236,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
                 const l = localize(a, lang);
                 return <li key={g}>{lang === "de"
                   ? <Link to="/ratgeber/$slug" params={{ slug: g }} className="underline-offset-4 hover:text-band-accent hover:underline">{l.title}</Link>
-                  : <Link to="/en/guides/$slug" params={{ slug: g }} className="underline-offset-4 hover:text-band-accent hover:underline">{l.title}</Link>}</li>;
+                  : <Link to="/en/guides/$slug" params={{ slug: l.slug }} className="underline-offset-4 hover:text-band-accent hover:underline">{l.title}</Link>}</li>;
               })}
             </ul>
           </nav>

@@ -1,5 +1,5 @@
 import type { getRouter } from "@/router";
-import { articlesForLang } from "@/components/ratgeber";
+import { articlesForLang, localize } from "@/components/ratgeber";
 import { isSitemapRouteIncluded, sitemapPathForLocation, sitemapStaticPaths, type SitemapEntry } from "./sitemap";
 
 /** Canonical paths omit trailing slashes except for the home page. */
@@ -15,12 +15,12 @@ export function siteSitemapEntries(router: ReturnType<typeof getRouter>): Sitema
     const routeId = lang === "de" ? "/ratgeber/$slug" : "/en/guides/$slug";
     if (!isSitemapRouteIncluded(router.routesById[routeId])) continue;
     for (const article of articlesForLang(lang)) {
-      const location = router.buildLocation({ to: routeId, params: { slug: article.slug }, search: () => ({}), hash: "" });
+      const location = router.buildLocation({ to: routeId, params: { slug: localize(article, lang).slug }, search: () => ({}), hash: "" });
       const path = sitemapPathForLocation(router, location, routeId);
       if (!path) throw new Error(`Cannot resolve public guide: ${article.slug}`);
       const alternates = article.en ? {
         de: `/ratgeber/${article.slug}`,
-        en: `/en/guides/${article.slug}`,
+        en: `/en/guides/${localize(article, "en").slug}`,
         "x-default": `/ratgeber/${article.slug}`,
       } : undefined;
       entries.push({ path: canonicalPath(path), ...(alternates ? { alternates } : {}) });

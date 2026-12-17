@@ -24,9 +24,9 @@ const contents: { slug: string; lang: "de" | "en"; content: ArticleContent }[] =
 ]);
 
 describe("Einheitlicher Aufbau aller Ratgeber", () => {
-  it("enthält acht deutsche und sieben englische Fassungen", () => {
-    assert.equal(articlesForLang("de").length, 8);
-    assert.equal(articlesForLang("en").length, 7);
+  it("enthält zehn deutsche und neun englische Fassungen", () => {
+    assert.equal(articlesForLang("de").length, 10);
+    assert.equal(articlesForLang("en").length, 9);
   });
 
   it("beginnt jede Fassung mit genau einer Kurzfassung", () => {
@@ -158,6 +158,18 @@ describe("Ratgeber zum Treuhänderwechsel", () => {
 });
 
 describe("Interne Ratgeber-Links", () => {
+  it("findet Gründungsratgeber über stabile Kennung und englische Adresse", () => {
+    for (const [de, en] of [["gmbh-gruenden-schweiz", "setting-up-gmbh-switzerland"], ["einzelfirma-gruenden-schweiz", "setting-up-sole-proprietorship-switzerland"]] as const) {
+      const article = articleBySlug(de);
+      assert.ok(article);
+      assert.equal(articleBySlug(en, "en"), article);
+      assert.equal(articleBySlug(de, "en"), article);
+      assert.equal(articleBySlug(en, "de"), undefined);
+      assert.equal(localize(article, "de").slug, de);
+      assert.equal(localize(article, "en").slug, en);
+    }
+  });
+
   it("verweisen ausschliesslich auf vorhandene Beiträge", () => {
     const slugs = new Set(articles.map((article) => article.slug));
     for (const article of articles) {

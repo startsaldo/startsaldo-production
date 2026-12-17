@@ -30,7 +30,7 @@ export type ServiceCopy = {
   faqTitle: string;
   faq: [string, string][];
   faqGuide?: { question: string; slug: string; label: string };
-  faqDetails?: Record<string, { table?: { headers: [string, string]; rows: [string, string][] }; items?: string[] }>;
+  faqDetails?: Record<string, { table?: { headers: [string, string]; rows: [string, string][] }; items?: string[]; guides?: { slug: string; label: string }[] }>;
   faqSources?: { label: string; href: string }[];
   endTitle: string;
   endSub: string;
@@ -520,7 +520,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "Sie planen Ihre Firmengründung?",
       faqDetails: {
-        "Was kostet eine Firmengründung in der Schweiz?": { items: ["Einzelfirma ohne Handelsregistereintrag: CHF 0 im einfachen Standardfall", "Einzelfirma mit Handelsregistereintrag: ca. CHF 150", "GmbH: ca. CHF 1'200–2'100, zuzüglich CHF 20'000 Stammkapital"] },
+        "Was kostet eine Firmengründung in der Schweiz?": { items: ["Einzelfirma ohne Handelsregistereintrag: CHF 0 im einfachen Standardfall", "Einzelfirma mit Handelsregistereintrag: ca. CHF 150", "GmbH: ca. CHF 1'200–2'100, zuzüglich CHF 20'000 Stammkapital"], guides: [{ slug: "einzelfirma-gruenden-schweiz", label: "Ratgeber: Einzelfirma gründen in der Schweiz" }, { slug: "gmbh-gruenden-schweiz", label: "Ratgeber: GmbH gründen in der Schweiz" }] },
       },
       endSub: "Gerne besprechen wir Ihre Fragen und unterstützen Sie bei der Gründung Ihrer Einzelfirma oder GmbH.",
       metaTitle: "GmbH und Einzelfirma gründen in der Schweiz | StartSaldo",
@@ -591,7 +591,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "Planning to start your own business?",
       faqDetails: {
-        "How much does it cost to set up a business in Switzerland?": { items: ["Sole proprietorship without Commercial Register entry: CHF 0 in a straightforward case", "Sole proprietorship with Commercial Register entry: approx. CHF 150", "GmbH: approx. CHF 1,200–2,100, plus CHF 20,000 in share capital"] },
+        "How much does it cost to set up a business in Switzerland?": { items: ["Sole proprietorship without Commercial Register entry: CHF 0 in a straightforward case", "Sole proprietorship with Commercial Register entry: approx. CHF 150", "GmbH: approx. CHF 1,200–2,100, plus CHF 20,000 in share capital"], guides: [{ slug: "einzelfirma-gruenden-schweiz", label: "Guide: Setting up a sole proprietorship in Switzerland" }, { slug: "gmbh-gruenden-schweiz", label: "Guide: Setting up a GmbH in Switzerland" }] },
       },
       endSub: "Whether you are establishing a sole proprietorship or a GmbH, we are happy to answer your questions and support you with the next steps.",
       metaTitle: "Set Up a GmbH or Sole Proprietorship in Switzerland | StartSaldo",

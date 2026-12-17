@@ -26,11 +26,1258 @@ export type ArticleContent = {
 
 export type Article = ArticleContent & {
   slug: string;
+  enSlug?: string;
   date: string;
   en?: ArticleContent;
 };
 
 export const articles: Article[] = [
+{
+  "title": "GmbH gründen in der Schweiz: Ablauf, Kosten und Voraussetzungen",
+  "desc": "Vom Stammkapital über das Notariat bis zum Handelsregistereintrag – die wichtigsten Schritte und Kosten einer GmbH-Gründung in der Schweiz.",
+  "seoTitle": "GmbH gründen Schweiz: Kosten & Ablauf | StartSaldo",
+  "metaDescription": "GmbH gründen in der Schweiz: Ablauf, Kosten, Stammkapital und Gründung mittels Vollmacht verständlich erklärt. Mit Checkliste und amtlichen Quellen.",
+  "category": "Gründung",
+  "lead": [
+    "Für die Gründung einer GmbH in der Schweiz benötigen Sie mindestens CHF 20'000 Stammkapital, eine notarielle Beurkundung und einen Handelsregistereintrag. Zusätzlich fallen Gebühren für das Notariat, das Handelsregister und gegebenenfalls das Kapitaleinzahlungskonto an. Eine Gründung mittels Vollmacht ist nach Absprache mit dem Notariat ebenfalls möglich."
+  ],
+  "sections": [
+    {
+      "h": "Voraussetzungen für die Gründung einer GmbH",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eine GmbH kann von einer oder mehreren natürlichen oder juristischen Personen gegründet werden. Vor der Gründung müssen insbesondere folgende Punkte festgelegt werden:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Firmenname mit dem Zusatz «GmbH»",
+            "Geschäftszweck und Firmensitz",
+            "Gesellschafter und Geschäftsführung",
+            "Stammkapital und dessen Aufteilung",
+            "Zeichnungsberechtigungen",
+            "Revisionsstelle oder Verzicht auf die eingeschränkte Revision (Opting-out), sofern zulässig"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die GmbH muss durch mindestens eine entsprechend vertretungsberechtigte Person mit Wohnsitz in der Schweiz vertreten werden können."
+        }
+      ]
+    },
+    {
+      "h": "Ablauf einer GmbH-Gründung",
+      "p": [],
+      "blocks": [
+        {
+          "type": "list",
+          "variant": "numbered",
+          "items": [
+            "**Firmennamen und Gesellschaftsstruktur festlegen** Prüfen Sie den gewünschten Firmennamen beispielsweise im zentralen Firmenindex Zefix. Legen Sie anschliessend den Geschäftszweck, die Beteiligungsverhältnisse und die Geschäftsführung fest.",
+            "**Stammkapital einzahlen** Bei einer Bargründung werden mindestens CHF 20'000 auf ein Kapitaleinzahlungskonto, auch Sperrkonto genannt, überwiesen. Die Bank stellt anschliessend eine Kapitaleinzahlungsbestätigung aus.",
+            "**Gründungsunterlagen vorbereiten** Dazu gehören insbesondere die Statuten, die Gründungsurkunde, die Handelsregisteranmeldung, Ausweisdokumente und gegebenenfalls weitere Erklärungen oder Vollmachten.",
+            "**Notarielle Beurkundung durchführen** Die Gründung muss öffentlich beurkundet werden. Nach Absprache mit dem Notariat kann sie auch durch eine bevollmächtigte Person erfolgen.",
+            "**Handelsregistereintrag vornehmen** Die Gründungsunterlagen werden beim Handelsregisteramt des zukünftigen Sitzkantons eingereicht. Mit der Eintragung entsteht die GmbH als eigenständige juristische Person. Anschliessend kann die Bank das Stammkapital zugunsten der Gesellschaft freigeben."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Was kostet eine GmbH-Gründung in der Schweiz?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Die Gründungskosten setzen sich aus verschiedenen Positionen zusammen."
+        },
+        {
+          "type": "table",
+          "label": "Kosten einer GmbH-Gründung",
+          "headers": [
+            "Kostenpunkt",
+            "Betrag"
+          ],
+          "rows": [
+            [
+              "Stammkapital",
+              "Mindestens CHF 20'000"
+            ],
+            [
+              "Notariat gemäss vorliegender Richtofferte",
+              "CHF 600–800 zzgl. MWST"
+            ],
+            [
+              "Handelsregister-Grundgebühr",
+              "CHF 420"
+            ],
+            [
+              "Eintragung von Personen und Funktionen",
+              "Je CHF 20"
+            ],
+            [
+              "Eintragung von Zeichnungsberechtigungen",
+              "Je CHF 20"
+            ],
+            [
+              "Eintragung des Opting-outs",
+              "CHF 30"
+            ],
+            [
+              "Kapitaleinzahlungskonto",
+              "Zur Orientierung ca. CHF 0–250, je nach Bank und Konditionen; höhere Gebühren möglich"
+            ],
+            [
+              "Unterschriftenbeglaubigung",
+              "Zur Orientierung ca. CHF 15–30 je Unterschrift; höhere Gebühren möglich"
+            ],
+            [
+              "Handelsregisterauszug und Versand",
+              "Je nach Bedarf und Kanton"
+            ],
+            [
+              "Treuhänderische Gründungsbegleitung",
+              "Nach Aufwand"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die gesamten Handelsregisterkosten liegen gemäss kantonalen Richtwerten beispielsweise zwischen CHF 500 und CHF 900. Individuelle Statuten, Sacheinlagen oder komplexere Beteiligungsverhältnisse können weitere Kosten verursachen."
+        }
+      ]
+    },
+    {
+      "h": "Kosten für das Kapitaleinzahlungskonto",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bei CHF 20'000 Stammkapital können Sie für das Kapitaleinzahlungskonto zur Orientierung mit ca. CHF 0–250 rechnen. Kostenlose Angebote sind häufig an Bedingungen geknüpft, etwa die anschliessende Führung eines Geschäftskontos bei derselben Bank. Je nach Bank, Tarif und Zusatzleistungen können höhere Gebühren anfallen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Konditionen können sich ändern. Vergleichen Sie auch die späteren Kosten des Geschäftskontos."
+        }
+      ]
+    },
+    {
+      "h": "GmbH gründen mittels Vollmacht",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Eine GmbH-Gründung kann auch durch eine bevollmächtigte Person organisiert werden. StartSaldo kann Sie nach Absprache mit dem Notariat beim Gründungsprozess vertreten."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gemäss den Vorgaben des von uns angefragten Notariats müssen die Handelsregisteranmeldung sowie die Opting-out-Erklärung, sofern erforderlich, weiterhin persönlich durch den Gründer unterzeichnet und die entsprechenden Unterschriften amtlich beglaubigt werden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Das Notariat übermittelt die vollständigen Gründungsunterlagen am Tag der Beurkundung direkt an das Handelsregisteramt des zukünftigen Sitzkantons."
+        }
+      ]
+    },
+    {
+      "h": "Wo kann ich meine Unterschrift beglaubigen lassen?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Je nach Kanton können Sie Ihre Unterschrift bei der Gemeindeverwaltung, einem Gemeindeammannamt, einem Notariat oder direkt beim Handelsregisteramt beglaubigen lassen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Für eine einfache Unterschriftenbeglaubigung dienen ca. CHF 15–30 je Unterschrift als Orientierung. Die Gebühren hängen von der zuständigen Stelle und dem Dokument ab; höhere Gebühren sind möglich."
+        },
+        {
+          "type": "paragraph",
+          "text": "Die «Gelbe Identifikation» der Schweizerischen Post bestätigt die Echtheit einer Ausweiskopie, ersetzt jedoch keine amtliche Unterschriftenbeglaubigung."
+        }
+      ]
+    },
+    {
+      "h": "Was nach der Gründung wichtig ist",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mit dem Handelsregistereintrag ist die Gründung abgeschlossen. Für die laufende Geschäftstätigkeit sind weitere administrative Aufgaben zu erledigen:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Eröffnungsbilanz erstellen",
+            "Doppelte Buchhaltung einrichten",
+            "Anmeldung als Arbeitgeber bei der Ausgleichskasse, sofern erforderlich",
+            "Lohnbuchhaltung und Sozialversicherungen organisieren",
+            "MWST-Pflicht prüfen",
+            "Steuer- und Abrechnungsfristen festhalten"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Auch mitarbeitende Gesellschafter gelten sozialversicherungsrechtlich grundsätzlich als Angestellte ihrer eigenen GmbH."
+        }
+      ]
+    },
+    {
+      "h": "Häufige Fragen",
+      "p": [],
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Kann ich eine GmbH alleine gründen?",
+              "answer": "Ja. Eine GmbH kann auch mit nur einem Gesellschafter gegründet werden."
+            },
+            {
+              "question": "Benötige ich zwingend eine Revisionsstelle?",
+              "answer": "Unter bestimmten Voraussetzungen kann auf die eingeschränkte Revision verzichtet werden. Dazu müssen unter anderem sämtliche Gesellschafter zustimmen und die Gesellschaft darf im Jahresdurchschnitt höchstens zehn Vollzeitstellen haben."
+            },
+            {
+              "question": "Kann ich eine GmbH in einem anderen Kanton gründen?",
+              "answer": "Ja. Die Beurkundung kann grundsätzlich unabhängig vom zukünftigen Firmensitz organisiert werden. Der Handelsregistereintrag erfolgt beim zuständigen Handelsregisteramt am Sitz der Gesellschaft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h": "GmbH gründen mit StartSaldo",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wir begleiten Sie bei der Vorbereitung Ihrer Firmengründung, koordinieren die notwendigen administrativen Schritte und unterstützen Sie auch nach der Gründung bei Ihrer Buchhaltung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mehr zu unserer [Gründungsbegleitung](/gruendung-startups)."
+        },
+        {
+          "type": "cta",
+          "label": "Kostenloses Erstgespräch vereinbaren",
+          "to": "/termin"
+        }
+      ]
+    },
+    {
+      "h": "Quellen und Stand",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[Schweizerisches Obligationenrecht – Art. 772 ff. und Art. 957 ff.](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[SECO – Checkliste zur GmbH-Gründung](https://www.kmu.admin.ch/de/checkliste-und-anleitung-wie-gruende-ich-eine-gmbh)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[SECO – Kriterien für die Revision](https://www.kmu.admin.ch/de/kriterien-fuer-die-revisionsstelle-und-revisionsart)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Handelsregister – GmbH-Neueintragung mit Bareinlage](https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/gmbh/neu-eintragen-bareinlage.html)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[SECO – Handelsregistergebühren](https://www.kmu.admin.ch/de/kostenpflichtiger-eintrag-ins-handelsregister)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Amtliche Unterschriftenbeglaubigung – Gebühren und Voraussetzungen](https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-und-beglaubigungen/beglaubigung-legalisation)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Notariatsgebühren für Beglaubigungen](https://www.notariate-zh.ch/de/notariat/beglaubigungen/gebuehren)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Kapitaleinzahlungskonto – Konditionen und Gebühren](https://www.ubs.com/ch/de/services/accounts-and-cards/corporate-accounts/capital-deposit-account.html)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Kapitaleinzahlungsbestätigung – Gebührentarif](https://www.zkb.ch/de/unternehmen/konten-karten/konten/kapitaleinzahlungskonto.html)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Schweizerische Post – Gelbe Identifikation](https://www.post.ch/de/geschaeftsloesungen/identifikation/gelbe-identifikation)"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Stand: Dezember 2026. Dieser Beitrag gibt einen allgemeinen Überblick und ersetzt keine individuelle Beratung.*"
+        }
+      ]
+    }
+  ],
+  "defaultNote": false,
+  "cta": "Kostenloses Erstgespräch vereinbaren",
+  "slug": "gmbh-gruenden-schweiz",
+  "enSlug": "setting-up-gmbh-switzerland",
+  "date": "2026-12-17",
+  "en": {
+    "title": "Setting up a GmbH in Switzerland: process, costs and requirements",
+    "desc": "From share capital and notarisation to Commercial Register registration – the essential steps and costs involved in establishing a Swiss limited liability company (GmbH).",
+    "seoTitle": "GmbH Formation: Costs & Process in Switzerland | StartSaldo",
+    "metaDescription": "Set up a Swiss GmbH: understand the process, costs, share capital and formation by power of attorney. With a checklist and official sources.",
+    "category": "Business formation",
+    "lead": [
+      "To establish a GmbH in Switzerland, you need a minimum share capital of CHF 20,000, notarisation and registration with the Commercial Register. Additional costs include notary fees, registration fees and, where applicable, fees for a capital deposit account. Company formation by power of attorney is also possible, subject to agreement with the notary."
+    ],
+    "sections": [
+      {
+        "h": "Requirements for establishing a GmbH",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A GmbH can be established by one or more individuals or legal entities."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before incorporation, the following details must be determined:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Company name including the legal designation “GmbH”",
+              "Business purpose and registered office",
+              "Shareholders and management",
+              "Share capital and its allocation",
+              "Signing authorities",
+              "Auditor or waiver of the limited audit (opting-out), where permitted"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The company must be represented by at least one appropriately authorised person residing in Switzerland."
+          }
+        ]
+      },
+      {
+        "h": "The GmbH formation process",
+        "p": [],
+        "blocks": [
+          {
+            "type": "list",
+            "variant": "numbered",
+            "items": [
+              "**Determine the Company Name and Structure** Check the proposed company name using the central business name index Zefix. Define your business purpose, ownership structure and management responsibilities.",
+              "**Deposit the Share Capital** For incorporation through a cash contribution, at least CHF 20,000 must be deposited into a capital deposit account. The bank then issues a capital deposit confirmation.",
+              "**Prepare the Formation Documents** The required documents generally include the articles of association, deed of incorporation, Commercial Register application, identification documents and any additional declarations or powers of attorney.",
+              "**Complete the Notarial Incorporation** The incorporation must be publicly notarised. Subject to agreement with the notary, this step may also be completed by an authorised representative.",
+              "**Register with the Commercial Register** The formation documents are submitted to the Commercial Register office responsible for the company’s registered office. The GmbH becomes an independent legal entity upon registration. The bank can subsequently release the share capital to the company."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "How much does it cost to establish a GmbH in Switzerland?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Business formation costs consist of several components."
+          },
+          {
+            "type": "table",
+            "label": "GmbH formation costs",
+            "headers": [
+              "Cost item",
+              "Amount"
+            ],
+            "rows": [
+              [
+                "Share capital",
+                "At least CHF 20,000"
+              ],
+              [
+                "Notary fees based on an indicative quotation",
+                "CHF 600–800 excl. VAT"
+              ],
+              [
+                "Commercial Register base fee",
+                "CHF 420"
+              ],
+              [
+                "Registration of individuals and their functions",
+                "CHF 20 per entry"
+              ],
+              [
+                "Registration of signing authorities",
+                "CHF 20 per entry"
+              ],
+              [
+                "Registration of an audit waiver (opting-out)",
+                "CHF 30"
+              ],
+              [
+                "Capital deposit account",
+                "Indicative range of approx. CHF 0–250, depending on bank and terms; higher fees may apply"
+              ],
+              [
+                "Official signature certification",
+                "Indicative range of approx. CHF 15–30 per signature; higher fees may apply"
+              ],
+              [
+                "Commercial Register extract and postage",
+                "Depending on requirements and canton"
+              ],
+              [
+                "Business formation support",
+                "Based on actual time required"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "According to published cantonal estimates, total Commercial Register fees may range from approximately CHF 500 to CHF 900. Individual articles of association, contributions in kind or more complex ownership structures may result in additional costs."
+          }
+        ]
+      },
+      {
+        "h": "Capital deposit account fees",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "For CHF 20,000 in share capital, an indicative range for a capital deposit account is approximately CHF 0–250. Free offers are often subject to conditions, such as subsequently maintaining a business account with the same bank. Higher fees may apply depending on the bank, tariff and additional services."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bank fees and conditions are subject to change. It is also worth considering the ongoing costs of the business account."
+          }
+        ]
+      },
+      {
+        "h": "Establishing a GmbH by power of attorney",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A GmbH formation can also be organised by an authorised representative. StartSaldo can represent you during the formation process, subject to agreement with the notary."
+          },
+          {
+            "type": "paragraph",
+            "text": "According to the requirements of the notary we consulted, the founder must still personally sign the Commercial Register application and, where required, the opting-out declaration. The corresponding signatures must be officially certified."
+          },
+          {
+            "type": "paragraph",
+            "text": "Under this procedure, the notary submits the complete formation documents on the day of notarisation directly to the Commercial Register office of the canton where the company will have its registered office."
+          }
+        ]
+      },
+      {
+        "h": "Where can you have your signature certified?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Depending on the canton, official signature certification is available through municipal administration offices, authorised municipal certification offices, notaries or Commercial Register offices."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a straightforward signature certification, approximately CHF 15–30 per signature serves as an indicative range. Fees depend on the competent authority and the document; higher fees may apply."
+          },
+          {
+            "type": "paragraph",
+            "text": "Swiss Post’s “Yellow Identification” service provides an authenticity-confirmed copy of an identification document. It does not replace official signature certification."
+          }
+        ]
+      },
+      {
+        "h": "What needs to be done after incorporation?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Once the company has been registered, further administrative and accounting tasks need to be completed:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Prepare the opening balance sheet",
+              "Set up double-entry bookkeeping",
+              "Register as an employer with the social security compensation office, where required",
+              "Organise payroll and social insurance",
+              "Assess VAT liability",
+              "Establish tax and reporting deadlines"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Shareholders working for their own GmbH are generally considered employees of the company for social security purposes."
+          }
+        ]
+      },
+      {
+        "h": "Frequently asked questions",
+        "p": [],
+        "blocks": [
+          {
+            "type": "faq",
+            "items": [
+              {
+                "question": "Can I establish a GmbH on my own?",
+                "answer": "Yes. A GmbH can be established by a single shareholder."
+              },
+              {
+                "question": "Does a GmbH require an auditor?",
+                "answer": "Under certain conditions, a company may waive the limited audit. Among other requirements, all shareholders must agree, and the company must have no more than ten full-time positions on an annual average."
+              },
+              {
+                "question": "Can I establish a GmbH in another Swiss canton?",
+                "answer": "Yes. Notarial incorporation can generally be organised independently of the company’s future registered office. Commercial Register registration takes place in the canton where the company is domiciled."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Establish your GmbH with StartSaldo",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We support you in preparing your company formation, coordinating the necessary administrative steps and setting up your accounting."
+          },
+          {
+            "type": "paragraph",
+            "text": "We are also happy to continue supporting your business after incorporation."
+          },
+          {
+            "type": "paragraph",
+            "text": "Learn more about our [business formation support](/gruendung-startups)."
+          },
+          {
+            "type": "cta",
+            "label": "Book a free initial consultation",
+            "to": "/termin"
+          }
+        ]
+      },
+      {
+        "h": "Sources and last updated",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "[Swiss Code of Obligations – Articles 772 et seq. and 957 et seq.](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[SECO – GmbH formation checklist](https://www.kmu.admin.ch/de/checkliste-und-anleitung-wie-gruende-ich-eine-gmbh)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[SECO – Audit requirements](https://www.kmu.admin.ch/de/kriterien-fuer-die-revisionsstelle-und-revisionsart)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Commercial Register – GmbH registration with cash contributions](https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/gmbh/neu-eintragen-bareinlage.html)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[SECO – Commercial Register fees](https://www.kmu.admin.ch/de/kostenpflichtiger-eintrag-ins-handelsregister)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Official signature certification – fees and requirements](https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-und-beglaubigungen/beglaubigung-legalisation)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Notarial certification fees](https://www.notariate-zh.ch/de/notariat/beglaubigungen/gebuehren)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Capital deposit account – terms and fees](https://www.ubs.com/ch/de/services/accounts-and-cards/corporate-accounts/capital-deposit-account.html)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Capital deposit confirmation – fee schedule](https://www.zkb.ch/de/unternehmen/konten-karten/konten/kapitaleinzahlungskonto.html)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Swiss Post – Yellow Identification](https://www.post.ch/de/geschaeftsloesungen/identifikation/gelbe-identifikation)"
+          },
+          {
+            "type": "paragraph",
+            "text": "*Last updated: December 2026. This article provides general information and does not replace individual professional advice.*"
+          }
+        ]
+      }
+    ],
+    "defaultNote": false,
+    "cta": "Book a free initial consultation"
+  }
+},
+{
+  "title": "Einzelfirma gründen in der Schweiz: Ablauf, Kosten und Anmeldung",
+  "desc": "Sich selbstständig machen, ohne Mindestkapital und Notariat – welche administrativen Schritte bei der Gründung einer Einzelfirma tatsächlich notwendig sind.",
+  "seoTitle": "Einzelfirma gründen Schweiz: Kosten & Ablauf | StartSaldo",
+  "metaDescription": "Einzelfirma gründen in der Schweiz: Ablauf, Kosten, AHV-Anmeldung, Handelsregister und MWST verständlich erklärt. Mit Checkliste und amtlichen Quellen.",
+  "category": "Gründung",
+  "lead": [
+    "Eine Einzelfirma entsteht grundsätzlich mit der Aufnahme der Geschäftstätigkeit. Es ist weder ein gesetzliches Mindestkapital noch eine notarielle Gründung erforderlich. Die zuständige Ausgleichskasse entscheidet über die Anerkennung als selbstständig erwerbende Person. Ab CHF 100'000 Jahresumsatz im letzten Geschäftsjahr ist ein Handelsregistereintrag grundsätzlich obligatorisch."
+  ],
+  "sections": [
+    {
+      "h": "Voraussetzungen für die Gründung einer Einzelfirma",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Die Einzelfirma wird von einer natürlichen Person geführt und besitzt keine eigene Rechtspersönlichkeit. Das bedeutet:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Kein gesetzliches Mindestkapital",
+            "Keine notarielle Beurkundung",
+            "Persönliche Haftung mit dem Geschäfts- und Privatvermögen",
+            "Besteuerung des Geschäftsgewinns über die persönliche Steuererklärung"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Wird ein Firmenname verwendet, muss dieser den Familiennamen des Inhabers enthalten. Je nach Tätigkeit können besondere Bewilligungen erforderlich sein."
+        }
+      ]
+    },
+    {
+      "h": "Ablauf einer Einzelfirmengründung",
+      "p": [],
+      "blocks": [
+        {
+          "type": "list",
+          "variant": "numbered",
+          "items": [
+            "**Geschäftstätigkeit vorbereiten** Definieren Sie Ihre Dienstleistungen, Preise und Zielgruppe. Prüfen Sie ausserdem, ob Ihre Tätigkeit besondere Bewilligungen oder Versicherungen erfordert.",
+            "**Geschäftstätigkeit aufnehmen** Sie können grundsätzlich bereits erste Aufträge annehmen und Rechnungen ausstellen, bevor die Anerkennung als selbstständig erwerbende Person vorliegt, sofern keine besonderen Bewilligungspflichten entgegenstehen.",
+            "**Anmeldung bei der Ausgleichskasse** Melden Sie Ihre selbstständige Tätigkeit zeitnah bei der zuständigen AHV-Ausgleichskasse an. Diese prüft Ihre tatsächlichen Arbeits- und Auftragsverhältnisse.",
+            "**Handelsregisterpflicht und MWST prüfen** Je nach Umsatz und Tätigkeit sind ein Handelsregistereintrag und eine Anmeldung bei der Mehrwertsteuer erforderlich.",
+            "**Buchhaltung einrichten** Ein separates Geschäftskonto und eine geordnete Belegablage erleichtern die Trennung zwischen privaten und geschäftlichen Ausgaben erheblich."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Wann gilt man als selbstständig erwerbend?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nicht jede Tätigkeit, die als selbstständig bezeichnet wird, gilt auch sozialversicherungsrechtlich als solche. Die zuständige Ausgleichskasse berücksichtigt unter anderem folgende Kriterien:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Auftreten im eigenen Namen und auf eigene Rechnung",
+            "Eigenes wirtschaftliches Risiko",
+            "Selbstständige Organisation der Arbeit",
+            "Tätigkeit für mehrere Auftraggeber",
+            "Eigene Betriebsmittel und geschäftliche Investitionen"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Anerkennung erfolgt anhand der gesamten tatsächlichen Situation. Ein Handelsregistereintrag oder eine eigene Website allein reicht dafür nicht aus. Wer ausschliesslich für einen Auftraggeber tätig ist, sollte insbesondere das Risiko einer Einstufung als unselbstständig erwerbende Person beachten."
+        }
+      ]
+    },
+    {
+      "h": "Welche Unterlagen benötigt die Ausgleichskasse?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Je nach Tätigkeit können folgende Nachweise verlangt werden:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bereits ausgestellte Rechnungen",
+            "Offerten und Auftragsbestätigungen",
+            "Verträge mit Kunden",
+            "Nachweise über betriebliche Investitionen",
+            "Werbematerial oder eigene Website",
+            "Angaben zum voraussichtlichen Einkommen"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Anmeldung erfolgt in der Regel nach Aufnahme der Geschäftstätigkeit, da konkrete Nachweise für die Beurteilung erforderlich sind."
+        }
+      ]
+    },
+    {
+      "h": "Was kostet die Gründung einer Einzelfirma?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Die Einzelfirma gehört zu den Rechtsformen mit den niedrigsten obligatorischen Gründungsgebühren."
+        },
+        {
+          "type": "table",
+          "label": "Gründungskosten einer Einzelfirma",
+          "headers": [
+            "Kostenpunkt",
+            "Ohne Handelsregistereintrag",
+            "Mit Handelsregistereintrag"
+          ],
+          "rows": [
+            [
+              "Mindestkapital",
+              "CHF 0",
+              "CHF 0"
+            ],
+            [
+              "Notariat",
+              "CHF 0",
+              "CHF 0"
+            ],
+            [
+              "Handelsregister-Grundgebühr",
+              "CHF 0",
+              "CHF 80"
+            ],
+            [
+              "Weitere Personen- und Zeichnungsberechtigungseinträge",
+              "CHF 0",
+              "Je CHF 20, soweit erforderlich"
+            ],
+            [
+              "Unterschriftenbeglaubigung",
+              "Nicht erforderlich",
+              "Zur Orientierung ca. CHF 15–30; höhere Gebühren möglich"
+            ],
+            [
+              "Anmeldung bei der Ausgleichskasse",
+              "Grundsätzlich gebührenfrei",
+              "Grundsätzlich gebührenfrei"
+            ],
+            [
+              "MWST-Anmeldung",
+              "Grundsätzlich gebührenfrei",
+              "Grundsätzlich gebührenfrei"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Unterhalb der Handelsregister-Umsatzgrenze kann eine einfache Einzelfirma ohne obligatorische Gründungsgebühren entstehen. Kosten für freiwillige Dienstleistungen, Versicherungen, Geschäftskonten und besondere Bewilligungen sind separat zu berücksichtigen."
+        }
+      ]
+    },
+    {
+      "h": "Wann muss eine Einzelfirma ins Handelsregister?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gemäss Art. 931 OR besteht grundsätzlich eine Eintragungspflicht, wenn im letzten Geschäftsjahr mindestens CHF 100'000 Jahresumsatz erzielt wurden. Für bestimmte freie Berufe und landwirtschaftliche Tätigkeiten bestehen gesetzliche Ausnahmen. Unterhalb dieser Grenze ist ein freiwilliger Eintrag möglich."
+        }
+      ]
+    },
+    {
+      "h": "Welche Umsatzgrenzen müssen Selbstständige kennen?",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Die verschiedenen Umsatzgrenzen werden häufig miteinander verwechselt."
+        },
+        {
+          "type": "table",
+          "label": "Umsatzgrenzen für Einzelfirmen",
+          "headers": [
+            "Jahresumsatz",
+            "Bedeutung"
+          ],
+          "rows": [
+            [
+              "Unter CHF 100'000",
+              "Handelsregistereintrag grundsätzlich freiwillig"
+            ],
+            [
+              "Ab CHF 100'000",
+              "Handelsregistereintrag grundsätzlich obligatorisch, sofern der Umsatz im letzten Geschäftsjahr erreicht wurde"
+            ],
+            [
+              "Ab CHF 100'000 massgebendem MWST-Umsatz",
+              "Grundsätzlich obligatorische MWST-Pflicht"
+            ],
+            [
+              "Ab CHF 500'000 Umsatz im letzten Geschäftsjahr",
+              "Vollständige Buchführung und Rechnungslegung nach OR"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Die MWST-Pflicht und die Handelsregisterpflicht sind getrennt zu beurteilen. Insbesondere bei der MWST ist bei Neugründungen der voraussichtliche massgebende Umsatz der ersten zwölf Monate zu berücksichtigen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Für den Handelsregistereintrag gelten die oben erwähnten gesetzlichen Ausnahmen. Die MWST-Pflicht richtet sich nach dem massgebenden weltweiten Umsatz und der Art der Leistungen; Details finden Sie im [MWST-Ratgeber](/ratgeber/mwst-pflicht-schweiz)."
+        }
+      ]
+    },
+    {
+      "h": "Buchhaltung, AHV und Steuern",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Auch ohne Handelsregistereintrag besteht eine Buchführungspflicht. Bei einem Umsatz unter CHF 500'000 genügt grundsätzlich eine vereinfachte Buchhaltung über Einnahmen, Ausgaben und Vermögenslage. Der Gewinn der Einzelfirma wird über die persönliche Steuererklärung versteuert und bildet grundsätzlich die Basis für die Berechnung der AHV-, IV- und EO-Beiträge. Selbstständig erwerbende Personen sind nicht obligatorisch der Arbeitslosenversicherung, der Unfallversicherung oder der beruflichen Vorsorge unterstellt. Der persönliche Versicherungsschutz sollte deshalb frühzeitig geprüft werden."
+        }
+      ]
+    },
+    {
+      "h": "Häufige Fragen",
+      "p": [],
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Kann ich eine Einzelfirma neben meiner Festanstellung gründen?",
+              "answer": "Ja. Eine selbstständige Tätigkeit im Nebenerwerb ist grundsätzlich möglich. Beachten Sie jedoch Ihre arbeitsvertraglichen Pflichten und melden Sie die selbstständige Tätigkeit bei der zuständigen Ausgleichskasse an."
+            },
+            {
+              "question": "Brauche ich zwingend ein Geschäftskonto?",
+              "answer": "Ein separates Geschäftskonto ist grundsätzlich nicht gesetzlich vorgeschrieben, erleichtert jedoch die Buchhaltung und die Abgrenzung privater und geschäftlicher Transaktionen."
+            },
+            {
+              "question": "Muss ich mir als Inhaber einer Einzelfirma einen Lohn auszahlen?",
+              "answer": "Nein. Als Inhaber einer Einzelfirma beziehen Sie keinen eigenen Arbeitnehmerlohn. Geldbezüge für private Zwecke werden als Privatentnahmen verbucht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Einzelfirma gründen mit StartSaldo",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wir unterstützen Sie bei der Anmeldung Ihrer selbstständigen Tätigkeit, dem Handelsregistereintrag, der Abklärung der MWST-Pflicht und der Einrichtung Ihrer Buchhaltung. Auch nach der Gründung begleiten wir Sie gerne bei den laufenden administrativen und buchhalterischen Aufgaben."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mehr zu unserer [Gründungsbegleitung](/gruendung-startups)."
+        },
+        {
+          "type": "cta",
+          "label": "Kostenloses Erstgespräch vereinbaren",
+          "to": "/termin"
+        }
+      ]
+    },
+    {
+      "h": "Quellen und Stand",
+      "p": [],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[Schweizerisches Obligationenrecht – Art. 931, 945 und 957](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[SECO – Einzelfirma](https://www.kmu.admin.ch/de/rechtsform-einzelunternehmen)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[AHV/IV – Merkblatt 2.02: Beiträge der Selbstständigerwerbenden](https://www.ahv-iv.ch/p/2.02.d)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[ESTV – MWST-Steuerpflicht](https://www.estv.admin.ch/de/mwst-steuerpflicht)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Handelsregister – Einzelfirma neu eintragen](https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/einzelunternehmen/neu-eintragen.html)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[SECO – Handelsregistergebühren](https://www.kmu.admin.ch/de/kostenpflichtiger-eintrag-ins-handelsregister)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Amtliche Unterschriftenbeglaubigung – Gebühren und Voraussetzungen](https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-und-beglaubigungen/beglaubigung-legalisation)"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Notariatsgebühren für Beglaubigungen](https://www.notariate-zh.ch/de/notariat/beglaubigungen/gebuehren)"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Stand: Dezember 2026. Dieser Beitrag gibt einen allgemeinen Überblick und ersetzt keine individuelle Beratung.*"
+        }
+      ]
+    }
+  ],
+  "defaultNote": false,
+  "cta": "Kostenloses Erstgespräch vereinbaren",
+  "slug": "einzelfirma-gruenden-schweiz",
+  "enSlug": "setting-up-sole-proprietorship-switzerland",
+  "date": "2026-12-17",
+  "en": {
+    "title": "Setting up a sole proprietorship in Switzerland: process, costs and registration",
+    "desc": "Becoming self-employed without minimum capital or notarisation – the essential administrative steps involved in establishing a sole proprietorship in Switzerland.",
+    "seoTitle": "Swiss Sole Proprietorship: Costs & Process | StartSaldo",
+    "metaDescription": "Set up a Swiss sole proprietorship: understand the process, costs, social security registration, Commercial Register and VAT obligations.",
+    "category": "Business formation",
+    "lead": [
+      "A sole proprietorship generally comes into existence when you begin your business activities. Neither statutory minimum capital nor notarisation is required. The responsible social security compensation office determines whether you qualify as self-employed. Commercial Register registration generally becomes mandatory once annual turnover reaches CHF 100,000 in the previous financial year."
+    ],
+    "sections": [
+      {
+        "h": "Requirements for establishing a sole proprietorship",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A sole proprietorship is operated by an individual and does not have a separate legal personality."
+          },
+          {
+            "type": "paragraph",
+            "text": "This means:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "No statutory minimum capital",
+              "No notarisation required",
+              "Personal liability extending to business and private assets",
+              "Business profits taxed through the owner’s personal tax return"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The company name must include the owner’s surname. Depending on the business activity, additional permits may be required."
+          }
+        ]
+      },
+      {
+        "h": "The sole proprietorship formation process",
+        "p": [],
+        "blocks": [
+          {
+            "type": "list",
+            "variant": "numbered",
+            "items": [
+              "**Prepare Your Business Activities** Define your services, pricing and target market. Check whether your business activity requires specific permits or insurance coverage.",
+              "**Start Your Business Activities** You can generally accept your first assignments and issue invoices before receiving formal recognition of your self-employed status, provided no specific licensing requirements apply.",
+              "**Register with the Social Security Compensation Office** Register your self-employed activity promptly with the responsible social security compensation office (AHV/OASI). The office assesses your actual working arrangements and relationships with your clients.",
+              "**Assess Commercial Register and VAT Obligations** Depending on your turnover and business activity, Commercial Register registration and VAT registration may be required.",
+              "**Set Up Your Accounting** A separate business bank account and organised document management make it considerably easier to distinguish between private and business expenses."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "When are you considered self-employed in Switzerland?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Not every activity described as self-employment qualifies as such for Swiss social security purposes."
+          },
+          {
+            "type": "paragraph",
+            "text": "The responsible compensation office assesses various criteria, including:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Operating in your own name and on your own account",
+              "Bearing your own financial risk",
+              "Independently organising your work",
+              "Working for multiple clients",
+              "Using your own business resources and making business investments"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Recognition is based on the circumstances as a whole. A Commercial Register entry or a business website alone is not sufficient."
+          },
+          {
+            "type": "paragraph",
+            "text": "Individuals working exclusively for one client should pay particular attention to the risk of being classified as employees for social security purposes."
+          }
+        ]
+      },
+      {
+        "h": "Which documents does the compensation office require?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Depending on your business activity, you may be asked to provide:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Invoices already issued",
+              "Quotations and order confirmations",
+              "Contracts with clients",
+              "Evidence of business investments",
+              "Promotional materials or a business website",
+              "Estimated income from self-employment"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Registration generally takes place after business activities have commenced, as the compensation office requires evidence of your actual activities."
+          }
+        ]
+      },
+      {
+        "h": "How much does it cost to establish a sole proprietorship?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "A sole proprietorship is one of the legal structures with the lowest mandatory formation costs in Switzerland."
+          },
+          {
+            "type": "table",
+            "label": "Sole proprietorship formation costs",
+            "headers": [
+              "Cost item",
+              "Without Commercial Register entry",
+              "With Commercial Register entry"
+            ],
+            "rows": [
+              [
+                "Minimum capital",
+                "CHF 0",
+                "CHF 0"
+              ],
+              [
+                "Notary fees",
+                "CHF 0",
+                "CHF 0"
+              ],
+              [
+                "Commercial Register base fee",
+                "CHF 0",
+                "CHF 80"
+              ],
+              [
+                "Additional individual and signing authority entries",
+                "CHF 0",
+                "CHF 20 per entry, where applicable"
+              ],
+              [
+                "Official signature certification",
+                "Not required",
+                "Indicative range of approx. CHF 15–30; higher fees may apply"
+              ],
+              [
+                "Social security registration",
+                "Generally free",
+                "Generally free"
+              ],
+              [
+                "VAT registration",
+                "Generally free",
+                "Generally free"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Below the mandatory Commercial Register threshold, a straightforward sole proprietorship may be established without mandatory formation fees. Costs for professional support, insurance, business bank accounts and specific permits must be considered separately."
+          }
+        ]
+      },
+      {
+        "h": "When is Commercial Register registration mandatory?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Under Article 931 of the Swiss Code of Obligations, registration is generally mandatory if annual turnover reached at least CHF 100,000 in the previous financial year."
+          },
+          {
+            "type": "paragraph",
+            "text": "Statutory exceptions apply to certain liberal professions and agricultural activities."
+          },
+          {
+            "type": "paragraph",
+            "text": "Below this threshold, voluntary registration is possible."
+          }
+        ]
+      },
+      {
+        "h": "Which turnover thresholds should self-employed individuals know?",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The different turnover thresholds are frequently confused."
+          },
+          {
+            "type": "table",
+            "label": "Turnover thresholds for sole proprietorships",
+            "headers": [
+              "Annual turnover",
+              "Implications"
+            ],
+            "rows": [
+              [
+                "Below CHF 100,000",
+                "Commercial Register registration is generally voluntary"
+              ],
+              [
+                "CHF 100,000 or more",
+                "Commercial Register registration is generally mandatory if the threshold was reached in the previous financial year"
+              ],
+              [
+                "CHF 100,000 or more in relevant VAT turnover",
+                "VAT registration is generally mandatory"
+              ],
+              [
+                "CHF 500,000 or more in the previous financial year",
+                "Full bookkeeping and financial reporting under the Swiss Code of Obligations"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Commercial Register and VAT obligations must be assessed separately. For newly established businesses, expected relevant turnover during the first twelve months is particularly important when assessing VAT liability."
+          },
+          {
+            "type": "paragraph",
+            "text": "The statutory exceptions mentioned above apply to Commercial Register registration. VAT liability depends on relevant worldwide turnover and the nature of the supplies; see our [VAT guide](/ratgeber/mwst-pflicht-schweiz) for details."
+          }
+        ]
+      },
+      {
+        "h": "Accounting, social security and taxes",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Accounting obligations apply even without Commercial Register registration."
+          },
+          {
+            "type": "paragraph",
+            "text": "For sole proprietorships with an annual turnover below CHF 500,000, simplified bookkeeping covering income, expenses and financial position is generally sufficient."
+          },
+          {
+            "type": "paragraph",
+            "text": "Business profits are included in the owner’s personal tax return and generally form the basis for calculating contributions to Old-Age and Survivors’ Insurance (OASI/AHV), Disability Insurance (DI/IV) and Income Compensation (IC/EO)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Self-employed individuals are not subject to mandatory unemployment insurance, accident insurance or occupational pension provision for their self-employed activity. Personal insurance coverage should therefore be reviewed at an early stage."
+          }
+        ]
+      },
+      {
+        "h": "Frequently asked questions",
+        "p": [],
+        "blocks": [
+          {
+            "type": "faq",
+            "items": [
+              {
+                "question": "Can I establish a sole proprietorship alongside my employment?",
+                "answer": "Yes. Self-employment as a secondary occupation is generally possible. However, you should consider your contractual obligations towards your employer and register your self-employed activity with the responsible compensation office."
+              },
+              {
+                "question": "Do I need a separate business bank account?",
+                "answer": "A separate business bank account is generally not a legal requirement for a sole proprietorship. However, it makes bookkeeping and the distinction between private and business transactions considerably easier."
+              },
+              {
+                "question": "Do I need to pay myself a salary as the owner of a sole proprietorship?",
+                "answer": "No. As the owner of a sole proprietorship, you do not receive an employee salary from your own business. Money withdrawn for personal use is recorded as private withdrawals."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Establish your sole proprietorship with StartSaldo",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We support you with registering your self-employed activity, preparing your Commercial Register application, assessing VAT obligations and setting up your accounting."
+          },
+          {
+            "type": "paragraph",
+            "text": "We are also happy to assist with your ongoing administrative and accounting responsibilities once your business is established."
+          },
+          {
+            "type": "paragraph",
+            "text": "Learn more about our [business formation support](/gruendung-startups)."
+          },
+          {
+            "type": "cta",
+            "label": "Book a free initial consultation",
+            "to": "/termin"
+          }
+        ]
+      },
+      {
+        "h": "Sources and last updated",
+        "p": [],
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "[Swiss Code of Obligations – Articles 931, 945 and 957](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[SECO – Sole proprietorships](https://www.kmu.admin.ch/de/rechtsform-einzelunternehmen)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[OASI/DI – Leaflet 2.02: Self-employed contributions](https://www.ahv-iv.ch/p/2.02.e)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[FTA – VAT liability](https://www.estv.admin.ch/de/mwst-steuerpflicht)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Commercial Register – Sole proprietorship registration](https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/einzelunternehmen/neu-eintragen.html)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[SECO – Commercial Register fees](https://www.kmu.admin.ch/de/kostenpflichtiger-eintrag-ins-handelsregister)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Official signature certification – fees and requirements](https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-und-beglaubigungen/beglaubigung-legalisation)"
+          },
+          {
+            "type": "paragraph",
+            "text": "[Notarial certification fees](https://www.notariate-zh.ch/de/notariat/beglaubigungen/gebuehren)"
+          },
+          {
+            "type": "paragraph",
+            "text": "*Last updated: December 2026. This article provides general information and does not replace individual professional advice.*"
+          }
+        ]
+      }
+    ],
+    "defaultNote": false,
+    "cta": "Book a free initial consultation"
+  }
+},
   {
     slug: "lohnbuchhaltung-auslagern-kleinunternehmen",
     title: "Lohnbuchhaltung auslagern: Wann lohnt es sich für Schweizer Kleinunternehmen?",
@@ -1772,7 +3019,7 @@ export const articlesForLang = (lang: GuideLang) => articles.filter((a) => lang 
 export const localize = (a: Article, lang: GuideLang) => {
   const content = lang === "en" && a.en ? a.en : a;
   return {
-    slug: a.slug,
+    slug: lang === "en" ? (a.enSlug ?? a.slug) : a.slug,
     date: a.date,
     title: content.title,
     desc: content.desc,
@@ -1785,4 +3032,4 @@ export const localize = (a: Article, lang: GuideLang) => {
     defaultNote: content.defaultNote,
   };
 };
-export const articleBySlug = (slug: string, lang: GuideLang = "de") => articles.find((a) => a.slug === slug && (lang === "de" || a.en));
+export const articleBySlug = (slug: string, lang: GuideLang = "de") => articles.find((a) => (a.slug === slug || (lang === "en" && a.enSlug === slug)) && (lang === "de" || a.en));

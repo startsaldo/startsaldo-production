@@ -7,14 +7,14 @@ export const Route = createFileRoute("/en/guides/$slug")({
   staticData: { sitemap: true },
   loader: ({ params }) => {
     const a = articleBySlug(params.slug, "en");
-    if (!a) throw notFound();
+    if (!a || localize(a, "en").slug !== params.slug) throw notFound();
     return a;
   },
   head: ({ loaderData: raw, params }) => {
     if (!raw) return { meta: [{ title: "Article not found | StartSaldo" }, { name: "robots", content: "noindex" }] };
     const a = localize(raw, "en");
     const url = `${SITE}/en/guides/${params.slug}`;
-    const alt = `${SITE}/ratgeber/${params.slug}`;
+    const alt = `${SITE}/ratgeber/${raw.slug}`;
     return {
       meta: [
         { title: a.seoTitle ?? `${a.title} | StartSaldo` }, { name: "description", content: a.metaDescription ?? a.desc },

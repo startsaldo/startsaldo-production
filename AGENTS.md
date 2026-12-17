@@ -21,7 +21,7 @@
 - The header dropdown and hamburger menu render navOrder (service pages only); the region page is deliberately kept out of the menu but stays linked from the footer, so it remains crawlable while the menu reads as services only.
 - The site's public origin is https://www.startsaldo.ch (the bare domain 308-redirects to www), so every canonical, og:url, hreflang alternate, sitemap <loc>, robots Sitemap directive and structured-data URL must use that exact host; src/components/service-pages.ts exports SITE as the single source, and public/llms.txt lists only public content routes on the same host.
 
-- Ratgeber (blog) articles live as data in src/components/ratgeber.ts (de + en fields) rendered by /ratgeber[/$slug] and /en/guides[/$slug] — one place to add posts; sitemap entries follow the content automatically; add new slugs to llms.txt.
+- Ratgeber data lives in src/components/ratgeber.ts (DE/EN); /ratgeber/$slug and /en/guides/$slug share it. Relationships use the German slug; optional enSlug goes through localize for English links, heads and sitemap. Add public paths to llms.txt.
 - Accordion content is always rendered (forceMount, hidden when closed) so FAQ answers are in the server HTML for search and AI crawlers.
 - Service pages and Ratgeber articles cross-link via relatedGuides (service-page.tsx) and relatedServices (ratgeber-page.tsx); extend both maps when adding pages or articles.
 

@@ -14,7 +14,7 @@ export const Route = createFileRoute("/ratgeber/$slug")({
     if (!raw) return { meta: [{ title: "Beitrag nicht gefunden | StartSaldo" }, { name: "robots", content: "noindex" }] };
     const a = localize(raw, "de");
     const url = `${SITE}/ratgeber/${params.slug}`;
-    const alt = `${SITE}/en/guides/${params.slug}`;
+    const alt = `${SITE}/en/guides/${localize(raw, "en").slug}`;
     return {
       meta: [
         { title: a.seoTitle ?? `${a.title} | StartSaldo` }, { name: "description", content: a.metaDescription ?? a.desc },
