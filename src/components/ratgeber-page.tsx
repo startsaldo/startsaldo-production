@@ -1,6 +1,6 @@
 import { serviceOrder, services, servicePaths, type ServiceSlug } from "@/components/service-pages";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Mail } from "lucide-react";
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/reveal";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
@@ -8,14 +8,58 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Button } from "@/components/ui/button";
 import { articleBySlug, articlesForLang, localize, type Article, type ArticleBlock, type GuideLang } from "@/components/ratgeber";
 import { softHyphenate } from "@/lib/hyphenate";
+import audeliaPhoto from "@/assets/audelia-photo.webp";
+import sarahPhoto from "@/assets/sarah-photo.webp";
+import danielPhoto from "@/assets/daniel-photo.webp";
 
 const t = {
   de: { h: "Ratgeber", acc: "für KMU und Start-ups", sub: "Klare Antworten auf häufige Fragen zu Gründung, Buchhaltung, Lohn und MWST in der Schweiz.", more: "Weiterlesen", back: "← Ratgeber", note: "Dieser Beitrag gibt einen allgemeinen Überblick und ersetzt keine individuelle Beratung.", q: "Fragen zu Ihrer Situation?", cta: "Kostenloses Erstgespräch", summary: "Kurz gesagt", locale: "de-CH" },
   en: { h: "Guides", acc: "for SMEs and start-ups", sub: "Clear answers to common questions on company formation, accounting, payroll and VAT in Switzerland.", more: "Read more", back: "← Guides", note: "This article gives a general overview and does not replace individual advice.", q: "Questions about your situation?", cta: "Free initial consultation", summary: "In short", locale: "en-GB" },
 };
 
+const indexCopy = {
+  de: {
+    articles: "Alle Ratgeber",
+    teamTitle: "Wer steht hinter unseren Ratgebern?",
+    teamIntro: "Audelia, Sarah und Daniel erstellen unsere Beiträge und verantworten deren fachliche Inhalte. Jede Person bringt ihre praktische Erfahrung aus ihrem Fachbereich ein.",
+    contactTitle: "Fragen oder ein Themenwunsch?",
+    contactText: "Ihre Frage wurde nicht beantwortet? Schreiben Sie uns gerne. Oder besprechen Sie Ihr Anliegen in einem kostenlosen Erstgespräch mit uns.",
+    email: "E-Mail schreiben",
+  },
+  en: {
+    articles: "All guides",
+    teamTitle: "Who is behind our guides?",
+    teamIntro: "Audelia, Sarah and Daniel write our guides and are responsible for their specialist content. Each person contributes practical experience from their own field.",
+    contactTitle: "Questions or a topic suggestion?",
+    contactText: "Didn’t find the answer you were looking for? Feel free to write to us, or discuss your situation with us in a free initial consultation.",
+    email: "Write an email",
+  },
+};
+
+const guideTeam = [
+  {
+    name: "Audelia Babbev-Pittet",
+    photo: audeliaPhoto,
+    de: { role: "Gründerin & Finanzbuchhalterin", text: "Sie betreut Finanzbuchhaltung, Firmengründungen und Steuererklärungen und arbeitet seit 2015 im Finanz- und Kryptobereich." },
+    en: { role: "Founder & financial accountant", text: "She handles financial accounting, company formations and tax returns, and has worked in finance and crypto since 2015." },
+  },
+  {
+    name: "Sarah Mogel",
+    photo: sarahPhoto,
+    de: { role: "Gründerin & Spezialistin für Payroll und Sozialversicherungen", text: "Sie arbeitet seit 2002 in der Lohn- und Finanzbuchhaltung und bringt ihre Erfahrung zu Lohn, Sozialversicherungen und Vorsorge ein." },
+    en: { role: "Founder & specialist for payroll and social insurance", text: "She has worked in payroll and financial accounting since 2002 and contributes her experience in payroll, social insurance and pensions." },
+  },
+  {
+    name: "Daniel Babbev",
+    photo: danielPhoto,
+    de: { role: "Gründer und General Manager", text: "Er verantwortet die Organisation und Weiterentwicklung von StartSaldo und ist unser Spezialist für Krypto und IT." },
+    en: { role: "Founder and General Manager", text: "He is responsible for organisation and ongoing development at StartSaldo and is our crypto and IT specialist." },
+  },
+] as const;
+
 export function RatgeberIndex({ lang }: { lang: GuideLang }) {
   const c = t[lang];
+  const ic = indexCopy[lang];
   return (
     <main className="bg-background text-foreground">
       <SiteHeader lang={lang} altTo={lang === "de" ? "/en/guides" : "/ratgeber"} />
@@ -25,11 +69,35 @@ export function RatgeberIndex({ lang }: { lang: GuideLang }) {
           <p className="hero-reveal hero-reveal-2 mx-auto mt-6 max-w-[640px] text-base leading-7 text-band-foreground/75 md:text-[18px]">{c.sub}</p>
         </div>
       </section>
-      <section className="section-pad bg-card">
+      <section aria-labelledby="guide-team-title" className="section-pad bg-card">
+        <div className="section-shell">
+          <Reveal>
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 id="guide-team-title" className="heading-lg">{ic.teamTitle}</h2>
+              <p className="mt-5 text-base leading-7 text-muted-foreground md:text-[18px]">{ic.teamIntro}</p>
+            </div>
+          </Reveal>
+          <div className="mt-10 grid items-stretch gap-4 md:grid-cols-3 md:gap-5 lg:mt-12">
+            {guideTeam.map((person, i) => (
+              <Reveal key={person.name} delay={i * 80} className="h-full">
+                <article className="grid h-full grid-cols-[104px_minmax(0,1fr)] gap-4 rounded-[20px] bg-sage-soft p-4 md:block md:p-6">
+                  <img src={person.photo} alt={person.name} width={1145} height={1374} loading="lazy" decoding="async" className="aspect-square w-full self-start rounded-[12px] object-cover object-top md:rounded-[16px]" />
+                  <div className="min-w-0">
+                    <h3 className="break-words text-[20px] font-semibold leading-tight md:mt-5 md:text-[24px]">{person.name}</h3>
+                    <p className="mt-1 text-sm font-semibold leading-5 text-primary md:mt-2 md:text-[15px] md:leading-6">{person[lang].role}</p>
+                  </div>
+                  <p className="col-span-2 mt-1 text-[15px] leading-6 text-muted-foreground md:col-span-1 md:mt-4">{person[lang].text}</p>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section aria-label={ic.articles} className="section-pad bg-sage-soft">
         <div className="section-shell grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {articlesForLang(lang).map((raw, i) => {
             const a = localize(raw, lang);
-            const cls = "flex h-full flex-col rounded-[20px] bg-sage-soft p-6 transition-colors hover:bg-sage md:rounded-[24px] md:p-8";
+            const cls = "flex h-full flex-col rounded-[20px] bg-card p-6 transition-colors hover:bg-sage md:rounded-[24px] md:p-8";
             const inner = (<>
               <span className="self-start rounded-md bg-warm-soft px-2.5 py-1 text-xs font-semibold uppercase tracking-wide text-warm-accent">{a.category}</span>
               <h2 className="mt-3 text-[22px] font-semibold leading-tight">{a.title}</h2>
@@ -45,6 +113,21 @@ export function RatgeberIndex({ lang }: { lang: GuideLang }) {
             );
           })}
         </div>
+      </section>
+      <section aria-labelledby="guide-contact-title" className="section-pad bg-card">
+        <Reveal className="section-shell max-w-[760px] text-center">
+          <h2 id="guide-contact-title" className="heading-lg">{ic.contactTitle}</h2>
+          <p className="mx-auto mt-5 max-w-[650px] text-base leading-7 text-muted-foreground md:text-[18px]">{ic.contactText}</p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Button asChild className="h-auto min-h-11 max-w-full whitespace-normal bg-primary px-5 py-3 text-primary-foreground hover:bg-primary-hover">
+              <a href="mailto:info@startsaldo.ch"><Mail aria-hidden="true" className="size-4 shrink-0" />{ic.email}</a>
+            </Button>
+            <Button asChild variant="outline" className="h-auto min-h-11 max-w-full whitespace-normal px-5 py-3">
+              <Link to={lang === "de" ? "/termin" : "/en/appointment"}>{c.cta}<ArrowRight aria-hidden="true" className="size-4 shrink-0" /></Link>
+            </Button>
+          </div>
+          <a href="mailto:info@startsaldo.ch" className="mt-5 inline-block break-all font-semibold text-primary underline-offset-4 hover:underline">info@startsaldo.ch</a>
+        </Reveal>
       </section>
       <SiteFooter lang={lang} />
     </main>

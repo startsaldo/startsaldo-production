@@ -1,5 +1,6 @@
 # Roadmap
 
+- [x] Ratgeberübersicht DE/EN: persönliche Vorstellung von Audelia, Sarah und Daniel mit Porträts und Fachbereichen sowie Kontaktbereich unter den zehn Artikeln; Computer/Handy, Kontaktlinks und 25 Ratgeber-Tests geprüft.
 - [x] Gründung & Start-ups im Leistungen-Menü DE/EN aufgenommen; Links auf Computer/Handy geprüft.
 - [x] Alle 34 DE/EN-Seitenpaare auf Aussagen, Beträge, Tabellen und Verlinkungen abgeglichen; Lohn-Ratgeber, Lohn-FAQ, MWST-Formulierung, St.-Gallen-Doppelung und Sprachwechsel der Rechtstexte korrigiert. 68 Tests bestanden; Browserprüfung aller Sprachpaare erfolgreich. Nur-DE-Kostenratgeber ist eine bestätigte Ausnahme.
 - [x] «Treuhänder-Kosten für GmbHs» bleibt auf ausdrücklichen Wunsch nur auf Deutsch; die bewusste Ausnahme ist bestätigt.
