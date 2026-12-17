@@ -915,15 +915,17 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocks": [
       {
         "title": "Die bisherige Organisation überprüfen",
-        "description": "Die Buchhaltung selbst zu führen kann sinnvoll sein, solange genügend Zeit und Fachwissen vorhanden sind. Wenn Belege liegen bleiben, Abstimmungen immer wieder verschoben werden oder der Jahresabschluss viel Zeit beansprucht, lohnt es sich, die bisherige Organisation zu überprüfen.",
+        "description": "Die Buchhaltung selbst zu führen kann sinnvoll sein, wenn Zeit und Fachwissen vorhanden sind.",
         "items": [
           "Eine vollständige Auslagerung ist nicht immer notwendig.",
-          "Sie entscheiden, welche Arbeiten Sie selbst übernehmen und welche Sie uns übergeben."
+          "Sie entscheiden, welche Arbeiten Sie selbst übernehmen und welche Sie uns übergeben.",
+          "Liegen gebliebene Belege und verschobene Abstimmungen erkennen",
+          "Zeitaufwand für den Jahresabschluss prüfen"
         ]
       },
       {
         "title": "Den Jahresabschluss rechtzeitig vorbereiten",
-        "description": "Bei einer GmbH sollten die Abschlussarbeiten nicht erst beginnen, wenn die Steuererklärung ansteht. Hilfreich sind insbesondere:",
+        "description": "Bereiten Sie die Abschlussarbeiten Ihrer GmbH frühzeitig vor – nicht erst, wenn die Steuererklärung ansteht.",
         "items": [
           "Abgestimmte Bank- und Kassenkonten",
           "Vollständige Kunden- und Lieferantenrechnungen",
@@ -934,9 +936,10 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Jahresabschluss und Unternehmenssteuererklärung",
-        "description": "Im Kanton Luzern entspricht die Steuerperiode einer juristischen Person grundsätzlich ihrem Geschäftsjahr. Die Abschlussorganisation ist daher auch für die Unternehmenssteuererklärung wichtig.",
+        "description": "Im Kanton Luzern entspricht die Steuerperiode einer juristischen Person grundsätzlich ihrem Geschäftsjahr.",
         "items": [
-          "Abschlussunterlagen vollständig und nachvollziehbar vorbereiten"
+          "Abschlussunterlagen vollständig und nachvollziehbar vorbereiten",
+          "Abschlussorganisation auf die Unternehmenssteuererklärung abstimmen"
         ],
         "source": {
           "label": "Kanton Luzern – Steuererklärung für juristische Personen",
@@ -945,10 +948,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Persönliche Betreuung, digitale Zusammenarbeit",
-        "description": "StartSaldo arbeitet von seinem Standort in Rothenthurm im Kanton Schwyz aus und unterstützt KMU und Start-ups in Luzern und der Zentralschweiz. Wir stimmen die digitale Zusammenarbeit auf Ihre bestehende Buchhaltungsorganisation ab.",
+        "description": "Von Rothenthurm im Kanton Schwyz aus betreuen wir KMU und Start-ups in Luzern und der Zentralschweiz.",
         "items": [
           "Ihre Unterlagen werden bei Proton gespeichert. Proton ist ein Schweizer Anbieter für verschlüsselte E-Mail- und Cloud-Speicherdienste.",
-          "Ihre Unterlagen werden streng vertraulich behandelt."
+          "Ihre Unterlagen werden streng vertraulich behandelt.",
+          "Digitale Zusammenarbeit auf Ihre bestehende Buchhaltung abstimmen"
         ]
       }
     ],
@@ -1023,15 +1027,17 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocks": [
       {
         "title": "Review your current setup",
-        "description": "Keeping your own books can make sense when you have enough time and expertise. If receipts pile up, reconciliations keep being postponed or annual accounts take up a lot of time, it is worth reviewing your current setup.",
+        "description": "Keeping your own books can make sense when you have the time and expertise.",
         "items": [
           "You do not always need to outsource everything.",
-          "You decide which tasks to keep and which to hand over."
+          "You decide which tasks to keep and which to hand over.",
+          "Identify receipts piling up and postponed reconciliations",
+          "Review the time spent preparing annual accounts"
         ]
       },
       {
         "title": "Prepare annual accounts in good time",
-        "description": "For a GmbH, closing work should not begin only when the tax return is due. Useful records include:",
+        "description": "Prepare your GmbH’s closing work early – not only when the tax return is due.",
         "items": [
           "Reconciled bank and cash accounts",
           "Complete customer and supplier invoices",
@@ -1042,9 +1048,10 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Annual accounts and corporate tax returns",
-        "description": "In the canton of Lucerne, a legal entity’s tax period generally corresponds to its financial year. Organising the closing is therefore important for the corporate tax return too.",
+        "description": "In the canton of Lucerne, a legal entity’s tax period generally corresponds to its financial year.",
         "items": [
-          "Prepare complete, traceable closing documents"
+          "Prepare complete, traceable closing documents",
+          "Align closing work with the corporate tax return"
         ],
         "source": {
           "label": "Canton Lucerne – Tax returns for legal entities (German)",
@@ -1053,10 +1060,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Personal support, digital cooperation",
-        "description": "StartSaldo is based in Rothenthurm in the canton of Schwyz and supports SMEs and start-ups in Lucerne and Central Switzerland. We adapt digital cooperation to your existing accounting setup.",
+        "description": "From Rothenthurm in the canton of Schwyz, we support SMEs and start-ups in Lucerne and Central Switzerland.",
         "items": [
           "Your documents are stored with Proton. Proton is a Swiss provider of encrypted email and cloud storage services.",
-          "Your documents are treated as strictly confidential."
+          "Your documents are treated as strictly confidential.",
+          "Adapt digital cooperation to your existing accounting setup"
         ]
       }
     ],
@@ -1134,12 +1142,15 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocks": [
       {
         "title": "Treuhänder wechseln: Worauf sollten Sie achten?",
-        "description": "Ein Treuhänderwechsel kann sinnvoll sein, wenn sich die Anforderungen Ihres Unternehmens verändern, Sie sich mehr persönliche Betreuung wünschen oder Ihre Buchhaltung effizienter organisieren möchten. Damit die Übernahme reibungslos gelingt, sollten die bisherigen Geschäftsfälle und bereits erledigten Arbeiten nachvollziehbar dokumentiert sein.",
-        "items": []
+        "description": "Ein Treuhänderwechsel kann sinnvoll sein, wenn sich Ihre Anforderungen verändern.",
+        "items": [
+          "Mehr persönliche Betreuung oder eine effizientere Organisation gewünscht",
+          "Bisherige Geschäftsfälle und erledigte Arbeiten nachvollziehbar dokumentieren"
+        ]
       },
       {
         "title": "Checkliste für die Buchhaltungsübergabe",
-        "description": "Diese Unterlagen sind besonders wichtig: Klären Sie ausserdem, welche Arbeiten das bisherige Treuhandbüro noch abschliesst und ab wann die neue Betreuung beginnt.",
+        "description": "Eine klare Übergabe erleichtert den Start. Diese Unterlagen sind besonders wichtig:",
         "items": [
           "Letzter Jahresabschluss mit Bilanz und Erfolgsrechnung",
           "Aktuelle Buchhaltungsdaten und Kontenblätter",
@@ -1147,23 +1158,34 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
           "Bank- und Kontenabstimmungen",
           "Bisherige MWST-Abrechnungen",
           "Eingereichte Unternehmenssteuererklärungen",
-          "Lohn- und Sozialversicherungsunterlagen, sofern Mitarbeitende beschäftigt werden"
+          "Lohn- und Sozialversicherungsunterlagen, sofern Mitarbeitende beschäftigt werden",
+          "Offene Arbeiten des bisherigen Treuhänders und Beginn der neuen Betreuung klären"
         ]
       },
       {
         "title": "Ist ein Treuhänderwechsel während des Jahres möglich?",
-        "description": "Ja, grundsätzlich kann die Buchhaltungsbetreuung auch während eines laufenden Geschäftsjahres gewechselt werden. Dabei müssen insbesondere die vertraglichen Bedingungen, der aktuelle Buchhaltungsstand und die Zuständigkeiten für offene Arbeiten geklärt werden. StartSaldo unterstützt Sie bei der Organisation der vereinbarten Übernahme und der weiteren Buchhaltungsbetreuung.",
-        "items": []
+        "description": "Ja, ein Wechsel ist grundsätzlich auch während des Geschäftsjahres möglich. StartSaldo begleitet die vereinbarte Übernahme und die weitere Betreuung.",
+        "items": [
+          "Vertragliche Bedingungen prüfen",
+          "Aktuellen Buchhaltungsstand und Zuständigkeiten für offene Arbeiten klären"
+        ]
       },
       {
         "title": "Digitale Zusammenarbeit mit geschützter Datenablage",
-        "description": "Für die Speicherung von Dokumenten und Daten nutzen wir Proton. Proton ist ein Schweizer Anbieter für datenschutzorientierte digitale Dienste. Sein Cloud-Speicher Proton Drive schützt Dateien durch Ende-zu-Ende-Verschlüsselung. So verbinden wir eine geschützte digitale Dokumentenablage mit persönlicher Buchhaltungsbetreuung. Unser Unternehmensstandort liegt im Kanton Schwyz. Wir unterstützen auch Unternehmen aus dem Aargau digital.",
-        "items": []
+        "description": "Für Dokumente und Daten nutzen wir Proton, einen Schweizer Anbieter für datenschutzorientierte digitale Dienste.",
+        "items": [
+          "Proton Drive schützt Dateien durch Ende-zu-Ende-Verschlüsselung",
+          "Geschützte digitale Dokumentenablage und persönliche Buchhaltungsbetreuung",
+          "Digitale Betreuung für Unternehmen im Aargau von unserem Standort im Kanton Schwyz aus"
+        ]
       },
       {
         "title": "Jahresabschluss und Unternehmenssteuern",
-        "description": "Neben der laufenden Finanzbuchhaltung unterstützen wir Sie bei den Abschlussarbeiten und der Unternehmenssteuererklärung. Für juristische Personen stellt der Kanton Aargau eigene Möglichkeiten zur elektronischen Steuerdeklaration bereit. Eine vollständige und nachvollziehbare Buchhaltung bildet dafür eine wichtige Grundlage.",
-        "items": [],
+        "description": "Wir unterstützen Sie bei der laufenden Finanzbuchhaltung, dem Jahresabschluss und der Unternehmenssteuererklärung.",
+        "items": [
+          "Vollständige und nachvollziehbare Buchhaltung als Grundlage",
+          "Elektronische Steuerdeklaration des Kantons Aargau für juristische Personen"
+        ],
         "source": {
           "label": "Kanton Aargau – Steuererklärung für juristische Personen",
           "href": "https://www.ag.ch/de/themen/steuern-finanzen/steuern/steuererklaerung-einreichen/etax-aargau/etax-aargau-juristische-personen"
@@ -1224,12 +1246,15 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocks": [
       {
         "title": "Changing accountants: what should you consider?",
-        "description": "A change can make sense if your business requirements change, you want more personal support or you want to organise accounting more efficiently. For a smooth handover, previous transactions and completed work should be clearly documented.",
-        "items": []
+        "description": "Changing accountants can make sense when your business requirements change.",
+        "items": [
+          "More personal support or more efficient organisation needed",
+          "Clearly document previous transactions and completed work"
+        ]
       },
       {
         "title": "Accounting handover checklist",
-        "description": "These records are especially important. Also clarify which tasks your previous accountant will complete and when the new support starts.",
+        "description": "A clear handover makes getting started easier. These records are especially important:",
         "items": [
           "Latest annual accounts with balance sheet and income statement",
           "Current accounting data and account ledgers",
@@ -1237,23 +1262,34 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
           "Bank and account reconciliations",
           "Previous VAT returns",
           "Submitted corporate tax returns",
-          "Payroll and social insurance records if you have employees"
+          "Payroll and social insurance records if you have employees",
+          "Clarify your previous accountant’s remaining tasks and when the new support starts"
         ]
       },
       {
         "title": "Can you change accountants during the year?",
-        "description": "Yes, in principle you can change accounting support during an ongoing financial year. Contractual terms, the current state of the accounts and responsibilities for unfinished work must be clarified. StartSaldo helps organise the agreed handover and subsequent accounting support.",
-        "items": []
+        "description": "Yes, in principle you can change during the financial year. StartSaldo supports the agreed handover and subsequent accounting.",
+        "items": [
+          "Check contractual terms",
+          "Clarify the current state of the accounts and responsibilities for unfinished work"
+        ]
       },
       {
         "title": "Digital cooperation with protected data storage",
-        "description": "We use Proton to store documents and data. Proton is a Swiss provider of privacy-focused digital services. Its Proton Drive cloud storage protects files with end-to-end encryption. This combines protected digital document storage with personal accounting support. We are based in the canton of Schwyz and also support businesses in Aargau digitally.",
-        "items": []
+        "description": "We use Proton for documents and data, a Swiss provider of privacy-focused digital services.",
+        "items": [
+          "Proton Drive protects files with end-to-end encryption",
+          "Protected digital document storage and personal accounting support",
+          "Digital support for businesses in Aargau from our base in the canton of Schwyz"
+        ]
       },
       {
         "title": "Annual accounts and corporate taxes",
-        "description": "Alongside ongoing financial accounting, we support closing work and corporate tax returns. The canton of Aargau provides electronic tax declaration options for legal entities. Complete and traceable accounting is an important foundation.",
-        "items": [],
+        "description": "We support ongoing financial accounting, annual accounts and corporate tax returns.",
+        "items": [
+          "Complete, traceable accounting as the foundation",
+          "Electronic tax declaration provided by the canton of Aargau for legal entities"
+        ],
         "source": {
           "label": "Kanton Aargau – Steuererklärung für juristische Personen (German)",
           "href": "https://www.ag.ch/de/themen/steuern-finanzen/steuern/steuererklaerung-einreichen/etax-aargau/etax-aargau-juristische-personen"
@@ -1678,7 +1714,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocks": [
       {
         "title": "Buchhaltung für Unternehmen mit Auslandgeschäften",
-        "description": "Rechnungen in Euro, Zahlungen in Fremdwährungen oder Dienstleistungen aus dem Ausland können zusätzliche buchhalterische Fragen aufwerfen. Dabei sind insbesondere diese Punkte wichtig: Welche Regeln anzuwenden sind, hängt vom konkreten Geschäftsvorfall ab.",
+        "description": "Euro-Rechnungen, Fremdwährungszahlungen und Dienstleistungen aus dem Ausland können zusätzliche Fragen aufwerfen. Die Regeln hängen vom konkreten Geschäftsvorfall ab.",
         "items": [
           "Vollständige Dokumentation der Geschäftsvorfälle",
           "Korrekte Verbuchung von Fremdwährungsbeträgen",
@@ -1689,8 +1725,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Fremdwährungen und Schweizer MWST",
-        "description": "Eine Rechnung in Euro bedeutet nicht automatisch, dass sie mehrwertsteuerfrei ist. Bei Leistungen an ausländische Kunden oder beim Bezug ausländischer Dienstleistungen muss insbesondere geprüft werden, welche MWST-Regeln anwendbar sind. Für die Umrechnung von Fremdwährungsentgelten in der MWST-Abrechnung veröffentlicht die Eidgenössische Steuerverwaltung offizielle Wechselkurse und Vorgaben. Bei StartSaldo besprechen wir solche Geschäftsfälle individuell und klären den erforderlichen buchhalterischen Betreuungs- und Abklärungsumfang.",
-        "items": [],
+        "description": "Eine Rechnung in Euro ist nicht automatisch mehrwertsteuerfrei. Wir besprechen Ihre Geschäftsfälle und den nötigen Betreuungs- und Abklärungsumfang individuell.",
+        "items": [
+          "MWST-Regeln für Leistungen an ausländische Kunden und den Bezug ausländischer Dienstleistungen prüfen",
+          "Offizielle ESTV-Wechselkurse und Vorgaben für die Umrechnung in der MWST-Abrechnung beachten"
+        ],
         "source": {
           "label": "ESTV – Fremdwährungskurse für die MWST",
           "href": "https://www.estv.admin.ch/de/mwst-fremdwaehrungskurse"
@@ -1698,7 +1737,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Finanzbuchhaltung, Löhne und Jahresabschluss",
-        "description": "Auch ohne internationale Geschäftsfälle benötigen KMU eine zuverlässige laufende Buchhaltung. Unsere Dienstleistungen umfassen: Die Betreuung kann vollständig oder für einzelne Aufgaben vereinbart werden.",
+        "description": "KMU und Start-ups brauchen auch ohne Auslandgeschäfte eine zuverlässige Buchhaltung. Sie können alle oder einzelne Aufgaben auslagern.",
         "items": [
           "Finanzbuchhaltung und Kontenabstimmungen",
           "MWST-Abrechnungen",
@@ -1708,8 +1747,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Basel-Stadt und Basel-Landschaft: Steuererklärung für GmbHs",
-        "description": "Für Unternehmen mit Sitz in Basel-Stadt beziehungsweise Basel-Landschaft gelten die jeweiligen kantonalen Steuerverfahren. Eine vollständige Jahresrechnung und die erforderlichen steuerlichen Unterlagen bilden die Grundlage für die Unternehmenssteuererklärung. Offizielle Informationen:",
-        "items": [],
+        "description": "Für GmbHs in Basel-Stadt und Basel-Landschaft gelten die jeweiligen kantonalen Steuerverfahren.",
+        "items": [
+          "Vollständige Jahresrechnung vorbereiten",
+          "Erforderliche steuerliche Unterlagen für die Unternehmenssteuererklärung zusammenstellen"
+        ],
         "source": {
           "label": "Kanton Basel-Stadt – Steuererklärung für juristische Personen",
           "href": "https://www.bs.ch/themen/arbeit-und-steuern/steuererklaerung/steuererklaerung-als-juristische-person-einreichen"
@@ -1726,8 +1768,12 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Digitale Zusammenarbeit mit geschützter Datenablage",
-        "description": "Für die Speicherung von Dokumenten und Daten nutzen wir Proton. Proton ist ein Schweizer Anbieter für datenschutzorientierte digitale Dienste. Der Cloud-Speicher Proton Drive schützt Dateien durch Ende-zu-Ende-Verschlüsselung. StartSaldo betreut Unternehmen digital von seinem Standort im Kanton Schwyz aus. Auch für Unternehmen in Basel-Stadt und Basel-Landschaft ist eine Zusammenarbeit möglich.",
-        "items": []
+        "description": "Für Dokumente und Daten nutzen wir Proton, einen Schweizer Anbieter für datenschutzorientierte digitale Dienste.",
+        "items": [
+          "Proton Drive schützt Dateien durch Ende-zu-Ende-Verschlüsselung",
+          "Digitale Betreuung für Unternehmen in Basel-Stadt und Basel-Landschaft",
+          "StartSaldo arbeitet von seinem Standort im Kanton Schwyz aus"
+        ]
       }
     ],
     "processTitle": "So starten wir die Zusammenarbeit",
@@ -1779,7 +1825,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocks": [
       {
         "title": "Accounting for businesses with international transactions",
-        "description": "Euro invoices, foreign-currency payments and services from abroad can raise additional accounting questions. The applicable rules depend on the specific transaction.",
+        "description": "Euro invoices, foreign-currency payments and services from abroad can raise additional questions. The rules depend on the specific transaction.",
         "items": [
           "Complete documentation of business transactions",
           "Correct recording of foreign-currency amounts",
@@ -1790,8 +1836,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Foreign currencies and Swiss VAT",
-        "description": "An invoice in euros is not automatically exempt from VAT. For services to foreign customers or services purchased from abroad, the applicable VAT rules must be checked. The Federal Tax Administration publishes official exchange rates and requirements for converting foreign-currency amounts in VAT returns. At StartSaldo, we discuss these transactions individually and clarify the accounting support and assessment required.",
-        "items": [],
+        "description": "An invoice in euros is not automatically exempt from VAT. We discuss your transactions and the accounting support and assessment needed individually.",
+        "items": [
+          "Check VAT rules for services to foreign customers and services purchased from abroad",
+          "Follow official FTA exchange rates and requirements for conversion in VAT returns"
+        ],
         "source": {
           "label": "ESTV – Fremdwährungskurse für die MWST (German)",
           "href": "https://www.estv.admin.ch/de/mwst-fremdwaehrungskurse"
@@ -1799,7 +1848,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Financial accounting, payroll and annual accounts",
-        "description": "SMEs and start-ups need reliable ongoing accounting even without international transactions. Support can cover all or individual tasks.",
+        "description": "SMEs and start-ups need reliable accounting even without international transactions. You can outsource all or individual tasks.",
         "items": [
           "Financial accounting and account reconciliations",
           "VAT returns",
@@ -1809,8 +1858,11 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Basel-Stadt and Basel-Landschaft: tax returns for GmbHs",
-        "description": "Companies based in Basel-Stadt or Basel-Landschaft follow the respective cantonal tax procedures. Complete annual accounts and the required tax records form the basis for the corporate tax return.",
-        "items": [],
+        "description": "GmbHs in Basel-Stadt and Basel-Landschaft follow the respective cantonal tax procedures.",
+        "items": [
+          "Prepare complete annual accounts",
+          "Compile the tax records required for the corporate tax return"
+        ],
         "source": {
           "label": "Kanton Basel-Stadt – Steuererklärung für juristische Personen (German)",
           "href": "https://www.bs.ch/themen/arbeit-und-steuern/steuererklaerung/steuererklaerung-als-juristische-person-einreichen"
@@ -1827,8 +1879,12 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       },
       {
         "title": "Digital cooperation with protected data storage",
-        "description": "We use Proton to store documents and data. Proton is a Swiss provider of privacy-focused digital services. Proton Drive cloud storage protects files with end-to-end encryption. StartSaldo supports businesses digitally from its base in the canton of Schwyz. Cooperation is also possible for businesses in Basel-Stadt and Basel-Landschaft.",
-        "items": []
+        "description": "We use Proton for documents and data, a Swiss provider of privacy-focused digital services.",
+        "items": [
+          "Proton Drive protects files with end-to-end encryption",
+          "Digital support for businesses in Basel-Stadt and Basel-Landschaft",
+          "StartSaldo operates from its base in the canton of Schwyz"
+        ]
       }
     ],
     "processTitle": "Getting started together",

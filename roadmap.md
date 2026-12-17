@@ -139,3 +139,6 @@
 
 - [x] Untertitel der Unterseiten geprüft: neun Seiten (GmbH, Einzelfirma, Gründung, Zürich, Luzern, Aargau, St. Gallen, Bern, Basel) DE/EN gekürzt und mit Häkchen-Aufzählung wie auf der Startseite versehen.
 - [ ] Gekürzte Untertitel auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Themenkästen Luzern, Aargau und Basel DE/EN: kurze Erklärungen und Aufgaben-Aufzählungen; Fachinhalte, Quellen und SEO-Angaben erhalten. Alle sechs Seiten am Computer und auf dem Handy geprüft; 74 Tests bestehen.
+- [ ] Überarbeitete Themenkästen auf Vercel veröffentlichen – externer Deployment-Workflow.
