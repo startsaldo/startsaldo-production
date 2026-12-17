@@ -86,7 +86,7 @@ export const payrollCopy = {
     faq: [
       ["Is payroll outsourcing worthwhile for small businesses?", "Yes. Outsourcing can make sense even when you have only one employee. Especially with few employees, the effort for social insurance, withholding tax and salary certificates is relatively high. We take this work off your hands."],
       ["How do I send hours and expenses?", "Whichever way is easiest for you – by e-mail, as a list or digitally. We exchange payroll data via Proton: encrypted, discreet and on Swiss infrastructure. We discuss this in the initial meeting."],
-      ["What happens when someone joins or leaves?", "You let us know, and we handle all registrations with the insurers and the required certificates."],
+      ["What happens when someone joins or leaves?", "You let us know, and we handle all registrations and deregistrations with the insurers and the required certificates."],
       ["Do you also do financial accounting?", "Yes. On request we also handle bookkeeping, VAT and the annual accounts – all from one source."],
     ],
     endTitle: "Ready to hand over your payroll?",

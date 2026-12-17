@@ -103,7 +103,7 @@ export function LegalPage({ kind, lang }: { kind: LegalKind; lang: Lang }) {
   const c = content[kind][lang];
   return (
     <>
-      <SiteHeader lang={lang} />
+      <SiteHeader lang={lang} altTo={legalPaths[kind][lang === "de" ? "en" : "de"]} />
       <main className="bg-background text-foreground">
         <section className="section-pad bg-sage-soft">
           <div className="section-shell max-w-[760px]">

@@ -68,8 +68,8 @@ export const servicePaths = {
 export const serviceOrder: ServiceSlug[] = ["gmbh", "einzelfirma", "finanzbuchhaltung", "lohnbuchhaltung", "mwst", "steuern", "jahresabschluss", "krypto", "startups", "schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
 /** Region pages: footer shows them as one compact line. */
 export const regionOrder: ServiceSlug[] = ["schwyz", "zug", "hoefe", "zuerich", "luzern", "aargau", "st-gallen", "bern", "basel"];
-/** Header menu: core services only; start-up and region pages stay footer-only. */
-export const navOrder: ServiceSlug[] = serviceOrder.filter((s) => s !== "gmbh" && s !== "einzelfirma" && s !== "startups" && !regionOrder.includes(s));
+/** Header menu: core services and formation; target groups and regions stay out. */
+export const navOrder: ServiceSlug[] = serviceOrder.filter((s) => s !== "gmbh" && s !== "einzelfirma" && !regionOrder.includes(s));
 
 const stdProcess = {
   de: [
@@ -215,7 +215,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       sub: "From registration to periodic returns with the Federal Tax Administration.",
       blocks: [
         { title: "Registration and assessment", items: ["Checking whether you are liable for VAT", "Registration with the FTA", "Choice of settlement method", "Effective method or net tax rate"] },
-        { title: "Periodic returns", items: ["Preparing the VAT return", "Filing on time", "Correct VAT treatment according to the applicable reporting method", "Reconciliation with accounting"] },
+        { title: "Periodic returns", items: ["Preparing the VAT return", "Filing on time", "Correct treatment of input tax according to the applicable accounting method", "Reconciliation with accounting"] },
         { title: "Annual reconciliation", items: ["Turnover reconciliation", "Corrections and adjustments", "Preparation for audits", "Clean documentation"] },
         { title: "Everyday advice", items: ["Questions on tax rates", "Invoices with correct details", "Services abroad", "Clear answers"] },
       ],
@@ -1288,11 +1288,6 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       {
         "title": "Digitale Buchhaltung bedeutet nicht, alles selbst zu erledigen",
         "description": "Belege digital abzulegen ist ein guter Anfang. Entscheidend ist aber, dass daraus eine vollständige und nachvollziehbare Buchhaltung entsteht. Gerade in kleineren Unternehmen fehlt im Tagesgeschäft oft die Zeit, sich zusätzlich um Kontenabstimmungen, MWST-Abrechnungen und Abschlussarbeiten zu kümmern. StartSaldo unterstützt Sie dabei, diese Aufgaben sinnvoll aufzuteilen.",
-        "items": []
-      },
-      {
-        "title": "Welche Arbeiten können Sie auslagern?",
-        "description": "Diese Aufteilung ist ein Beispiel und wird auf Ihre Bedürfnisse abgestimmt.",
         "items": []
       },
       {
