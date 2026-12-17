@@ -9,18 +9,22 @@ export const payrollCopy = {
     blocks: [
       {
         title: "Löhne und Personaladministration",
+        description: "Quellensteuer wird bei quellensteuerpflichtigen Mitarbeitenden direkt vom Lohn abgezogen und mit der Steuerbehörde abgerechnet.",
         items: ["Monats- und Stundenlöhne", "Zulagen, Spesen und Zuschläge", "Quellensteuer-Abrechnung", "Zahlungsdatei für Ihr E-Banking"],
       },
       {
         title: "Ein- und Austritte von Mitarbeitenden",
+        description: "BVG steht für die berufliche Vorsorge über die Pensionskasse, UVG für die Unfallversicherung und KTG für die Krankentaggeldversicherung bei krankheitsbedingtem Lohnausfall.",
         items: ["An- und Abmeldungen bei der zuständigen Ausgleichskasse", "Pensionskasse (BVG), Unfall- (UVG) und Krankentaggeldversicherung (KTG)", "Quellensteuer-Mutationen", "Arbeitgeberbescheinigungen", "Zwischen- und Arbeitszeugnisse"],
       },
       {
         title: "Sozialversicherungen",
+        description: "Die Ausgleichskasse rechnet unter anderem Beiträge an die Alters- und Hinterlassenenversicherung (AHV), Invalidenversicherung (IV) und Erwerbsersatzordnung (EO) ab. Die Familienausgleichskasse ist für Familienzulagen zuständig.",
         items: ["Abrechnung mit Ausgleichskasse und Familienausgleichskasse", "Abgleich mit Pensionskasse und Versicherungen", "Begleitung bei Mutterschaft, Krankheit und Unfall", "Antworten auf Ihre Fragen zu Beiträgen"],
       },
       {
         title: "Jahresendarbeiten",
+        description: "Der Lohnausweis dokumentiert den Jahreslohn und die Abzüge für die Steuererklärung. Mit den Lohnmeldungen werden die Löhne an Sozialversicherungen, Pensionskasse und Versicherer deklariert.",
         items: ["Lohnausweise für alle Mitarbeitenden", "Jahresdeklarationen AHV, UVG, KTG", "BVG-Lohnmeldungen", "Abstimmung mit der Finanzbuchhaltung"],
       },
     ],
@@ -56,18 +60,22 @@ export const payrollCopy = {
     blocks: [
       {
         title: "Payroll and HR administration",
+        description: "For employees subject to withholding tax, the tax is deducted directly from their salary and settled with the tax authority.",
         items: ["Monthly and hourly wages", "Allowances, expenses and supplements", "Withholding tax", "Payment file for your e-banking"],
       },
       {
         title: "Employees joining and leaving",
+        description: "BVG refers to occupational pension provision through a pension fund, UVG to accident insurance, and KTG to daily sickness benefit insurance covering salary loss due to illness.",
         items: ["Registrations and deregistrations with the relevant compensation fund", "Pension fund (BVG), accident (UVG) and daily sickness insurance (KTG)", "Withholding tax changes", "Employer certificates", "Interim and final employment references"],
       },
       {
         title: "Social insurance",
+        description: "The Swiss compensation fund (Ausgleichskasse) administers contributions including old-age and survivors' insurance (AHV), disability insurance (IV) and income compensation (EO). The family allowance fund handles family allowances.",
         items: ["Settlement with compensation and family allowance funds", "Reconciliation with pension fund and insurers", "Support with maternity, illness and accidents", "Answers to your questions on contributions"],
       },
       {
         title: "Year-end work",
+        description: "The Swiss salary certificate (Lohnausweis) records annual salary and deductions for the tax return. Salary declarations report wages to social insurance institutions, the pension fund and insurers.",
         items: ["Salary certificates for all employees", "Annual declarations AHV, UVG, KTG", "BVG salary reports", "Reconciliation with financial accounting"],
       },
     ],

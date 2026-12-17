@@ -111,6 +111,12 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       title: "Finanzbuchhaltung für Schweizer KMU und Start-ups",
       titleAccent: "Sauber gebucht, klar erklärt.",
       sub: "Von den laufenden Belegen bis zur Bankabstimmung.",
+      points: [
+        "Abgestimmte Konten und eine nachvollziehbare Übersicht über offene Kunden- und Lieferantenrechnungen.",
+        "Bilanz und Erfolgsrechnung zeigen Ihnen, wo Ihr Unternehmen steht; aktuelle Auswertungen erhalten Sie auf Anfrage.",
+        "Sie stellen Belege bereit, beantworten Rückfragen zu Geschäftsfällen und behalten Ihre Unternehmensentscheidungen in der Hand.",
+        "Wir übernehmen die vereinbarten Buchungen, Kontenabstimmungen und Abschlüsse. Die Aufgabenteilung klären wir im Erstgespräch.",
+      ],
       blocks: [
         { title: "Laufende Buchhaltung", items: ["Erfassung Ihrer Geschäftsfälle", "Bank- und Kontenabstimmungen", "Kassabuch und Spesen", "Digitale Ablage Ihrer Belege", "Verbuchung Ihrer Krypto-Transaktionen"] },
         { title: "Debitoren und Kreditoren", items: ["Verbuchung von Kunden- und Lieferantenrechnungen", "Übersicht über offene Posten", "Vorbereitung von Zahlungen", "Abstimmung der Konten"] },
@@ -136,9 +142,15 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       title: "Financial accounting for Swiss SMEs and start-ups",
       titleAccent: "Booked properly, explained clearly.",
       sub: "From day-to-day bookkeeping to bank reconciliations.",
+      points: [
+        "Reconciled accounts and a clear overview of outstanding customer and supplier invoices.",
+        "Your balance sheet and income statement show where your business stands; up-to-date reports are available on request.",
+        "You provide supporting documents, answer questions about business transactions and retain control of business decisions.",
+        "We handle the agreed transaction postings, account reconciliations and closings. We clarify the division of tasks in the initial meeting.",
+      ],
       blocks: [
-        { title: "Ongoing bookkeeping", items: ["Recording your business transactions", "Bank and account reconciliations", "Cash book and expenses", "Digital filing of your receipts", "Recording crypto transactions"] },
-        { title: "Receivables and payables", items: ["Booking customer and supplier invoices", "Overview of open items", "Preparing payments", "Account reconciliation"] },
+        { title: "Ongoing bookkeeping", items: ["Posting your business transactions", "Bank and account reconciliations", "Cash book and expenses", "Digital filing of your supporting documents", "Recording crypto transactions"] },
+        { title: "Accounts receivable and payable", items: ["Posting customer and supplier invoices", "Overview of outstanding invoices", "Preparing payments", "Account reconciliation"] },
         { title: "Closings", items: ["Monthly and quarterly closings", "Annual accounts", "Accruals and provisions", "Clear reports"] },
         { title: "All from one source", items: ["VAT returns", "Your company's tax return", "Reconciliation with payroll", "One fixed contact person"] },
       ],
@@ -160,7 +172,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     de: {
       ...payrollCopy.de,
       menu: "Lohnbuchhaltung",
-      blocks: payrollCopy.de.blocks.map((b) => ({ title: b.title, items: [...b.items] })),
+      blocks: payrollCopy.de.blocks.map((b) => ({ ...b, items: [...b.items] })),
       process: payrollCopy.de.process.map(([a, b]) => [a, b] as [string, string]),
       faq: payrollCopy.de.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
@@ -172,7 +184,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     en: {
       ...payrollCopy.en,
       menu: "Payroll",
-      blocks: payrollCopy.en.blocks.map((b) => ({ title: b.title, items: [...b.items] })),
+      blocks: payrollCopy.en.blocks.map((b) => ({ ...b, items: [...b.items] })),
       process: payrollCopy.en.process.map(([a, b]) => [a, b] as [string, string]),
       faq: payrollCopy.en.faq.map(([a, b]) => [a, b] as [string, string]),
       people: ["sarah"],
@@ -255,6 +267,10 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       title: "Steuererklärung für Schweizer KMU und Start-ups",
       titleAccent: "Vollständig und rechtzeitig eingereicht.",
       sub: "Wir erstellen die Steuererklärung Ihrer Firma auf Basis einer sauberen Buchhaltung.",
+      points: [
+        "GmbH und AG: Wir erstellen die Steuererklärung der Gesellschaft für Gewinn und Kapital – getrennt von der privaten Steuererklärung des Inhabers.",
+        "Einzelfirmen: Das Geschäftsergebnis fliesst in die persönliche Steuererklärung des Inhabers ein. Wir erstellen diese einschliesslich der privaten Angaben.",
+      ],
       blocks: [
         { title: "Steuererklärung", items: ["Ausfüllen der Steuererklärung", "Zusammenstellen der Beilagen", "Einreichung innert Frist", "Fristerstreckungen bei Bedarf"] },
         { title: "Vorbereitung", items: ["Abstimmung mit dem Jahresabschluss", "Aufstellung von Beteiligungen und Bankkonten der Firma", "Übersicht über abzugsfähige Aufwände", "Klare Liste der benötigten Unterlagen"] },
@@ -282,6 +298,10 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       title: "Tax returns for Swiss SMEs and start-ups",
       titleAccent: "Complete and filed on time.",
       sub: "We prepare your company's tax return based on clean accounts.",
+      points: [
+        "GmbHs and AGs: We prepare the company's corporate tax return for profit and capital – separate from the owner's personal tax return.",
+        "Sole proprietors: The business result forms part of the owner's personal tax return. We prepare this return, including the personal details.",
+      ],
       blocks: [
         { title: "Tax return", items: ["Completing the tax return", "Compiling the attachments", "Filing on time", "Deadline extensions if needed"] },
         { title: "Preparation", items: ["Reconciliation with the annual accounts", "Schedule of company shareholdings and bank accounts", "Overview of deductible expenses", "Clear list of required documents"] },
@@ -316,7 +336,13 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         { title: "Jahresrechnung", items: ["Bilanz und Erfolgsrechnung", "Anhang nach Obligationenrecht", "Unterlagen für die General- bzw. Gesellschafterversammlung (AG/GmbH)", "Vorbereitung für die Revision"] },
         { title: "Auswertung", items: ["Verständliche Erklärung Ihrer Zahlen", "Vergleich mit dem Vorjahr", "Grundlage für die Steuererklärung", "Hinweise für das neue Jahr"] },
       ],
-      process: stdProcess.de,
+      processTitle: "So entsteht Ihr Jahresabschluss",
+      process: [
+        ["Unterlagen und Termin", "Wir vereinbaren Umfang und Abschlusstermin. Sie stellen uns Buchhaltung, Vorjahresabschluss und die benötigten Nachweise bereit."],
+        ["Konten abstimmen", "Wir prüfen Bankkonten, offene Kunden- und Lieferantenrechnungen sowie die Abstimmung mit Löhnen und MWST. Fehlende Angaben klären wir mit Ihnen."],
+        ["Abschluss erstellen", "Wir buchen Abschreibungen, Abgrenzungen und Rückstellungen und erstellen Bilanz, Erfolgsrechnung sowie den erforderlichen Anhang."],
+        ["Besprechen und übergeben", "Wir erklären Ihnen das Ergebnis und den Vorjahresvergleich. Sie erhalten die Abschlussunterlagen als Grundlage für die Steuererklärung und gegebenenfalls die Revision."],
+      ],
       people: ["audelia"],
       personText: "Audelia (Sachbearbeiterin Rechnungswesen, seit 2015 im Finanzsektor) und Sarah (seit August 2002 in der Lohn- und Finanzbuchhaltung) erklären Ihnen Ihren Abschluss in verständlichen Worten – damit Sie wissen, wo Ihr Unternehmen steht.",
       faqTitle: "Häufige Fragen zum Jahresabschluss",
@@ -341,7 +367,13 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
         { title: "Financial statements", items: ["Balance sheet and income statement", "Notes to the financial statements (Swiss Code of Obligations)", "Documents for the general meeting (AG) or shareholders' meeting (GmbH)", "Preparation for the audit"] },
         { title: "Review", items: ["Clear explanation of your figures", "Comparison with the previous year", "Basis for the tax return", "Pointers for the new year"] },
       ],
-      process: stdProcess.en,
+      processTitle: "How we prepare your annual accounts",
+      process: [
+        ["Documents and timing", "We agree on the scope and completion date. You provide your bookkeeping records, prior-year accounts and the supporting documents we need."],
+        ["Reconcile accounts", "We review bank accounts, outstanding customer and supplier invoices, and reconciliations with payroll and VAT. We clarify missing information with you."],
+        ["Prepare the accounts", "We post depreciation, accruals and provisions and prepare the balance sheet, income statement and any required notes."],
+        ["Review and handover", "We explain the results and the comparison with the previous year. You receive the financial statements as a basis for the tax return and, where applicable, the audit."],
+      ],
       people: ["audelia"],
       personText: "Audelia (accounting clerk, in the financial sector since 2015) and Sarah (in payroll and financial accounting since August 2002) explain your annual accounts in plain words – so you know where your business stands.",
       faqTitle: "Frequently asked questions on annual accounts",
