@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, Check, Mail } from "lucide-react";
 import type { Lang } from "@/components/home-copy";
 import { Reveal } from "@/components/reveal";
-import { services, type Person, type ServiceSlug } from "@/components/service-pages";
+import { audeliaYears, services, type Person, type ServiceSlug } from "@/components/service-pages";
 import { SiteFooter, SiteHeader } from "@/components/site-nav";
 import { articleBySlug, localize } from "@/components/ratgeber";
 import { ArticleBlocks } from "@/components/ratgeber-page";
@@ -10,6 +10,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Button } from "@/components/ui/button";
 import sarahPhoto from "@/assets/sarah-photo.webp";
 import audeliaPhoto from "@/assets/audelia-photo.webp";
+import danielPhoto from "@/assets/daniel-photo.webp";
 import { GmbhSections } from "@/components/gmbh-sections";
 
 /** Ratgeber articles linked from each service/region page (internal linking for search). */
@@ -42,6 +43,7 @@ const relatedGuides: Record<ServiceSlug, string[]> = {
 const people: Record<Person, { name: string; email: string; photo: string; role: Record<Lang, string> }> = {
   sarah: { name: "Sarah Mogel", email: "sarah@startsaldo.ch", photo: sarahPhoto, role: { de: "Gründerin & Spezialistin für Payroll und Sozialversicherungen", en: "Founder & specialist for payroll and social insurance" } },
   audelia: { name: "Audelia Babbev-Pittet", email: "audelia@startsaldo.ch", photo: audeliaPhoto, role: { de: "Gründerin & Finanzbuchhalterin", en: "Founder & financial accountant" } },
+  daniel: { name: "Daniel Babbev", email: "daniel@startsaldo.ch", photo: danielPhoto, role: { de: "Gründer und General Manager", en: "Founder and General Manager" } },
 };
 
 export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
@@ -49,7 +51,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
   const terminTo = lang === "de" ? "/termin" : "/en/appointment";
   const homeTo = lang === "de" ? "/" : "/en";
   const single = p.people.length === 1;
-  const contactTitle = lang === "de" ? (single ? "Ihre Ansprechpartnerin" : "Ihre Ansprechpartnerinnen") : single ? "Your contact person" : "Your contact persons";
+  const contactTitle = lang === "de" ? (single ? "Ihre Ansprechpartnerin" : p.people.includes("daniel") ? "Ihre Ansprechpartner" : "Ihre Ansprechpartnerinnen") : single ? "Your contact person" : "Your contact persons";
   const blockCols = p.blocks.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-2";
 
   return (
@@ -161,7 +163,7 @@ export function ServicePage({ lang, slug }: { lang: Lang; slug: ServiceSlug }) {
         <div className="section-shell">
           <Reveal className="text-center">
             <h2 className="heading-lg">{contactTitle}</h2>
-            <p className="mx-auto mt-4 max-w-[350px] text-base leading-7 text-muted-foreground md:mt-5 md:max-w-[680px] md:text-[18px]">{p.personText}</p>
+            <p className="mx-auto mt-4 max-w-[350px] text-base leading-7 text-muted-foreground md:mt-5 md:max-w-[680px] md:text-[18px]">{p.personText.replace("{audeliaYears}", String(audeliaYears()))}</p>
           </Reveal>
           <div className={`mx-auto mt-10 grid gap-5 md:mt-14 md:gap-6 ${single ? "max-w-[588px]" : "md:grid-cols-2"}`}>
             {p.people.map((k, i) => {

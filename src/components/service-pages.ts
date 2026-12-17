@@ -5,7 +5,12 @@ import { einzelfirmaCopy } from "@/components/einzelfirma-copy";
 import { payrollCopy } from "@/components/payroll-page";
 
 export type ServiceSlug = "gmbh" | "einzelfirma" | "finanzbuchhaltung" | "lohnbuchhaltung" | "mwst" | "steuern" | "jahresabschluss" | "krypto" | "startups" | "schwyz" | "zug" | "hoefe" | "zuerich" | "luzern" | "aargau" | "st-gallen" | "bern" | "basel";
-export type Person = "sarah" | "audelia";
+export type Person = "sarah" | "audelia" | "daniel";
+
+/** Full years since a start month; keeps experience statements current without manual edits. */
+export const yearsSince = (year: number, month: number, now: Date = new Date()) => now.getFullYear() - year - (now.getMonth() + 1 < month ? 1 : 0);
+/** Audelia has worked in crypto and finance since September 2015. */
+export const audeliaYears = (now?: Date) => yearsSince(2015, 9, now);
 
 export type GmbhBlock =
   | { type: "paragraph"; text: string }
@@ -122,7 +127,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Bereit, die Buchhaltung abzugeben?",
       endSub: "Erzählen Sie uns in einem kostenlosen und unverbindlichen Gespräch, wie Ihr Unternehmen aufgestellt ist.",
       metaTitle: "Finanzbuchhaltung für Schweizer KMU und Start-ups | StartSaldo",
-      metaDesc: "Laufende Buchhaltung, Debitoren, Kreditoren und Abschlüsse für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut von StartSaldo aus Rothenthurm.",
+      metaDesc: "Laufende Buchhaltung, Debitoren, Kreditoren und Abschlüsse für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut von StartSaldo.",
     },
     en: {
       ...en,
@@ -146,7 +151,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "Ready to hand over your accounting?",
       endSub: "Tell us about your business in a free, no-obligation conversation.",
-      metaTitle: "Financial accounting for SMEs in Schwyz & Zug | StartSaldo",
+      metaTitle: "Financial accounting for Swiss SMEs and start-ups | StartSaldo",
       metaDesc: "Bookkeeping, receivables, payables and closings for Swiss SMEs – sole proprietors, GmbHs and start-ups. Personally handled by StartSaldo.",
     },
   },
@@ -237,7 +242,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Hand over VAT and relax?",
       endSub: "Let's look together at what your business needs.",
       metaTitle: "VAT returns for Swiss SMEs and start-ups | StartSaldo",
-      metaDesc: "VAT registration, returns with the FTA, net tax rate or effective method – for Swiss SMEs and start-ups, personally handled by StartSaldo from Rothenthurm (canton of Schwyz).",
+      metaDesc: "VAT registration, returns with the FTA, net tax rate or effective method – for Swiss SMEs and start-ups, personally handled by StartSaldo.",
     },
   },
   steuern: {
@@ -264,7 +269,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       endTitle: "Die nächste Steuererklärung abgeben?",
       endSub: "Wir besprechen in einem kostenlosen und unverbindlichen Gespräch, was Sie brauchen.",
-      metaTitle: "Steuererklärung für KMU und Start-ups in Schwyz | StartSaldo",
+      metaTitle: "Steuererklärung für Schweizer KMU und Start-ups | StartSaldo",
       metaDesc: "Steuererklärung für KMU – Einzelfirmen, GmbHs und Start-ups: vorbereitet, ausgefüllt und fristgerecht eingereicht. Persönlich betreut von StartSaldo.",
     },
     en: {
@@ -350,17 +355,17 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     de: {
       ...de,
       menu: "Krypto",
-      title: "Buchhaltung und Steuern für Krypto-Trading",
+      title: "Krypto-Buchhaltung für Schweizer Unternehmen",
       titleAccent: "Spezialisiert auf Kryptowährungen.",
-      sub: "Für KMU und Start-ups, die Kryptowährungen halten oder damit handeln.",
+      sub: "Wir unterstützen KMU und Start-ups bei der buchhalterischen Verarbeitung von Kryptowährungen – von einzelnen Positionen bis zu umfangreichen Transaktionen.",
       blocks: [
         { title: "Krypto in der Buchhaltung", items: ["Verbuchung von Käufen, Verkäufen und Tauschgeschäften", "Abstimmung von Wallets und Börsenkonten", "Bewertung per Stichtag", "Saubere Dokumentation der Transaktionen"] },
         { title: "Krypto in den Firmensteuern", items: ["Ausweis in der Bilanz nach Obligationenrecht", "Bewertung per Bilanzstichtag", "Erträge aus Staking und Lending", "Klare Unterlagen für die Steuerbehörde"] },
         { title: "Abklärung Ihrer Situation", items: ["Steuerliche Einordnung von Krypto-Transaktionen im Unternehmen", "Auswirkungen auf Steuern und Sozialversicherungen", "Bewertung und Dokumentation am Bilanzstichtag", "Verständliche Antworten"] },
       ],
       process: stdProcess.de,
-      people: ["audelia"],
-      personText: "Krypto-Trading ist eines unserer Spezialgebiete. Wir verstehen, wie Wallets, Börsen und Transaktionen funktionieren, und übersetzen das in eine saubere Buchhaltung und Steuererklärung.",
+      people: ["audelia", "daniel"],
+      personText: "Krypto ist eines unserer Spezialgebiete. Audelia bringt {audeliaYears} Jahre Erfahrung im Krypto- und Finanzbereich mit, Daniel ist unser Spezialist für Krypto und IT. Wir verstehen, wie Wallets, Börsen und Transaktionen funktionieren, und übersetzen das in eine saubere Buchhaltung und Steuererklärung.",
       faqTitle: "Häufige Fragen zu Krypto",
       faq: [
         ["Wie werden Kryptowährungen in der Firma verbucht?", "Sie werden in der Bilanz Ihrer Firma ausgewiesen und per Bilanzstichtag bewertet. Wir sorgen dafür, dass Buchhaltung und Steuererklärung übereinstimmen."],
@@ -375,17 +380,17 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     en: {
       ...en,
       menu: "Crypto",
-      title: "Accounting and taxes for crypto trading",
+      title: "Crypto accounting for Swiss companies",
       titleAccent: "Specialised in cryptocurrencies.",
-      sub: "For SMEs and start-ups that hold or trade cryptocurrencies.",
+      sub: "We support SMEs and start-ups with the accounting treatment of cryptocurrencies – from individual positions to extensive transactions.",
       blocks: [
         { title: "Crypto in your accounts", items: ["Booking purchases, sales and swaps", "Reconciling wallets and exchange accounts", "Valuation at the reporting date", "Clean documentation of transactions"] },
         { title: "Crypto in your company taxes", items: ["Presentation in the balance sheet under Swiss law", "Valuation at the balance sheet date", "Income from staking and lending", "Clear documents for the tax office"] },
         { title: "Assessing your situation", items: ["Tax classification of crypto transactions in your company", "Impact on taxes and social insurance", "Valuation and documentation at the balance sheet date", "Clear answers"] },
       ],
       process: stdProcess.en,
-      people: ["audelia"],
-      personText: "Crypto trading is one of our specialities. We understand how wallets, exchanges and transactions work, and turn them into clean accounts and tax returns.",
+      people: ["audelia", "daniel"],
+      personText: "Crypto is one of our specialities. Audelia brings {audeliaYears} years of experience in crypto and finance, and Daniel is our crypto and IT specialist. We understand how wallets, exchanges and transactions work, and turn them into clean accounts and tax returns.",
       faqTitle: "Frequently asked questions on crypto",
       faq: [
         ["How are cryptocurrencies accounted for in a company?", "They are shown in your company's balance sheet and valued at the balance sheet date. We make sure your accounts and tax return match."],
@@ -395,7 +400,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Crypto properly accounted for?",
       endSub: "Tell us what you trade in a free, no-obligation conversation.",
       metaTitle: "Crypto accounting & crypto taxes Switzerland | StartSaldo",
-      metaDesc: "Accounting and tax returns for crypto trading: wallets, exchanges, valuation and declaration – specialised and personally handled by StartSaldo from Rothenthurm (canton of Schwyz).",
+      metaDesc: "Accounting and tax returns for crypto trading: wallets, exchanges, valuation and declaration – specialised and personally handled by StartSaldo.",
     },
   },
   schwyz: {

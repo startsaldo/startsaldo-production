@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { regionOrder, navOrder, serviceHead, serviceJsonLd, servicePaths, services } from "@/components/service-pages";
+import { audeliaYears, regionOrder, navOrder, serviceHead, serviceJsonLd, servicePaths, services } from "@/components/service-pages";
 import { businessJsonLd } from "@/components/structured-data";
 
 describe("Public contact channels", () => {
@@ -106,5 +106,19 @@ describe("QR rewrite does not shadow site pages", () => {
     const paths = siteSitemapEntries(router).map((entry) => entry.path);
     assert.ok(paths.includes("/en/formation-startups"));
     assert.equal(paths.includes("/en/startups"), false);
+  });
+
+  it("counts Audelia's crypto and finance experience in full years since September 2015", () => {
+    assert.equal(audeliaYears(new Date(2026, 7, 31)), 10);
+    assert.equal(audeliaYears(new Date(2026, 8, 1)), 11);
+    assert.equal(audeliaYears(new Date(2026, 11, 17)), 11);
+    assert.equal(audeliaYears(new Date(2027, 8, 1)), 12);
+  });
+
+  it("addresses all of Switzerland in the titles of non-regional service pages", () => {
+    for (const [slug, page] of Object.entries(services)) {
+      if (regionOrder.includes(slug as keyof typeof services)) continue;
+      for (const lang of ["de", "en"] as const) assert.equal(/Schwyz|Zug\b|Rothenthurm/.test(page[lang].metaTitle), false, `${slug} ${lang}`);
+    }
   });
 });

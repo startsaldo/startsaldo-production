@@ -117,3 +117,8 @@
 - [x] Englische Terminseite auf /en/appointment umgestellt; /en/termin leitet dauerhaft weiter.
 - [x] Sieben englische Ratgeber auf englische Adressen umgestellt; alte Adressen leiten dauerhaft weiter. 69 Tests, 69 Sitemap-URLs.
 - [ ] Neue englische Adressen (Gründung, Termin, Ratgeber) auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Google-Titel ohne Regionsbezug: Steuern (DE) und Finanzbuchhaltung (EN) sprechen die ganze Schweiz an; Ortsangaben aus drei Beschreibungen entfernt.
+- [x] Krypto-Seite: neuer Titel und Einleitung, Audelia und Daniel mit Krypto-Hintergrund, Erfahrungsjahre automatisch ab September 2015.
+- [x] Startseite (Audelia-Satz entfernt), Über uns (Audelias Text, Erstgespräch ohne Zeitangabe).
+- [ ] Google-Titel von Startseite und Über uns nennen noch Schwyz – wartet auf Entscheidung der Betreiberin.
