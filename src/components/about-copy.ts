@@ -7,7 +7,7 @@ export const aboutPaths = { de: "/ueber-uns", en: "/en/about-us" } as const;
 export const aboutCopy = {
   de: {
     title: "Über StartSaldo",
-    seoTitle: "Über StartSaldo – Ihr Buchhaltungsteam im Kanton Schwyz",
+    seoTitle: "Über StartSaldo – Ihr Buchhaltungsteam für Schweizer KMU",
     description: "Lernen Sie Audelia, Sarah und Daniel kennen: unser Team für persönliche Buchhaltung, Lohnbuchhaltung und Treuhand für Schweizer KMU und Start-ups.",
     intro: "Wir sind ein kleines Team im Kanton Schwyz und betreuen Schweizer KMU und Start-ups in den Bereichen Buchhaltung und Treuhand.",
     storyTitle: "Wie StartSaldo entstanden ist",
@@ -44,8 +44,8 @@ export const aboutCopy = {
   },
   en: {
     title: "About StartSaldo",
-    seoTitle: "About StartSaldo – Your Accounting Team in Schwyz",
-    description: "Meet Audelia, Sarah and Daniel: our team for personal accounting, payroll and fiduciary services for Swiss SMEs and start-ups, based in Schwyz.",
+    seoTitle: "About StartSaldo – Your Accounting Team for Swiss SMEs",
+    description: "Meet Audelia, Sarah and Daniel: our team for personal accounting, payroll and fiduciary services for Swiss SMEs and start-ups.",
     intro: "We are a small team in the canton of Schwyz, supporting Swiss SMEs and start-ups with accounting and fiduciary services.",
     storyTitle: "How StartSaldo began",
     story: ["It all started with keeping the books for our own company. Over time, Audelia also took on bookkeeping for family members and friends. This grew into StartSaldo in 2025.", "Combining Sarah’s many years of experience in payroll and financial accounting with Daniel’s technical background, we brought our skills together.", "We enjoy working with other entrepreneurs and are happy to take some of their administrative work off their hands."],

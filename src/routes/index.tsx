@@ -6,10 +6,10 @@ export const Route = createFileRoute("/")({
   staticData: { sitemap: true, sitemapAlternates: { "de": "/", "en": "/en" } },
   head: () => ({
     meta: [
-      { title: "Buchhaltung & Treuhand in Schwyz | StartSaldo" },
-      { name: "description", content: "Finanz- und Lohnbuchhaltung, MWST und Jahresabschluss für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut aus Rothenthurm. Erstgespräch kostenlos." },
-      { property: "og:title", content: "Buchhaltung & Treuhand in Schwyz | StartSaldo" },
-      { property: "og:description", content: "Finanz- und Lohnbuchhaltung, MWST und Jahresabschluss für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut aus Rothenthurm SZ." },
+      { title: "Buchhaltung & Treuhand für Schweizer KMU | StartSaldo" },
+      { name: "description", content: "Finanz- und Lohnbuchhaltung, MWST und Jahresabschluss für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut in der ganzen Schweiz. Erstgespräch kostenlos." },
+      { property: "og:title", content: "Buchhaltung & Treuhand für Schweizer KMU | StartSaldo" },
+      { property: "og:description", content: "Finanz- und Lohnbuchhaltung, MWST und Jahresabschluss für KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut in der ganzen Schweiz." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.startsaldo.ch/" },
       ...shareMeta("de"),

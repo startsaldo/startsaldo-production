@@ -121,4 +121,5 @@
 - [x] Google-Titel ohne Regionsbezug: Steuern (DE) und Finanzbuchhaltung (EN) sprechen die ganze Schweiz an; Ortsangaben aus drei Beschreibungen entfernt.
 - [x] Krypto-Seite: neuer Titel und Einleitung, Audelia und Daniel mit Krypto-Hintergrund, Erfahrungsjahre automatisch ab September 2015.
 - [x] Startseite (Audelia-Satz entfernt), Über uns (Audelias Text, Erstgespräch ohne Zeitangabe).
-- [ ] Google-Titel von Startseite und Über uns nennen noch Schwyz – wartet auf Entscheidung der Betreiberin.
+- [x] Google-Titel und Beschreibungen von Startseite und Über uns auf die ganze Schweiz umgestellt.
+- [ ] Titel- und Textänderungen vom 17.12. auf Vercel veröffentlichen – externer Deployment-Workflow.
