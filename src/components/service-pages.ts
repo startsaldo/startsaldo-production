@@ -213,7 +213,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "MWST abgeben und Ruhe haben?",
       endSub: "Wir schauen gemeinsam, was Ihr Unternehmen braucht.",
       metaTitle: "MWST-Abrechnung für Schweizer KMU und Start-ups | StartSaldo",
-      metaDesc: "MWST-Anmeldung, Abrechnung mit der ESTV, Saldosteuersatz oder effektive Methode – für Schweizer KMU und Start-ups, persönlich betreut von StartSaldo.",
+      metaDesc: "MWST-Anmeldung und Abrechnung mit der ESTV für Schweizer KMU – Einzelfirmen, GmbHs und Start-ups. Persönlich betreut, mit passender Abrechnungsmethode.",
     },
     en: {
       ...en,
@@ -245,7 +245,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Hand over VAT and relax?",
       endSub: "Let's look together at what your business needs.",
       metaTitle: "VAT returns for Swiss SMEs and start-ups | StartSaldo",
-      metaDesc: "VAT registration, returns with the FTA, net tax rate or effective method – for Swiss SMEs and start-ups, personally handled by StartSaldo.",
+      metaDesc: "VAT registration and FTA returns for Swiss SMEs – sole proprietors, GmbHs and start-ups. Personal support with a suitable VAT accounting method.",
     },
   },
   steuern: {
@@ -328,7 +328,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Den nächsten Abschluss entspannt angehen?",
       endSub: "Erzählen Sie uns in einem kostenlosen und unverbindlichen Gespräch, was Sie brauchen.",
       metaTitle: "Jahresabschluss für Schweizer KMU und Start-ups | StartSaldo",
-      metaDesc: "Jahresabschluss mit Bilanz, Erfolgsrechnung und Anhang für Schweizer KMU und Start-ups – persönlich und verständlich erklärt von StartSaldo.",
+      metaDesc: "Jahresabschluss für Schweizer KMU – Einzelfirmen, GmbHs und Start-ups. Bilanz, Erfolgsrechnung und Anhang, persönlich betreut und verständlich erklärt.",
     },
     en: {
       ...en,
@@ -353,7 +353,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       endTitle: "Approach your next closing with ease?",
       endSub: "Tell us what you need in a free, no-obligation conversation.",
       metaTitle: "Annual accounts for Swiss SMEs and start-ups | StartSaldo",
-      metaDesc: "Annual accounts with balance sheet, income statement and notes for Swiss SMEs and start-ups – personal and clearly explained by StartSaldo.",
+      metaDesc: "Annual accounts for Swiss SMEs – sole proprietors, GmbHs and start-ups. Balance sheet, income statement and notes, personally handled and clearly explained.",
     },
   },
   krypto: {

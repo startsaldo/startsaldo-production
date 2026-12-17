@@ -8,7 +8,7 @@ export const aboutCopy = {
   de: {
     title: "Über StartSaldo",
     seoTitle: "Über StartSaldo – Ihr Buchhaltungsteam für Schweizer KMU",
-    description: "Lernen Sie Audelia, Sarah und Daniel kennen: unser Team für persönliche Buchhaltung, Lohnbuchhaltung und Treuhand für Schweizer KMU und Start-ups.",
+    description: "Lernen Sie Audelia, Sarah und Daniel kennen: Ihr Team für Buchhaltung, Lohn und Treuhand für Schweizer KMU – Einzelfirmen, GmbHs und Start-ups.",
     intro: "Wir sind ein kleines Team im Kanton Schwyz und betreuen Schweizer KMU und Start-ups in den Bereichen Buchhaltung und Treuhand.",
     storyTitle: "Wie StartSaldo entstanden ist",
     story: [
@@ -46,7 +46,7 @@ export const aboutCopy = {
   en: {
     title: "About StartSaldo",
     seoTitle: "About StartSaldo – Your Accounting Team for Swiss SMEs",
-    description: "Meet Audelia, Sarah and Daniel: our team for personal accounting, payroll and fiduciary services for Swiss SMEs and start-ups.",
+    description: "Meet Audelia, Sarah and Daniel: your accounting, payroll and fiduciary team for Swiss SMEs – sole proprietors, GmbHs and start-ups.",
     intro: "We are a small team in the canton of Schwyz, supporting Swiss SMEs and start-ups with accounting and fiduciary services.",
     storyTitle: "How StartSaldo began",
     story: [
