@@ -146,7 +146,7 @@ const en: typeof de = {
   teamTitle: "Who is behind the numbers?",
   teamSub: "A well-rehearsed team that values personal client care and reliability.",
   audelia: ["Founder & financial accountant", "Audelia is a trained accounting clerk and has worked in finance and crypto since 2015. She supports our clients with everything around bookkeeping and makes sure the figures and reconciliations are correct and that client requests are handled as quickly as possible."],
-  sarah: ["Founder & specialist for payroll and social insurance", "Sarah has worked in payroll and financial accounting since 2002. She supports our clients with payslips, social insurance, onboarding and offboarding, and year-end closing work."],
+  sarah: ["Founder & payroll specialist and social insurance specialist", "Sarah has worked in payroll and financial accounting since 2002. She supports our clients with payslips, social insurance, onboarding and offboarding, and year-end closing work."],
   daniel: ["Founder and General Manager", "Daniel is founder and general manager of StartSaldo. He is responsible for organisation, represents StartSaldo at events and is our crypto and IT specialist."],
   portrait: "Portrait of",
   testiTitle: "What our clients say about working with us.",

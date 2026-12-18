@@ -689,7 +689,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       faq: [
         ["Do you serve companies in the canton of Zug?", "Yes. We work digitally and easily with clients from Zug and all of Switzerland."],
         ["Do I have to be on site to work with you?", "No. We work fully digitally: you send us your documents via a secure Proton share link and we handle the rest."],
-        ["Do you know crypto?", "Yes, we specialise in accounting and tax returns for crypto trades."],
+        ["Do you specialise in cryptocurrency accounting?", "Yes, we specialise in accounting and tax returns for crypto trades."],
         ["How do I start?", "With a free initial consultation. Simply book an appointment."],
       ],
       endTitle: "Shall we meet?",
@@ -745,7 +745,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       faq: [
         ["Do you serve companies in Wollerau, Freienbach and Pfäffikon SZ?", "Yes. We work digitally and easily with clients from the Höfe district, the March and all of Switzerland."],
         ["Our company is in the Höfe district – does Rothenthurm still work?", "Yes. Exchange runs fully digitally via Proton, so your company's location does not matter."],
-        ["Do you know crypto?", "Yes, we specialise in accounting and tax returns for crypto trades."],
+        ["Do you specialise in cryptocurrency accounting?", "Yes, we specialise in accounting and tax returns for crypto trades."],
         ["How do I start?", "With a free initial consultation. Simply book an appointment."],
       ],
       endTitle: "Shall we meet?",

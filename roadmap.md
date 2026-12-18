@@ -156,3 +156,8 @@
 
 - [x] Vier Leistungsseiten DE/EN präzisiert: Finanzbuchhaltung (Ergebnisse/Aufgabenteilung), Lohn (Schweizer Begriffe), Steuern (Gesellschaft/Einzelfirma), Jahresabschluss (eigener Ablauf). Acht Sprachfassungen am Computer/Handy geprüft, 83 Tests bestanden. Krypto, Gründung und Starttitel unverändert.
 - [ ] Vier überarbeitete Leistungsseiten auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Update the six requested English expressions across FAQs, payroll, team descriptions and contact labels; German wording unchanged.
+- [ ] Publish the English wording updates on Vercel – external deployment workflow.
+
+- [ ] Review the new feedback on the nine English regional pages and confirm the desired scope with the owner.

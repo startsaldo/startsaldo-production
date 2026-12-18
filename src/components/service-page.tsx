@@ -42,7 +42,7 @@ const relatedGuides: Record<ServiceSlug, string[]> = {
 };
 
 const people: Record<Person, { name: string; email: string; photo: string; role: Record<Lang, string> }> = {
-  sarah: { name: "Sarah Mogel", email: "sarah@startsaldo.ch", photo: sarahPhoto, role: { de: "Gründerin & Spezialistin für Payroll und Sozialversicherungen", en: "Founder & specialist for payroll and social insurance" } },
+  sarah: { name: "Sarah Mogel", email: "sarah@startsaldo.ch", photo: sarahPhoto, role: { de: "Gründerin & Spezialistin für Payroll und Sozialversicherungen", en: "Founder & payroll specialist and social insurance specialist" } },
   audelia: { name: "Audelia Babbev-Pittet", email: "audelia@startsaldo.ch", photo: audeliaPhoto, role: { de: "Gründerin & Finanzbuchhalterin", en: "Founder & financial accountant" } },
   daniel: { name: "Daniel Babbev", email: "daniel@startsaldo.ch", photo: danielPhoto, role: { de: "Gründer und General Manager", en: "Founder and General Manager" } },
 };

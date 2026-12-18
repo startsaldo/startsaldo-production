@@ -48,7 +48,7 @@ const guideTeam = [
     name: "Sarah Mogel",
     photo: sarahPhoto,
     de: { role: "Gründerin & Spezialistin für Payroll und Sozialversicherungen", text: "Sie arbeitet seit 2002 in der Lohn- und Finanzbuchhaltung und bringt ihre Erfahrung zu Lohn, Sozialversicherungen und Vorsorge ein." },
-    en: { role: "Founder & specialist for payroll and social insurance", text: "She has worked in payroll and financial accounting since 2002 and contributes her experience in payroll, social insurance and pensions." },
+    en: { role: "Founder & payroll specialist and social insurance specialist", text: "She has worked in payroll and financial accounting since 2002 and contributes her experience in payroll, social insurance and pensions." },
   },
   {
     name: "Daniel Babbev",
