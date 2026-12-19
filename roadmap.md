@@ -164,4 +164,5 @@
 - [ ] Überarbeitete Regionalseiten auf Vercel veröffentlichen – externer Deployment-Workflow.
 
 - [x] Feedback zu den englischen Ratgebern geprüft: Übersicht und Kostenlink sind bereits vollständig bzw. englisch.
-- [ ] Englische Ratgeber: Schweizer Begriffe im Jahresend-Ratgeber erklären und Auslandbeispiele im MWST-Ratgeber – wartet auf Auswahl der Betreiberin.
+- [x] Englischer Jahresend-Ratgeber: AHV, SVA, BVG und UVG direkt bei den Jahresmeldungen erklärt; deutsche Fassung und übrige Ratgeber unverändert.
+- [ ] Erklärungen im englischen Jahresend-Ratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.

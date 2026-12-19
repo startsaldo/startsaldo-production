@@ -2053,7 +2053,7 @@ export const articles: Article[] = [
           ],
         },
         {
-          h: "5. Prepare SVA, AHV and insurance information",
+          h: "5. Prepare social insurance and pension information",
           p: [],
           blocks: [
             { type: "paragraph", text: "For companies with employees, year-end brings additional administrative work." },
@@ -2062,7 +2062,7 @@ export const articles: Article[] = [
             {
               type: "list",
               items: [
-                "**AHV compensation office or SVA:** Final salary declaration for the 2026 contribution year",
+                "**Old-Age and Survivors’ Insurance (AHV) compensation office or social insurance office (SVA):** Final salary declaration for the 2026 contribution year",
                 "**Accident insurance (UVG):** Actual payroll totals and required annual reports",
                 "**Occupational pension fund (BVG):** Relevant salary and personnel changes",
                 "**Other insurance:** For example daily sickness benefits insurance, where applicable",
