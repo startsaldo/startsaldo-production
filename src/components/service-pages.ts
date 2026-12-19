@@ -455,12 +455,12 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Wir sind in Rothenthurm zu Hause und kennen den Kanton Schwyz von Schwyz und Brunnen über Einsiedeln bis Pfäffikon SZ. KMU und Start-ups aus der Region betreuen wir volldigital – mit festen Ansprechpartnerinnen und klaren Terminen.",
+      personText: "Unser Sitz ist an der Schoosstrasse 3 in Rothenthurm; den Kanton Schwyz kennen wir von Schwyz und Brunnen über Einsiedeln bis Pfäffikon SZ. Die Zusammenarbeit läuft vollständig digital: Besprechungen finden online per Videocall oder telefonisch statt, Unterlagen tauschen wir über Proton aus – mit festen Ansprechpartnerinnen und klaren Terminen.",
       faqTitle: "Häufige Fragen",
       faq: [
         ["Arbeiten Sie nur im Kanton Schwyz?", "Nein. Wir betreuen Kunden in der ganzen Schweiz – digital und unkompliziert."],
         ["Können Sie auch nur die Lohnbuchhaltung übernehmen?", "Ja. Sie können auch nur die Löhne an uns geben und Ihre Finanzbuchhaltung selbst behalten. Wir legen den Umfang gemeinsam fest."],
-        ["Wo finde ich Sie?", "An der Schoosstrasse 3 in 6418 Rothenthurm."],
+        ["Wo finde ich Sie?", "Unser Sitz ist an der Schoosstrasse 3 in 6418 Rothenthurm. Die Zusammenarbeit läuft vollständig digital: Besprechungen finden online per Videocall oder telefonisch statt."],
         ["Wie starte ich?", "Mit einem kostenlosen und unverbindlichen Erstgespräch. Buchen Sie einfach einen Termin."],
       ],
       endTitle: "Lernen wir uns kennen?",
@@ -482,12 +482,12 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "We are based in Rothenthurm and know the canton of Schwyz from Schwyz and Brunnen via Einsiedeln to Pfäffikon SZ. We look after SMEs and start-ups from the region fully digitally – with fixed contact persons and clear deadlines.",
+      personText: "Our registered office is at Schoosstrasse 3 in Rothenthurm, and we know the canton of Schwyz from Schwyz and Brunnen via Einsiedeln to Pfäffikon SZ. We work together entirely digitally: meetings take place online by video call or by phone, and documents are exchanged via Proton – with fixed contact persons and clear deadlines.",
       faqTitle: "Frequently asked questions",
       faq: [
         ["Do you only work in the canton of Schwyz?", "No. We serve clients throughout Switzerland – digitally and easily."],
         ["Can you take over payroll only?", "Yes. You can hand over just payroll and keep your own financial accounting. We agree on the scope together."],
-        ["Where can I find you?", "At Schoosstrasse 3, 6418 Rothenthurm."],
+        ["Where can I find you?", "Our registered office is at Schoosstrasse 3, 6418 Rothenthurm. We work together entirely digitally: meetings take place online by video call or by phone."],
         ["How do I start?", "With a free initial consultation. Simply book an appointment."],
       ],
       endTitle: "Shall we meet?",
@@ -652,17 +652,18 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       blocksTitle: "Für KMU und Start-ups in Zug",
       blocks: [
         { title: "Wo wir für Sie da sind", items: ["Stadt Zug und Baar", "Cham und Steinhausen", "Rotkreuz und Risch", "Unterägeri und Oberägeri", "Die ganze Schweiz – digital"] },
-        { title: "Womit wir Zuger Firmen entlasten", items: ["Finanzbuchhaltung und Jahresrechnung", "Löhne und Sozialversicherungen", "MWST-Abrechnungen", "Steuererklärung Ihrer Firma", "Krypto-Buchhaltung und steuerliche Dokumentation"] },
-        { title: "Warum StartSaldo", items: ["Spezialisiert auf Krypto-Transaktionen", "Erfahrung mit Start-ups", "Feste Ansprechpartnerinnen", "Volldigital im ganzen Kanton"] },
+        { title: "Womit wir Zuger Firmen entlasten", items: ["Finanzbuchhaltung und Jahresrechnung", "Löhne und Sozialversicherungen", "MWST-Abrechnungen", "Steuererklärung Ihrer Firma", "Krypto: Wallets und Börsenkonten abstimmen, Bewertung zum Bilanzstichtag"] },
+        { title: "Warum StartSaldo", items: ["Spezialisiert auf Krypto-Transaktionen von Firmen", "Erfahrung mit Start-ups", "Betreuung auf Deutsch und Englisch", "Feste Ansprechpartnerinnen", "Volldigital – egal, von wo aus Sie Ihre Zuger Firma führen"] },
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Der Kanton Zug zieht Start-ups und Handelsfirmen an. Wir betreuen Zuger KMU und Start-ups volldigital – von der laufenden Buchhaltung bis zur Verbuchung von Krypto-Transaktionen.",
+      personText: "Der Kanton Zug zieht Start-ups, Handelsfirmen und Krypto-Unternehmen aus dem In- und Ausland an. Wir betreuen Zuger KMU und Start-ups volldigital, auf Deutsch und Englisch – von der laufenden Buchhaltung bis zur Verbuchung von Krypto-Transaktionen.",
       faqTitle: "Häufige Fragen",
       faq: [
         ["Betreuen Sie Unternehmen im Kanton Zug?", "Ja. Wir arbeiten digital und unkompliziert mit Kunden aus Zug und der ganzen Schweiz zusammen."],
         ["Muss ich für die Zusammenarbeit vor Ort sein?", "Nein. Wir arbeiten volldigital: Sie senden uns Ihre Unterlagen über einen sicheren Proton-Freigabelink, wir erledigen den Rest."],
-        ["Kennen Sie sich mit Krypto aus?", "Ja, wir sind auf die Buchhaltung und Steuererklärung von Krypto-Transaktionen spezialisiert."],
+        ["Kennen Sie sich mit Krypto aus?", "Ja. Wir verbuchen Käufe, Verkäufe und Swaps, stimmen Wallets und Börsenkonten ab und bewerten die Bestände zum Bilanzstichtag – für die Buchhaltung und Steuererklärung Ihrer Firma."],
+        ["Betreuen Sie auch Gründer, die nicht in der Schweiz wohnen?", "Ja, wenn Ihre Firma ihren Sitz in der Schweiz hat. Die Zusammenarbeit läuft volldigital, Besprechungen finden online per Videocall oder telefonisch statt – auf Deutsch oder Englisch."],
         ["Wie starte ich?", "Mit einem kostenlosen und unverbindlichen Erstgespräch. Buchen Sie einfach einen Termin."],
       ],
       endTitle: "Lernen wir uns kennen?",
@@ -679,17 +680,18 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       blocksTitle: "For SMEs and start-ups in Zug",
       blocks: [
         { title: "Areas we serve", items: ["Zug and Baar", "Cham and Steinhausen", "Rotkreuz and Risch", "Unterägeri and Oberägeri", "All of Switzerland – digitally"] },
-        { title: "How we take the load off Zug companies", items: ["Financial accounting and annual accounts", "Payroll and social insurance", "VAT returns", "Your company's tax return", "Crypto accounting and tax documentation"] },
-        { title: "Why StartSaldo", items: ["Specialised in crypto transactions", "Experience with start-ups", "Fixed contact persons", "Fully digital across the canton"] },
+        { title: "How we take the load off Zug companies", items: ["Financial accounting and annual accounts", "Payroll and social insurance", "VAT returns", "Your company's tax return", "Crypto: reconciling wallets and exchange accounts, valuation at the balance sheet date"] },
+        { title: "Why StartSaldo", items: ["Specialised in company crypto transactions", "Experience with start-ups", "Support in German and English", "Fixed contact persons", "Fully digital – wherever you run your Zug company from"] },
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "The canton of Zug attracts start-ups and trading companies. We look after SMEs and start-ups from Zug fully digitally – from day-to-day bookkeeping to crypto transaction accounting.",
+      personText: "The canton of Zug attracts start-ups, trading companies and crypto businesses from Switzerland and abroad. We look after SMEs and start-ups from Zug fully digitally, in German and English – from day-to-day bookkeeping to crypto transaction accounting.",
       faqTitle: "Frequently asked questions",
       faq: [
         ["Do you serve companies in the canton of Zug?", "Yes. We work digitally and easily with clients from Zug and all of Switzerland."],
         ["Do I have to be on site to work with you?", "No. We work fully digitally: you send us your documents via a secure Proton share link and we handle the rest."],
-        ["Do you specialise in cryptocurrency accounting?", "Yes, we specialise in accounting and tax returns for crypto trades."],
+        ["Do you specialise in cryptocurrency accounting?", "Yes. We record purchases, sales and swaps, reconcile wallets and exchange accounts and value holdings at the balance sheet date – for your company's accounts and tax return."],
+        ["Do you also support founders who do not live in Switzerland?", "Yes, if your company is based in Switzerland. We work fully digitally, and meetings take place online by video call or by phone – in German or English."],
         ["How do I start?", "With a free initial consultation. Simply book an appointment."],
       ],
       endTitle: "Shall we meet?",
@@ -708,17 +710,17 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       blocksTitle: "Für KMU und Start-ups am oberen Zürichsee",
       blocks: [
         { title: "Wo wir für Sie da sind", items: ["Wollerau und Feusisberg", "Freienbach und Pfäffikon SZ", "Bäch, Wilen und Hurden", "Lachen, Altendorf und die March", "Die ganze Schweiz – digital"] },
-        { title: "Womit wir Sie am oberen Zürichsee entlasten", items: ["Laufende Buchhaltung", "Lohnabrechnungen und Sozialversicherungen", "MWST-Abrechnungen", "Steuererklärung der Firma", "Krypto in Buchhaltung und Steuern"] },
-        { title: "Warum StartSaldo", items: ["Persönliche Betreuung – Dokumentenaustausch über Proton", "Spezialisiert auf Krypto-Transaktionen", "Feste Ansprechpartnerinnen", "Alles volldigital"] },
+        { title: "Womit wir Sie am oberen Zürichsee entlasten", items: ["Laufende Buchhaltung", "Lohnabrechnungen und Sozialversicherungen", "MWST-Abrechnungen", "Steuererklärung der Firma", "Krypto-Transaktionen in Buchhaltung und Steuern"] },
+        { title: "Im selben Kanton zu Hause", items: ["Sitz in Rothenthurm – im Kanton Schwyz wie Ihre Firma", "Schwyzer Steuerbehörde und Ausgleichskassen sind uns aus der täglichen Arbeit vertraut", "Feste Ansprechpartnerinnen", "Dokumentenaustausch über Proton – alles volldigital"] },
       ],
       process: stdProcess.de,
       people: ["audelia"],
-      personText: "Wir sind im Kanton Schwyz zu Hause und kennen den Bezirk Höfe mit Wollerau, Freienbach und Pfäffikon SZ. KMU und Start-ups am oberen Zürichsee betreuen wir volldigital – vom monatlichen Lohnlauf bis zum Jahresabschluss.",
+      personText: "Der Bezirk Höfe mit Wollerau, Freienbach und Pfäffikon SZ gehört zum Kanton Schwyz – wie unser Sitz in Rothenthurm. KMU und Start-ups am oberen Zürichsee betreuen wir volldigital, vom monatlichen Lohnlauf bis zum Jahresabschluss.",
       faqTitle: "Häufige Fragen",
       faq: [
         ["Betreuen Sie Unternehmen in Wollerau, Freienbach und Pfäffikon SZ?", "Ja. Wir arbeiten digital und unkompliziert mit Kunden aus dem Bezirk Höfe, der March und der ganzen Schweiz zusammen."],
         ["Wir sitzen im Bezirk Höfe – passt das zu Rothenthurm?", "Ja. Der Austausch läuft volldigital über Proton, deshalb spielt der Standort Ihrer Firma keine Rolle."],
-        ["Kennen Sie sich mit Krypto aus?", "Ja, wir sind auf die Buchhaltung und Steuererklärung von Krypto-Transaktionen spezialisiert."],
+        ["Kennen Sie die Schwyzer Behörden?", "Ja. Der Bezirk Höfe gehört zum Kanton Schwyz, in dem auch wir unseren Sitz haben. Die Schwyzer Steuerbehörde und die Ausgleichskassen kennen wir aus der täglichen Arbeit."],
         ["Wie starte ich?", "Mit einem kostenlosen und unverbindlichen Erstgespräch. Buchen Sie einfach einen Termin."],
       ],
       endTitle: "Lernen wir uns kennen?",
@@ -735,17 +737,17 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       blocksTitle: "For SMEs and start-ups on Upper Lake Zurich",
       blocks: [
         { title: "Areas we serve", items: ["Wollerau and Feusisberg", "Freienbach and Pfäffikon SZ", "Bäch, Wilen and Hurden", "Lachen, Altendorf and the March district", "All of Switzerland – digitally"] },
-        { title: "How we lighten your load on Upper Lake Zurich", items: ["Ongoing bookkeeping", "Payslips and social insurance", "VAT returns", "Your company's tax return", "Crypto in accounting and taxes"] },
-        { title: "Why StartSaldo", items: ["Personal support – document exchange via Proton", "Specialised in crypto transactions", "Fixed contact persons", "Everything fully digital"] },
+        { title: "How we lighten your load on Upper Lake Zurich", items: ["Ongoing bookkeeping", "Payslips and social insurance", "VAT returns", "Your company's tax return", "Crypto transactions in accounting and taxes"] },
+        { title: "At home in the same canton", items: ["Based in Rothenthurm – in the canton of Schwyz, like your company", "Familiar with the Schwyz tax office and compensation funds from our day-to-day work", "Fixed contact persons", "Document exchange via Proton – everything fully digital"] },
       ],
       process: stdProcess.en,
       people: ["audelia"],
-      personText: "We are based in the canton of Schwyz and know the Höfe district with Wollerau, Freienbach and Pfäffikon SZ. We look after SMEs and start-ups on Upper Lake Zurich fully digitally – from the monthly payroll run to the annual accounts.",
+      personText: "The Höfe district with Wollerau, Freienbach and Pfäffikon SZ belongs to the canton of Schwyz – like our base in Rothenthurm. We look after SMEs and start-ups on Upper Lake Zurich fully digitally, from the monthly payroll run to the annual accounts.",
       faqTitle: "Frequently asked questions",
       faq: [
         ["Do you serve companies in Wollerau, Freienbach and Pfäffikon SZ?", "Yes. We work digitally and easily with clients from the Höfe district, the March and all of Switzerland."],
         ["Our company is in the Höfe district – does Rothenthurm still work?", "Yes. Exchange runs fully digitally via Proton, so your company's location does not matter."],
-        ["Do you specialise in cryptocurrency accounting?", "Yes, we specialise in accounting and tax returns for crypto trades."],
+        ["Do you know the Schwyz authorities?", "Yes. The Höfe district belongs to the canton of Schwyz, where we are based too. We know the Schwyz tax office and compensation funds from our day-to-day work."],
         ["How do I start?", "With a free initial consultation. Simply book an appointment."],
       ],
       endTitle: "Shall we meet?",
@@ -849,7 +851,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "menu": "Zurich region",
     "title": "Accountant for GmbHs, SMEs and start-ups in Zurich",
     "titleAccent": "Personal and digital.",
-    "sub": "For GmbHs, SMEs and start-ups in Zurich that want to organise their accounting professionally.",
+    "sub": "For GmbHs (Swiss limited liability companies), SMEs and start-ups in Zurich that want to organise their accounting professionally.",
     "points": ["Ongoing financial accounting and VAT", "Payroll", "Annual accounts", "Digitally organised with personal support – without an accounting office in Zurich"],
     "blocksTitle": "What does a GmbH need for well-organised accounting?",
     "blocks": [
@@ -1173,7 +1175,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Treuhänder wechseln: Worauf sollten Sie achten?",
     "blocks": [
       {
-        "title": "Treuhänder wechseln: Worauf sollten Sie achten?",
+        "title": "Wann ein Wechsel sinnvoll ist",
         "description": "Ein Treuhänderwechsel kann sinnvoll sein, wenn sich Ihre Anforderungen verändern.",
         "items": [
           "Mehr persönliche Betreuung oder eine effizientere Organisation gewünscht",
@@ -1277,7 +1279,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Changing accountants: what should you consider?",
     "blocks": [
       {
-        "title": "Changing accountants: what should you consider?",
+        "title": "When a change makes sense",
         "description": "Changing accountants can make sense when your business requirements change.",
         "items": [
           "More personal support or more efficient organisation needed",
@@ -1383,7 +1385,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Digitale Buchhaltung bedeutet nicht, alles selbst zu erledigen",
     "blocks": [
       {
-        "title": "Digitale Buchhaltung bedeutet nicht, alles selbst zu erledigen",
+        "title": "Aufgaben sinnvoll aufteilen",
         "description": "Belege digital abzulegen ist ein guter Anfang. Entscheidend ist aber, dass daraus eine vollständige und nachvollziehbare Buchhaltung entsteht. Gerade in kleineren Unternehmen fehlt im Tagesgeschäft oft die Zeit, sich zusätzlich um Kontenabstimmungen, MWST-Abrechnungen und Abschlussarbeiten zu kümmern. StartSaldo unterstützt Sie dabei, diese Aufgaben sinnvoll aufzuteilen.",
         "items": []
       },
@@ -1476,7 +1478,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Digital accounting does not mean doing everything yourself",
     "blocks": [
       {
-        "title": "Digital accounting does not mean doing everything yourself",
+        "title": "Dividing tasks sensibly",
         "description": "Filing receipts digitally is a good start. What matters is turning them into complete, traceable accounts. Smaller companies often lack time for account reconciliations, VAT returns and closing work alongside day-to-day business. StartSaldo helps you divide these tasks sensibly.",
         "items": []
       },
@@ -1571,7 +1573,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Wenn das Unternehmen wächst, wächst auch die Buchhaltung",
     "blocks": [
       {
-        "title": "Wenn das Unternehmen wächst, wächst auch die Buchhaltung",
+        "title": "Mehr Geschäftsfälle, mehr Aufgaben",
         "description": "Neue Mitarbeitende, zusätzliche Kunden und mehr Geschäftsfälle bringen häufig neue administrative Aufgaben mit sich. Was zu Beginn noch nebenbei erledigt werden konnte, benötigt zunehmend klare Abläufe und Verantwortlichkeiten. StartSaldo unterstützt Sie unter anderem bei: Sie können einzelne Aufgaben auslagern oder eine umfassendere Betreuung vereinbaren.",
         "items": [
           "Laufender Finanzbuchhaltung und Kontenabstimmungen",
@@ -1657,7 +1659,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "As your business grows, so does your accounting",
     "blocks": [
       {
-        "title": "As your business grows, so does your accounting",
+        "title": "More transactions, more tasks",
         "description": "New employees, additional customers and more transactions often bring new administrative tasks. What you once handled on the side increasingly needs clear processes and responsibilities. You can outsource individual tasks or agree on more comprehensive support.",
         "items": [
           "Ongoing financial accounting and account reconciliations",
@@ -1745,7 +1747,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Buchhaltung für Unternehmen mit Auslandgeschäften",
     "blocks": [
       {
-        "title": "Buchhaltung für Unternehmen mit Auslandgeschäften",
+        "title": "Euro-Rechnungen und Auslandgeschäfte sauber erfassen",
         "description": "Euro-Rechnungen, Fremdwährungszahlungen und Dienstleistungen aus dem Ausland können zusätzliche Fragen aufwerfen. Die Regeln hängen vom konkreten Geschäftsvorfall ab.",
         "items": [
           "Vollständige Dokumentation der Geschäftsvorfälle",
@@ -1856,7 +1858,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
     "blocksTitle": "Accounting for businesses with international transactions",
     "blocks": [
       {
-        "title": "Accounting for businesses with international transactions",
+        "title": "Recording euro invoices and cross-border business",
         "description": "Euro invoices, foreign-currency payments and services from abroad can raise additional questions. The rules depend on the specific transaction.",
         "items": [
           "Complete documentation of business transactions",

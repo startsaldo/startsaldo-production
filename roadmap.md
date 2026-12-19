@@ -160,4 +160,7 @@
 - [x] Update the six requested English expressions across FAQs, payroll, team descriptions and contact labels; German wording unchanged.
 - [ ] Publish the English wording updates on Vercel – external deployment workflow.
 
-- [ ] Review the new feedback on the nine English regional pages and confirm the desired scope with the owner.
+- [x] Regionalfeedback DE/EN umgesetzt: Schwyz (Sitz und digitale Zusammenarbeit), Zug (internationale Gründer, Krypto), Höfe (eigenständiger), Zürich EN (GmbH erklärt), doppelte Überschriften in Aargau, St. Gallen, Bern und Basel behoben. St.-Galler Steuerangaben nicht gegen die amtliche Quelle geprüft.
+- [ ] Überarbeitete Regionalseiten auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [ ] Feedback zu den englischen Ratgebern prüfen (Übersicht, Jahresende, Selber machen/auslagern, GmbH/Einzelfirma, MWST-Anmeldung, Aufbewahrung) und sinnvolle offene Punkte abstimmen.

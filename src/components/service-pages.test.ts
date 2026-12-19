@@ -140,3 +140,14 @@ it("leaves the choice of legal form to the client on the formation page", () => 
   assert.ok(text.includes("die von Ihnen gewählte Rechtsform"));
   assert.ok(text.includes("the legal structure you have chosen"));
 });
+
+describe("Section headings", () => {
+  it("never repeats a section heading as the heading of one of its boxes", () => {
+    for (const slug of Object.keys(services) as (keyof typeof services)[]) {
+      for (const lang of ["de", "en"] as const) {
+        const page = services[slug][lang];
+        for (const block of page.blocks ?? []) assert.notEqual(block.title, page.blocksTitle, `${slug}/${lang}`);
+      }
+    }
+  });
+});
