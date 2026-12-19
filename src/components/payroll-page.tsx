@@ -42,7 +42,7 @@ export const payrollCopy = {
     faqTitle: "Häufige Fragen zur Lohnbuchhaltung",
     faq: [
       ["Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", "Ja. Die Auslagerung kann sich bereits ab dem ersten Mitarbeitenden lohnen. Gerade bei wenigen Mitarbeitenden ist der Aufwand für Sozialversicherungen, Quellensteuer und Lohnausweise im Verhältnis gross. Wir nehmen Ihnen diese Arbeit ab."],
-      ["Wie übermittle ich Stunden und Spesen?", "Ganz so, wie es für Sie am einfachsten ist – per E-Mail, als Liste oder digital. Ihre Lohndaten übermitteln wir über Proton: verschlüsselt, diskret und auf Schweizer Infrastruktur. Wir besprechen das im Erstgespräch."],
+      ["Wie übermittle ich Stunden und Spesen?", "Stunden und Spesen melden Sie uns so, wie es für Sie am einfachsten ist – per E-Mail, als Liste oder digital. Unterlagen mit sensiblen Personaldaten wie Lohnabrechnungen und Lohnausweise senden wir Ihnen über Proton: verschlüsselt, diskret und auf Schweizer Infrastruktur. Wir empfehlen Ihnen, solche Unterlagen ebenfalls über Proton zu übermitteln. Wir besprechen das im Erstgespräch."],
       ["Was passiert bei einem Ein- oder Austritt?", "Sie informieren uns, wir kümmern uns um alle An- und Abmeldungen bei den Versicherungen und um die nötigen Bescheinigungen."],
       ["Übernehmen Sie auch die Finanzbuchhaltung?", "Ja. Auf Wunsch übernehmen wir auch die laufende Buchhaltung, MWST und den Jahresabschluss – alles aus einer Hand."],
     ],
@@ -93,7 +93,7 @@ export const payrollCopy = {
     faqTitle: "Frequently asked questions on payroll",
     faq: [
       ["Is payroll outsourcing worthwhile for small businesses?", "Yes. Outsourcing can make sense even when you have only one employee. Especially with few employees, the effort for social insurance, withholding tax and salary certificates is relatively high. We take this work off your hands."],
-      ["How do I send hours and expenses?", "Whichever way is easiest for you – by email, as a list or digitally. We exchange payroll data via Proton: encrypted, discreet and on Swiss infrastructure. We discuss this in the initial meeting."],
+      ["How do I send hours and expenses?", "Send us hours and expenses whichever way is easiest for you – by email, as a list or digitally. We send you documents containing sensitive employee data, such as payslips and salary certificates, via Proton: encrypted, discreet and on Swiss infrastructure. We recommend that you also send such documents via Proton. We discuss this in the initial meeting."],
       ["What happens when someone joins or leaves?", "You let us know, and we handle all registrations and deregistrations with the insurers and the required certificates."],
       ["Do you also do financial accounting?", "Yes. On request we also handle bookkeeping, VAT and the annual accounts – all from one source."],
     ],

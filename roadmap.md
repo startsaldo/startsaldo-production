@@ -166,3 +166,6 @@
 - [x] Feedback zu den englischen Ratgebern geprüft: Übersicht und Kostenlink sind bereits vollständig bzw. englisch.
 - [x] Englischer Jahresend-Ratgeber: AHV, SVA, BVG und UVG direkt bei den Jahresmeldungen erklärt; deutsche Fassung und übrige Ratgeber unverändert.
 - [ ] Erklärungen im englischen Jahresend-Ratgeber auf Vercel veröffentlichen – externer Deployment-Workflow.
+
+- [x] Fünf Widersprüche DE/EN bereinigt: Daniels Rolle ohne Zugriff auf Unterlagen (FAQ, Krypto), Proton bevorzugt und E-Mail möglich (FAQ, Finanzbuchhaltung), sensible Personaldaten über Proton (FAQ, Lohn), FAQ-Frage zum Zahleneinblick, längere Aufbewahrungsfristen in der Datenschutzerklärung. Daniels Rolle und Personaldaten-Regel warten auf Bestätigung der Betreiberin.
+- [ ] Bereinigte FAQ- und Datenschutztexte auf Vercel veröffentlichen – externer Deployment-Workflow.

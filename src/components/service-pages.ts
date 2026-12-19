@@ -128,7 +128,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       personText: "Audelia ist Sachbearbeiterin Rechnungswesen und bringt {audeliaYears} Jahre Erfahrung im Finanz- und Kryptosektor mit. Sie haben eine feste Ansprechpartnerin, die Ihre Zahlen kennt, Fragen verständlich beantwortet und den Austausch von Belegen so einfach wie möglich macht.",
       faqTitle: "Häufige Fragen zur Finanzbuchhaltung",
       faq: [
-        ["Wie übermittle ich meine Belege?", "Verschlüsselt über Proton – wir richten Ihnen den Zugang im Erstgespräch ein."],
+        ["Wie übermittle ich meine Belege?", "Am besten verschlüsselt über Proton – wir richten Ihnen den Zugang im Erstgespräch ein. Einzelne Belege können Sie uns auch per E-Mail senden."],
         ["Kann ich nur einen Teil auslagern?", "Ja. Sie können die ganze Buchhaltung oder einzelne Aufgaben an uns übergeben."],
       ],
       endTitle: "Bereit, die Buchhaltung abzugeben?",
@@ -159,7 +159,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       personText: "Audelia is a trained accounting clerk with {audeliaYears} years of experience in finance and crypto. You have one fixed contact person who knows your figures, answers questions clearly and makes exchanging receipts as easy as possible.",
       faqTitle: "Frequently asked questions on accounting",
       faq: [
-        ["How do I send my receipts?", "Encrypted via Proton – we set up your access in the initial meeting."],
+        ["How do I send my receipts?", "Ideally encrypted via Proton – we set up your access in the initial meeting. You can also send individual receipts by email."],
         ["Can I outsource only part of it?", "Yes. You can hand over all of your accounting or individual tasks."],
       ],
       endTitle: "Ready to hand over your accounting?",
@@ -402,7 +402,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.de,
       people: ["audelia", "daniel"],
-      personText: "Krypto ist eines unserer Spezialgebiete. Audelia bringt {audeliaYears} Jahre Erfahrung im Krypto- und Finanzbereich mit, Daniel ist unser Spezialist für Krypto und IT. Wir verstehen, wie Wallets, Börsen und Transaktionen funktionieren, und übersetzen das in eine saubere Buchhaltung und Steuererklärung.",
+      personText: "Krypto ist eines unserer Spezialgebiete. Audelia bringt {audeliaYears} Jahre Erfahrung im Krypto- und Finanzbereich mit, Daniel ist unser Spezialist für Krypto und IT. Wir verstehen, wie Wallets, Börsen und Transaktionen funktionieren, und übersetzen das in eine saubere Buchhaltung und Steuererklärung. Ihre Buchhaltung führt Audelia; Daniel bringt sein Fachwissen zu Krypto und IT ein und hat keinen Zugriff auf Ihre Unterlagen.",
       faqTitle: "Häufige Fragen zu Krypto",
       faq: [
         ["Wie werden Kryptowährungen in der Firma verbucht?", "Sie werden in der Bilanz Ihrer Firma ausgewiesen und per Bilanzstichtag bewertet. Wir sorgen dafür, dass Buchhaltung und Steuererklärung übereinstimmen."],
@@ -427,7 +427,7 @@ export const services: Record<ServiceSlug, Record<Lang, ServiceCopy>> = {
       ],
       process: stdProcess.en,
       people: ["audelia", "daniel"],
-      personText: "Crypto is one of our specialities. Audelia brings {audeliaYears} years of experience in crypto and finance, and Daniel is our crypto and IT specialist. We understand how wallets, exchanges and transactions work, and turn them into clean accounts and tax returns.",
+      personText: "Crypto is one of our specialities. Audelia brings {audeliaYears} years of experience in crypto and finance, and Daniel is our crypto and IT specialist. We understand how wallets, exchanges and transactions work, and turn them into clean accounts and tax returns. Audelia keeps your accounts; Daniel contributes his crypto and IT expertise and has no access to your documents.",
       faqTitle: "Frequently asked questions on crypto",
       faq: [
         ["How are cryptocurrencies accounted for in a company?", "They are shown in your company's balance sheet and valued at the balance sheet date. We make sure your accounts and tax return match."],
