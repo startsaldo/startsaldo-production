@@ -32,7 +32,7 @@ export const payrollCopy = {
     process: [
       ["Erstgespräch", "Wir lernen Ihren Betrieb, Ihre Mitarbeitenden und Ihre Versicherungen kennen."],
       ["Übernahme", "Wir übernehmen die Stammdaten und richten die Lohnbuchhaltung sauber ein."],
-      ["Monatlich", "Sie melden uns Stunden, Spesen und Änderungen – per E-Mail oder digital. Wir rechnen ab."],
+      ["Monatlich", "Sie melden uns Stunden, Spesen und Änderungen über Proton Drive. Sensible Personaldaten tauschen wir ausschliesslich dort aus, niemals per E-Mail. Wir rechnen ab."],
       ["Ende Jahr", "Lohnausweise und Deklarationen erledigen wir fristgerecht."],
     ],
     personTitle: "Ihre Ansprechpartnerin",
@@ -42,7 +42,7 @@ export const payrollCopy = {
     faqTitle: "Häufige Fragen zur Lohnbuchhaltung",
     faq: [
       ["Lohnt sich eine externe Lohnbuchhaltung auch für Kleinunternehmen?", "Ja. Die Auslagerung kann sich bereits ab dem ersten Mitarbeitenden lohnen. Gerade bei wenigen Mitarbeitenden ist der Aufwand für Sozialversicherungen, Quellensteuer und Lohnausweise im Verhältnis gross. Wir nehmen Ihnen diese Arbeit ab."],
-      ["Wie übermittle ich Stunden und Spesen?", "Stunden und Spesen melden Sie uns so, wie es für Sie am einfachsten ist – per E-Mail, als Liste oder digital. Unterlagen mit sensiblen Personaldaten wie Lohnabrechnungen und Lohnausweise senden wir Ihnen über Proton: verschlüsselt, diskret und auf Schweizer Infrastruktur. Wir empfehlen Ihnen, solche Unterlagen ebenfalls über Proton zu übermitteln. Wir besprechen das im Erstgespräch."],
+      ["Wie übermittle ich Stunden und Spesen?", "Stunden und Spesen melden Sie uns über Proton Drive. Unterlagen mit sensiblen Personaldaten wie Lohnabrechnungen, Lohnausweise und AHV-Nummern tauschen wir ausschliesslich über Proton Drive aus, niemals per E-Mail. Das gilt in beide Richtungen. Den Austausch besprechen wir im Erstgespräch."],
       ["Was passiert bei einem Ein- oder Austritt?", "Sie informieren uns, wir kümmern uns um alle An- und Abmeldungen bei den Versicherungen und um die nötigen Bescheinigungen."],
       ["Übernehmen Sie auch die Finanzbuchhaltung?", "Ja. Auf Wunsch übernehmen wir auch die laufende Buchhaltung, MWST und den Jahresabschluss – alles aus einer Hand."],
     ],
@@ -83,7 +83,7 @@ export const payrollCopy = {
     process: [
       ["Initial meeting", "We get to know your business, your employees and your insurance partners."],
       ["Onboarding", "We transfer your employee records and set up your payroll properly."],
-      ["Monthly", "You send us hours, expenses and changes – by email or digitally. We do the payroll."],
+      ["Monthly", "You send us hours, expenses and changes via Proton Drive. We exchange sensitive employee data exclusively there, never by email. We do the payroll."],
       ["Year end", "We prepare salary certificates and declarations on time."],
     ],
     personTitle: "Your contact person",
@@ -93,7 +93,7 @@ export const payrollCopy = {
     faqTitle: "Frequently asked questions on payroll",
     faq: [
       ["Is payroll outsourcing worthwhile for small businesses?", "Yes. Outsourcing can make sense even when you have only one employee. Especially with few employees, the effort for social insurance, withholding tax and salary certificates is relatively high. We take this work off your hands."],
-      ["How do I send hours and expenses?", "Send us hours and expenses whichever way is easiest for you – by email, as a list or digitally. We send you documents containing sensitive employee data, such as payslips and salary certificates, via Proton: encrypted, discreet and on Swiss infrastructure. We recommend that you also send such documents via Proton. We discuss this in the initial meeting."],
+      ["How do I send hours and expenses?", "Send us hours and expenses via Proton Drive. We exchange documents containing sensitive employee data, such as payslips, salary certificates and AHV (social security) numbers, exclusively via Proton Drive, never by email. This applies in both directions. We discuss document exchange in the initial meeting."],
       ["What happens when someone joins or leaves?", "You let us know, and we handle all registrations and deregistrations with the insurers and the required certificates."],
       ["Do you also do financial accounting?", "Yes. On request we also handle bookkeeping, VAT and the annual accounts – all from one source."],
     ],

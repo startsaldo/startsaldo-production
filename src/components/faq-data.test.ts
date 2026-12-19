@@ -28,15 +28,20 @@ describe("Central FAQ data", () => {
     for (const item of homeFaq("de")) assert.deepEqual(item.a, all.find((i) => i.id === item.id)?.de.a);
   });
 
-  it("limits document access to Audelia and Sarah and promises reports on request, not permanent access", () => {
+  it("allows Daniel access when a cryptocurrency engagement requires it", () => {
     const all = allFaqItems();
     const access = all.find((i) => i.id === "zugriff-unterlagen");
+    assert.ok(access);
+    assert.ok(access.de.a.join(" ").includes("Bei Krypto-Mandaten erhält er Einblick in Ihre Unterlagen, wenn das Mandat es erfordert"));
+    assert.ok(access.en.a.join(" ").includes("For cryptocurrency engagements, he has access to your documents when the engagement requires it"));
+    assert.equal(access.de.a.join(" ").includes("keinen Zugriff"), false);
+    assert.equal(access.en.a.join(" ").includes("no access"), false);
+  });
+
+  it("promises reports on request, not permanent access", () => {
+    const all = allFaqItems();
     const figures = all.find((i) => i.id === "zugriff-zahlen");
-    assert.ok(access && figures);
-    assert.ok(access.de.a.join(" ").includes("auf Audelia und Sarah beschränkt"));
-    assert.ok(access.de.a.join(" ").includes("Daniel"));
-    assert.ok(access.en.a.join(" ").includes("limited to Audelia and Sarah"));
-    assert.ok(access.en.a.join(" ").includes("Daniel"));
+    assert.ok(figures);
     assert.equal(figures.de.q.includes("jederzeit"), false);
     assert.equal(figures.en.q.includes("at any time"), false);
     assert.ok(figures.de.a.join(" ").includes("auf Anfrage"));
@@ -50,5 +55,17 @@ describe("Central FAQ data", () => {
       assert.ok(text.includes("Proton Drive"));
       assert.ok(/E-Mail|email/.test(text));
     }
+  });
+
+  it("requires sensitive employee documents to be exchanged only via Proton in both directions", () => {
+    const item = allFaqItems().find((i) => i.id === "belege-uebermitteln");
+    assert.ok(item);
+    const de = item.de.a[1];
+    const en = item.en.a[1];
+    assert.ok(de && en);
+    assert.ok(de.includes("ausschliesslich über Proton Drive aus, niemals per E-Mail"));
+    assert.ok(de.includes("Sie uns senden") && de.includes("wir Ihnen senden"));
+    assert.ok(en.includes("exclusively via Proton Drive, never by email"));
+    assert.ok(en.includes("you send us") && en.includes("we send you"));
   });
 });
